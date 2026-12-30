@@ -1,0 +1,20 @@
+# ===== 打包成品 =====
+# 成品不提交进 Git，作为 GitHub Release 附件分发（见 README 的安装说明）。
+/GentleHouseCiv_Built/
+
+# ===== 构建时自动生成的副本 =====
+# build_mod.py 会从 GentleHouseEmblem/Textures 重新生成这些 DDS / .tex。
+/GentleHouseCiv/Textures/
+
+# ===== 本地发布打包目录（只用于上传 Release 附件） =====
+/dist/
+
+# ===== 本机杂项 =====
+__pycache__/
+*.pyc
+*.pyo
+*.log
+Thumbs.db
+.DS_Store
+.workbuddy/
+_backup_*/

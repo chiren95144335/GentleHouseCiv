@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..XLP>
+	<m_Version>
+		<major>4</major>
+		<minor>0</minor>
+		<build>253</build>
+		<revision>293</revision>
+	</m_Version>
+	<m_ClassName text="UITexture"/>
+	<m_PackageName text="UILeaders"/>
+	<m_Entries>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE22"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE30"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE30"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE32"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE36"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE36"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE44"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE44"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE45"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE48"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE48"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE50"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE64"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE80"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE128"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE200"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE200"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_CIVILIZATION_GENTLE_HOUSE256"/>
+			<m_ObjectName text="ICON_CIVILIZATION_GENTLE_HOUSE256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE22"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE30"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE30"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE32"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE36"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE36"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE44"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE44"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE45"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE48"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE48"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE50"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE64"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE80"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE128"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE128"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE200"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE200"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_BUILDING_GH_OFFICE256"/>
+			<m_ObjectName text="ICON_BUILDING_GH_OFFICE256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_TUNNELER22"/>
+			<m_ObjectName text="ICON_UNIT_GH_TUNNELER22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_TUNNELER32"/>
+			<m_ObjectName text="ICON_UNIT_GH_TUNNELER32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_TUNNELER38"/>
+			<m_ObjectName text="ICON_UNIT_GH_TUNNELER38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_TUNNELER50"/>
+			<m_ObjectName text="ICON_UNIT_GH_TUNNELER50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_TUNNELER80"/>
+			<m_ObjectName text="ICON_UNIT_GH_TUNNELER80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_TUNNELER256"/>
+			<m_ObjectName text="ICON_UNIT_GH_TUNNELER256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_STARBILLY_HERO22"/>
+			<m_ObjectName text="ICON_UNIT_GH_STARBILLY_HERO22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_STARBILLY_HERO32"/>
+			<m_ObjectName text="ICON_UNIT_GH_STARBILLY_HERO32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_STARBILLY_HERO38"/>
+			<m_ObjectName text="ICON_UNIT_GH_STARBILLY_HERO38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_STARBILLY_HERO50"/>
+			<m_ObjectName text="ICON_UNIT_GH_STARBILLY_HERO50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_STARBILLY_HERO80"/>
+			<m_ObjectName text="ICON_UNIT_GH_STARBILLY_HERO80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_UNIT_GH_STARBILLY_HERO256"/>
+			<m_ObjectName text="ICON_UNIT_GH_STARBILLY_HERO256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE32"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE45"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE50"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE55"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE64"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE80"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NICOLE256"/>
+			<m_ObjectName text="ICON_LEADER_NICOLE256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY32"/>
+			<m_ObjectName text="ICON_LEADER_BILLY32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY45"/>
+			<m_ObjectName text="ICON_LEADER_BILLY45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY50"/>
+			<m_ObjectName text="ICON_LEADER_BILLY50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY55"/>
+			<m_ObjectName text="ICON_LEADER_BILLY55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY64"/>
+			<m_ObjectName text="ICON_LEADER_BILLY64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY80"/>
+			<m_ObjectName text="ICON_LEADER_BILLY80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_BILLY256"/>
+			<m_ObjectName text="ICON_LEADER_BILLY256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY32"/>
+			<m_ObjectName text="ICON_LEADER_ANBY32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY45"/>
+			<m_ObjectName text="ICON_LEADER_ANBY45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY50"/>
+			<m_ObjectName text="ICON_LEADER_ANBY50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY55"/>
+			<m_ObjectName text="ICON_LEADER_ANBY55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY64"/>
+			<m_ObjectName text="ICON_LEADER_ANBY64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY80"/>
+			<m_ObjectName text="ICON_LEADER_ANBY80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_ANBY256"/>
+			<m_ObjectName text="ICON_LEADER_ANBY256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO32"/>
+			<m_ObjectName text="ICON_LEADER_NEKO32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO45"/>
+			<m_ObjectName text="ICON_LEADER_NEKO45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO50"/>
+			<m_ObjectName text="ICON_LEADER_NEKO50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO55"/>
+			<m_ObjectName text="ICON_LEADER_NEKO55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO64"/>
+			<m_ObjectName text="ICON_LEADER_NEKO64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO80"/>
+			<m_ObjectName text="ICON_LEADER_NEKO80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_NEKO256"/>
+			<m_ObjectName text="ICON_LEADER_NEKO256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY32"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY45"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY50"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY55"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY64"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY80"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ICON_LEADER_STARBILLY256"/>
+			<m_ObjectName text="ICON_LEADER_STARBILLY256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NICOLE_PORTRAIT_FRONTEND"/>
+			<m_ObjectName text="LEADER_NICOLE_PORTRAIT_FRONTEND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NICOLE_BACKGROUND"/>
+			<m_ObjectName text="LEADER_NICOLE_BACKGROUND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NICOLE_BACKGROUND_LOAD"/>
+			<m_ObjectName text="LEADER_NICOLE_BACKGROUND_LOAD"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NICOLE_NEUTRAL"/>
+			<m_ObjectName text="LEADER_NICOLE_NEUTRAL"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NICOLE_NEUTRAL_EMPTY"/>
+			<m_ObjectName text="LEADER_NICOLE_NEUTRAL_EMPTY"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_BILLY_PORTRAIT_FRONTEND"/>
+			<m_ObjectName text="LEADER_BILLY_PORTRAIT_FRONTEND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_BILLY_BACKGROUND"/>
+			<m_ObjectName text="LEADER_BILLY_BACKGROUND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_BILLY_BACKGROUND_LOAD"/>
+			<m_ObjectName text="LEADER_BILLY_BACKGROUND_LOAD"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_BILLY_NEUTRAL"/>
+			<m_ObjectName text="LEADER_BILLY_NEUTRAL"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_BILLY_NEUTRAL_EMPTY"/>
+			<m_ObjectName text="LEADER_BILLY_NEUTRAL_EMPTY"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ANBY_PORTRAIT_FRONTEND"/>
+			<m_ObjectName text="LEADER_ANBY_PORTRAIT_FRONTEND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ANBY_BACKGROUND"/>
+			<m_ObjectName text="LEADER_ANBY_BACKGROUND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ANBY_BACKGROUND_LOAD"/>
+			<m_ObjectName text="LEADER_ANBY_BACKGROUND_LOAD"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ANBY_NEUTRAL"/>
+			<m_ObjectName text="LEADER_ANBY_NEUTRAL"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ANBY_NEUTRAL_EMPTY"/>
+			<m_ObjectName text="LEADER_ANBY_NEUTRAL_EMPTY"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NEKO_PORTRAIT_FRONTEND"/>
+			<m_ObjectName text="LEADER_NEKO_PORTRAIT_FRONTEND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NEKO_BACKGROUND"/>
+			<m_ObjectName text="LEADER_NEKO_BACKGROUND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NEKO_BACKGROUND_LOAD"/>
+			<m_ObjectName text="LEADER_NEKO_BACKGROUND_LOAD"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NEKO_NEUTRAL"/>
+			<m_ObjectName text="LEADER_NEKO_NEUTRAL"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_NEKO_NEUTRAL_EMPTY"/>
+			<m_ObjectName text="LEADER_NEKO_NEUTRAL_EMPTY"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_STARBILLY_PORTRAIT_FRONTEND"/>
+			<m_ObjectName text="LEADER_STARBILLY_PORTRAIT_FRONTEND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_STARBILLY_BACKGROUND"/>
+			<m_ObjectName text="LEADER_STARBILLY_BACKGROUND"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_STARBILLY_BACKGROUND_LOAD"/>
+			<m_ObjectName text="LEADER_STARBILLY_BACKGROUND_LOAD"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_STARBILLY_NEUTRAL"/>
+			<m_ObjectName text="LEADER_STARBILLY_NEUTRAL"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_STARBILLY_NEUTRAL_EMPTY"/>
+			<m_ObjectName text="LEADER_STARBILLY_NEUTRAL_EMPTY"/>
+		</Element>
+	</m_Entries>
+	<m_AllowedPlatforms>
+		<Element>WINDOWS</Element>
+		<Element>LINUX</Element>
+		<Element>MACOS</Element>
+		<Element>IOS</Element>
+	</m_AllowedPlatforms>
+</AssetObjects..XLP>

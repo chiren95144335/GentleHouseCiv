@@ -1,0 +1,12 @@
+<IconTextureAtlases>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY32.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY45.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY50.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY55.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY64.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY80.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_ANBY" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY256.dds"/>
+</IconTextureAtlases>
+<IconDefinitions>
+  <Row Name="ICON_LEADER_ANBY" Atlas="ICON_ATLAS_LEADER_ANBY" Index="0"/>
+</IconDefinitions>

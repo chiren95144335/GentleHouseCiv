@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Default</Configuration>
+    <Name>Gentle House - Nicole Demara</Name>
+    <Guid>7B3A5E21-6C8F-4D29-9E14-2F8A5C01B7D3</Guid>
+    <ProjectGuid>c5d5ea26-0caf-43a4-b210-41b4eb6c6ccb</ProjectGuid>
+    <ModVersion>1</ModVersion>
+    <Teaser>Gentle House / Nicole Demara - fan-made civilization shell mod</Teaser>
+    <Description>Non-official fan mod. Art rights belong to miHoYo.</Description>
+    <AffectsSavedGames>true</AffectsSavedGames>
+    <SupportsSinglePlayer>true</SupportsSinglePlayer>
+    <SupportsMultiplayer>true</SupportsMultiplayer>
+    <SupportsHotSeat>true</SupportsHotSeat>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+    <InGameActionData><![CDATA[<InGameActions><UpdateDatabase id="Gameplay"><Criteria>GentleHouseCriteria</Criteria><File>Data/GentleHouse_Civilizations.xml</File><File>Data/GentleHouse_Leaders.xml</File></UpdateDatabase><UpdateColors id="Colors"><Criteria>GentleHouseCriteria</Criteria><File>Data/GentleHouse_Colors.xml</File></UpdateColors><UpdateColors id="PlayerColors"><Criteria>GentleHouseCriteria</Criteria><File>Data/GentleHouse_PlayerColors.xml</File><File>Data/GentleHouse_PlayerColors_Billy.xml</File><File>Data/GentleHouse_PlayerColors_Anby.xml</File><File>Data/GentleHouse_PlayerColors_Neko.xml</File><File>Data/GentleHouse_PlayerColors_StarBilly.xml</File></UpdateColors><UpdateIcons id="Icons"><Criteria>GentleHouseCriteria</Criteria><File>Data/GentleHouse_Icons.xml</File></UpdateIcons><UpdateText id="Text"><Criteria>GentleHouseCriteria</Criteria><File>Text/en_US/GentleHouse_Text.xml</File><File>Text/zh_Hans_CN/GentleHouse_Text.xml</File></UpdateText><UpdateArt id="Art"><Criteria>GentleHouseCriteria</Criteria><File>(Mod Art Dependency File)</File></UpdateArt></InGameActions>]]></InGameActionData>
+    <FrontEndActionData><![CDATA[<FrontEndActions><UpdateDatabase id="Config"><File>Data/GentleHouse_Config.xml</File></UpdateDatabase><UpdateColors id="ConfigColors"><File>Data/GentleHouse_Colors.xml</File></UpdateColors><UpdateColors id="ConfigPlayerColors"><File>Data/GentleHouse_PlayerColors.xml</File><File>Data/GentleHouse_PlayerColors_Billy.xml</File><File>Data/GentleHouse_PlayerColors_Anby.xml</File><File>Data/GentleHouse_PlayerColors_Neko.xml</File><File>Data/GentleHouse_PlayerColors_StarBilly.xml</File></UpdateColors><UpdateIcons id="ConfigIcons"><File>Data/GentleHouse_Icons.xml</File></UpdateIcons><UpdateText id="ConfigText"><File>Text/en_US/GentleHouse_Text.xml</File><File>Text/zh_Hans_CN/GentleHouse_Text.xml</File></UpdateText><UpdateArt id="ConfigArt"><File>(Mod Art Dependency File)</File></UpdateArt></FrontEndActions>]]></FrontEndActionData>
+    <ActionCriteriaData><![CDATA[<ActionCriteria><Criteria id="GentleHouseCriteria"><LeaderPlayable>Players:StandardPlayers::LEADER_NICOLE,StandardPlayers::LEADER_NICOLE,Players:Expansion1_Players::LEADER_NICOLE,Players:Expansion2_Players::LEADER_NICOLE,Players:StandardPlayers::LEADER_BILLY,StandardPlayers::LEADER_BILLY,Players:Expansion1_Players::LEADER_BILLY,Players:Expansion2_Players::LEADER_BILLY,Players:StandardPlayers::LEADER_ANBY,StandardPlayers::LEADER_ANBY,Players:Expansion1_Players::LEADER_ANBY,Players:Expansion2_Players::LEADER_ANBY,Players:StandardPlayers::LEADER_NEKO,StandardPlayers::LEADER_NEKO,Players:Expansion1_Players::LEADER_NEKO,Players:Expansion2_Players::LEADER_NEKO,Players:StandardPlayers::LEADER_STARBILLY,StandardPlayers::LEADER_STARBILLY,Players:Expansion1_Players::LEADER_STARBILLY,Players:Expansion2_Players::LEADER_STARBILLY</LeaderPlayable><RuleSetInUse>RULESET_STANDARD,RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse></Criteria></ActionCriteria>]]></ActionCriteriaData>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Default' ">
+    <OutputPath>.</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="ArtDefs\"/>
+    <Folder Include="Textures\"/>
+    <Folder Include="XLPs\"/>
+    <Content Include="Data/GentleHouse_Config.xml" />
+    <Content Include="Data/GentleHouse_Civilizations.xml" />
+    <Content Include="Data/GentleHouse_Leaders.xml" />
+    <Content Include="Data/GentleHouse_Icons.xml" />
+    <Content Include="Data/GentleHouse_Colors.xml" />
+    <Content Include="Data/GentleHouse_PlayerColors.xml" />
+    <Content Include="Data/GentleHouse_PlayerColors_Billy.xml" />
+    <Content Include="Data/GentleHouse_PlayerColors_Anby.xml" />
+    <Content Include="Data/GentleHouse_PlayerColors_Neko.xml" />
+    <Content Include="Data/GentleHouse_PlayerColors_StarBilly.xml" />
+    <Content Include="Text/en_US/GentleHouse_Text.xml" />
+    <Content Include="Text/zh_Hans_CN/GentleHouse_Text.xml" />
+    <None Include="ArtDefs/FallbackLeaders.artdef" />
+    <None Include="XLPs/LeaderFallbacks.xlp" />
+    <None Include="XLPs/UILeaders.xlp" />
+    <None Include="GentleHouseCiv.Art.xml" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE22.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE22.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE30.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE30.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE32.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE32.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE36.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE36.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE44.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE44.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE45.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE45.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE48.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE48.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE50.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE50.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE64.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE64.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE80.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE80.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE128.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE128.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE200.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE200.tex" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE256.dds" />
+    <None Include="Textures\ICON_CIVILIZATION_GENTLE_HOUSE256.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE22.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE22.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE30.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE30.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE32.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE32.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE36.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE36.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE44.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE44.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE45.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE45.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE48.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE48.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE50.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE50.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE64.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE64.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE80.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE80.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE128.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE128.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE200.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE200.tex" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE256.dds" />
+    <None Include="Textures\ICON_BUILDING_GH_OFFICE256.tex" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER22.dds" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER22.tex" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER32.dds" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER32.tex" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER38.dds" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER38.tex" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER50.dds" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER50.tex" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER80.dds" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER80.tex" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER256.dds" />
+    <None Include="Textures\ICON_UNIT_GH_TUNNELER256.tex" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO22.dds" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO22.tex" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO32.dds" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO32.tex" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO38.dds" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO38.tex" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO50.dds" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO50.tex" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO80.dds" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO80.tex" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO256.dds" />
+    <None Include="Textures\ICON_UNIT_GH_STARBILLY_HERO256.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE32.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE32.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE45.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE45.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE50.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE50.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE55.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE55.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE64.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE64.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE80.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE80.tex" />
+    <None Include="Textures\ICON_LEADER_NICOLE256.dds" />
+    <None Include="Textures\ICON_LEADER_NICOLE256.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY32.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY32.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY45.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY45.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY50.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY50.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY55.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY55.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY64.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY64.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY80.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY80.tex" />
+    <None Include="Textures\ICON_LEADER_BILLY256.dds" />
+    <None Include="Textures\ICON_LEADER_BILLY256.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY32.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY32.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY45.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY45.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY50.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY50.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY55.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY55.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY64.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY64.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY80.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY80.tex" />
+    <None Include="Textures\ICON_LEADER_ANBY256.dds" />
+    <None Include="Textures\ICON_LEADER_ANBY256.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO32.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO32.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO45.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO45.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO50.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO50.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO55.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO55.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO64.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO64.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO80.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO80.tex" />
+    <None Include="Textures\ICON_LEADER_NEKO256.dds" />
+    <None Include="Textures\ICON_LEADER_NEKO256.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY32.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY32.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY45.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY45.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY50.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY50.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY55.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY55.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY64.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY64.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY80.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY80.tex" />
+    <None Include="Textures\ICON_LEADER_STARBILLY256.dds" />
+    <None Include="Textures\ICON_LEADER_STARBILLY256.tex" />
+    <None Include="Textures\LEADER_NICOLE_PORTRAIT_FRONTEND.dds" />
+    <None Include="Textures\LEADER_NICOLE_PORTRAIT_FRONTEND.tex" />
+    <None Include="Textures\LEADER_NICOLE_BACKGROUND.dds" />
+    <None Include="Textures\LEADER_NICOLE_BACKGROUND.tex" />
+    <None Include="Textures\LEADER_NICOLE_BACKGROUND_LOAD.dds" />
+    <None Include="Textures\LEADER_NICOLE_BACKGROUND_LOAD.tex" />
+    <None Include="Textures\LEADER_NICOLE_NEUTRAL.dds" />
+    <None Include="Textures\LEADER_NICOLE_NEUTRAL.tex" />
+    <None Include="Textures\LEADER_NICOLE_NEUTRAL_EMPTY.dds" />
+    <None Include="Textures\LEADER_NICOLE_NEUTRAL_EMPTY.tex" />
+    <None Include="Textures\LEADER_BILLY_PORTRAIT_FRONTEND.dds" />
+    <None Include="Textures\LEADER_BILLY_PORTRAIT_FRONTEND.tex" />
+    <None Include="Textures\LEADER_BILLY_BACKGROUND.dds" />
+    <None Include="Textures\LEADER_BILLY_BACKGROUND.tex" />
+    <None Include="Textures\LEADER_BILLY_BACKGROUND_LOAD.dds" />
+    <None Include="Textures\LEADER_BILLY_BACKGROUND_LOAD.tex" />
+    <None Include="Textures\LEADER_BILLY_NEUTRAL.dds" />
+    <None Include="Textures\LEADER_BILLY_NEUTRAL.tex" />
+    <None Include="Textures\LEADER_BILLY_NEUTRAL_EMPTY.dds" />
+    <None Include="Textures\LEADER_BILLY_NEUTRAL_EMPTY.tex" />
+    <None Include="Textures\LEADER_ANBY_PORTRAIT_FRONTEND.dds" />
+    <None Include="Textures\LEADER_ANBY_PORTRAIT_FRONTEND.tex" />
+    <None Include="Textures\LEADER_ANBY_BACKGROUND.dds" />
+    <None Include="Textures\LEADER_ANBY_BACKGROUND.tex" />
+    <None Include="Textures\LEADER_ANBY_BACKGROUND_LOAD.dds" />
+    <None Include="Textures\LEADER_ANBY_BACKGROUND_LOAD.tex" />
+    <None Include="Textures\LEADER_ANBY_NEUTRAL.dds" />
+    <None Include="Textures\LEADER_ANBY_NEUTRAL.tex" />
+    <None Include="Textures\LEADER_ANBY_NEUTRAL_EMPTY.dds" />
+    <None Include="Textures\LEADER_ANBY_NEUTRAL_EMPTY.tex" />
+    <None Include="Textures\LEADER_NEKO_PORTRAIT_FRONTEND.dds" />
+    <None Include="Textures\LEADER_NEKO_PORTRAIT_FRONTEND.tex" />
+    <None Include="Textures\LEADER_NEKO_BACKGROUND.dds" />
+    <None Include="Textures\LEADER_NEKO_BACKGROUND.tex" />
+    <None Include="Textures\LEADER_NEKO_BACKGROUND_LOAD.dds" />
+    <None Include="Textures\LEADER_NEKO_BACKGROUND_LOAD.tex" />
+    <None Include="Textures\LEADER_NEKO_NEUTRAL.dds" />
+    <None Include="Textures\LEADER_NEKO_NEUTRAL.tex" />
+    <None Include="Textures\LEADER_NEKO_NEUTRAL_EMPTY.dds" />
+    <None Include="Textures\LEADER_NEKO_NEUTRAL_EMPTY.tex" />
+    <None Include="Textures\LEADER_STARBILLY_PORTRAIT_FRONTEND.dds" />
+    <None Include="Textures\LEADER_STARBILLY_PORTRAIT_FRONTEND.tex" />
+    <None Include="Textures\LEADER_STARBILLY_BACKGROUND.dds" />
+    <None Include="Textures\LEADER_STARBILLY_BACKGROUND.tex" />
+    <None Include="Textures\LEADER_STARBILLY_BACKGROUND_LOAD.dds" />
+    <None Include="Textures\LEADER_STARBILLY_BACKGROUND_LOAD.tex" />
+    <None Include="Textures\LEADER_STARBILLY_NEUTRAL.dds" />
+    <None Include="Textures\LEADER_STARBILLY_NEUTRAL.tex" />
+    <None Include="Textures\LEADER_STARBILLY_NEUTRAL_EMPTY.dds" />
+    <None Include="Textures\LEADER_STARBILLY_NEUTRAL_EMPTY.tex" />
+    <None Include="Textures\FALLBACK_NEUTRAL_NICOLE.dds" />
+    <None Include="Textures\FALLBACK_NEUTRAL_NICOLE.tex" />
+    <None Include="Textures\FALLBACK_NEUTRAL_BILLY.dds" />
+    <None Include="Textures\FALLBACK_NEUTRAL_BILLY.tex" />
+    <None Include="Textures\FALLBACK_NEUTRAL_ANBY.dds" />
+    <None Include="Textures\FALLBACK_NEUTRAL_ANBY.tex" />
+    <None Include="Textures\FALLBACK_NEUTRAL_NEKO.dds" />
+    <None Include="Textures\FALLBACK_NEUTRAL_NEKO.tex" />
+    <None Include="Textures\FALLBACK_NEUTRAL_STARBILLY.dds" />
+    <None Include="Textures\FALLBACK_NEUTRAL_STARBILLY.tex" />
+  </ItemGroup>
+  <Import Project="$(MSBuildLocalExtensionPath)Civ6.targets"/>
+</Project>

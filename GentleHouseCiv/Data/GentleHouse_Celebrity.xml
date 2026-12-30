@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<DiplomaticVisibilitySources>
+		<Row VisibilitySourceType="SOURCE_GH_TRADING_POST_TRAIT" Description="LOC_VIZSOURCE_TRADING_POST_TRAIT" ActionDescription="LOC_VIZSOURCE_ACTION_TRADING_POST_TRAIT" GossipString="LOC_GOSSIP_SOURCE_VENDOR" Trader="0" Delegate="0" Ally="0" Spy="0" FromCitizen="0" LevelRequired="0"/>
+	</DiplomaticVisibilitySources>
+	<DiplomaticVisibilitySources_XP1>
+		<Row VisibilitySourceType="SOURCE_GH_TRADING_POST_TRAIT" TradePostTrait="TRAIT_LEADER_NICOLE"/>
+	</DiplomaticVisibilitySources_XP1>
+	<Modifiers>
+		<Row ModifierId="GH_NICOLE_TRADING_POST_VISIBILITY" ModifierType="MODIFIER_PLAYER_ADD_DIPLO_VISIBILITY"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NICOLE_TRADING_POST_VISIBILITY" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_TRADING_POST_VISIBILITY" Name="Source" Value="SOURCE_GH_TRADING_POST_TRAIT"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_TRADING_POST_VISIBILITY"/>
+	</TraitModifiers>
+</GameInfo>

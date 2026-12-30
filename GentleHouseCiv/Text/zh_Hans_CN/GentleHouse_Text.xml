@@ -1,0 +1,1160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_CIVILIZATION_GENTLE_HOUSE_NAME" Language="zh_Hans_CN">
+			<Text>狡兔屋</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_GENTLE_HOUSE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>从六分街起步的空洞灾害应对事务所，只要委托费到账，什么活都敢接。</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_GENTLE_HOUSE_ADJECTIVE" Language="zh_Hans_CN">
+			<Text>狡兔屋</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_NICOLE_NAME" Language="zh_Hans_CN">
+			<Text>妮可·德玛拉</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_GENTLE_HOUSE_NAME" Language="zh_Hans_CN">
+			<Text>街头万事屋</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_GENTLE_HOUSE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>每完成一次城邦任务，获得数额相当于本回合现有 [ICON_Citizen] 人口数×40 的 [ICON_Gold] 金币。每有一项与狡兔屋文明生效中的交易（不含商人拉出的 [ICON_TradeRoute] 贸易路线），狡兔屋每回合获得的 [ICON_Gold] 金币+5%。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NICOLE_NAME" Language="zh_Hans_CN">
+			<Text>狡兔三百窟</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NICOLE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>《狡兔三百窟》[NEWLINE]《业界红人》：在城邦中建立起自己的 [ICON_TradingPost] 贸易站后，向该城邦派遣 1 名免费的 [ICON_Envoy] 使者。在其他文明的城市中建立起自己的 [ICON_TradingPost] 贸易站后，对该文明的外交能见度+1级。[NEWLINE]《狡兔智慧》：可使用 [ICON_Gold] 金币购买区域、建筑和单位（包括军事单位与平民单位），亦可以2倍于所需生产力的金币购买奇观。[NEWLINE]《增压强化弹》：攻城单位+5 [ICON_Strength] 战斗力。解锁「机械」科技后，攻城单位再+5 [ICON_Strength] 战斗力与+1 [ICON_Movement] 移动力。[NEWLINE]《聚能装置》：工业区中的每个建筑+1 [ICON_Production] 生产力。每个工业区免费提供1点 [ICON_Power] 电力。[NEWLINE]《领域扩增》：每建成一个区域，获得等同于该区域基础生产力成本的金币；购买地块的费用降低50%。[NEWLINE]《侵蚀能量场》：其他文明、城邦与蛮族的单位位于狡兔屋领土内时，-5 [ICON_Strength] 战斗力与-1 [ICON_Movement] 移动力。</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_NICOLE_QUOTE" Language="zh_Hans_CN">
+			<Text>定金到账了吗？</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_BILLY_NAME" Language="zh_Hans_CN">
+			<Text>比利·奇德</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_BILLY_NAME" Language="zh_Hans_CN">
+			<Text>星辉在此闪耀</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_BILLY_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>《星辉在此闪耀》[NEWLINE]《闪亮登场》：开局解锁「精炼」科技，探明地图上的石油资源，解锁建造者改良「油井」的能力。[NEWLINE]《游斗射术》：陆地远程单位+10远程攻击力，且无视控制区。[NEWLINE]《星辉骑士的教导》：击杀蛮族单位时，获得等同于被击杀蛮族战斗力20%的科技值与文化值。[NEWLINE]《星辉-惩戒弹药》：远程单位攻击蛮族单位、自由城市单位或自由城市时+5远程攻击力。[NEWLINE]《失落技术构造体》：市中心建筑「狡兔万事屋」+1遗物槽位。每个工业区额外提供1个遗物槽位。每个遗物额外+4科技值、+2生产力（无论遗物陈列于何处均生效）；每解锁一级政体，所有遗物产出翻倍。每改良一处「油井」奖励一个遗物。水资源无法提供住房加成，所有改良地块与区域在原版基础上额外+1住房。[NEWLINE]《星辉-英雄时刻》：本回合如果获得了历史时刻，本回合所有单位+1移动力。</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_BILLY_QUOTE" Language="zh_Hans_CN">
+			<Text>上膛完毕。看看这单是谁付钱。</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ANBY_NAME" Language="zh_Hans_CN">
+			<Text>安比·德玛拉</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_NEKO_NAME" Language="zh_Hans_CN">
+			<Text>猫宫·又奈</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ANBY_NAME" Language="zh_Hans_CN">
+			<Text>过载引擎</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ANBY_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>《过载引擎》[NEWLINE]《快充模式》：可使用 [ICON_Power] 电力直接完成城市当前的生产项目，每 1 点 [ICON_Power] 电力折合 300 [ICON_Production] 生产力。使用电力转换生产力后，此能力冷却 5 回合。[NEWLINE]《精准放电》：[ICON_Power] 供电充足的城市各项产出 +15%。[NEWLINE]《训练有素》：军事单位每经过一回合便 +1 [ICON_Strength] 战斗力，此项战斗力加成最多 +5。[NEWLINE]《电荷传导》：每个专业区域额外提供 1 点 [ICON_Power] 电力（其他区域不提供）。[NEWLINE]《街头经验》：取消军事单位击杀蛮族后的经验值限制，军事单位击杀蛮族单位后可正常获得经验值。[NEWLINE]《充能电场》：回合开始时，若单位位于己方领土内，则 +2 [ICON_Movement] 移动力。</Text>
+		</Row>
+		<Row Tag="LOC_CIVINFO_GH_ORIGIN" Language="zh_Hans_CN">
+			<Text>据点</Text>
+		</Row>
+		<Row Tag="LOC_CIVINFO_GH_ORIGIN_CAPTION" Language="zh_Hans_CN">
+			<Text>六分街</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_SIXTH_STREET" Language="zh_Hans_CN">
+			<Text>六分街</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_LUMEN" Language="zh_Hans_CN">
+			<Text>光映广场</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_BRANT_STREET" Language="zh_Hans_CN">
+			<Text>布兰特街</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_SCOOP_VALLEY" Language="zh_Hans_CN">
+			<Text>桶之谷</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_BLACK_GULL" Language="zh_Hans_CN">
+			<Text>黑雁工地</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_REVERB_ARENA" Language="zh_Hans_CN">
+			<Text>耀亚竞技场</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_BALLET_TWINS" Language="zh_Hans_CN">
+			<Text>芭蕾双子塔</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_WATERFALL_STREET" Language="zh_Hans_CN">
+			<Text>瀑水街</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_PORT_ELPIS" Language="zh_Hans_CN">
+			<Text>厄匹斯港</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_HARUMASAN" Language="zh_Hans_CN">
+			<Text>晴空山</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_CITY_HALL" Language="zh_Hans_CN">
+			<Text>市政厅</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_HOLLOW_OUTER" Language="zh_Hans_CN">
+			<Text>外环空洞</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_1" Language="zh_Hans_CN">
+			<Text>安比</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_2" Language="zh_Hans_CN">
+			<Text>可琳</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_3" Language="zh_Hans_CN">
+			<Text>阿蒙</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_4" Language="zh_Hans_CN">
+			<Text>露西</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_5" Language="zh_Hans_CN">
+			<Text>伊莱</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_6" Language="zh_Hans_CN">
+			<Text>猫又</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_7" Language="zh_Hans_CN">
+			<Text>比利</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_8" Language="zh_Hans_CN">
+			<Text>派派</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_9" Language="zh_Hans_CN">
+			<Text>蒼角</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_10" Language="zh_Hans_CN">
+			<Text>柳</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_11" Language="zh_Hans_CN">
+			<Text>格莉丝</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_12" Language="zh_Hans_CN">
+			<Text>妮可</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_NICOLE" Language="zh_Hans_CN">
+			<Text>妮可·德玛拉，狡兔屋的老大，新艾利都街头最会算账的人，如今轮到您来把这家万事屋做成一段传奇了。从六分街一间常年赤字的办公室起步，前路是吞噬一切的空洞、见人就扑的以骸，还有永远算不平的委托费。您手上的全部本钱，只是一副灵活的头脑、一本写满「报酬另算」的账本，和一句从不改口的「只要薪酬到位」。把生意做到世界的尽头吧，建立一个经得起时间考验的商业帝国——当然，前提是定金已经到账。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+			<Text>在一切生意之前，先有一座不肯死去的城市。旧艾利都被零号空洞吞噬，人们在其近旁建起「最后也是最初之城」新艾利都，靠从那场毁城之灾中采掘的以太维系灯火。城外，空洞仍会凭空出现：那是世界上凭空裂开的球体伤口，内部时空紊乱无序，被称为以太的未知物质像空气一样弥漫，被侵蚀而成的异形「以骸」则等候着每一个误入其中的活物。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+			<Text>灾难催生了一整套围绕空洞谋生的行当：具备以太适性的「代理人」深入空洞作战；官方称作「违法空洞事务调查协调人员」的「绳匠」，借「绳网」上的匿名委托为人引路；原本为避难引导而造、只有成人膝盖高的小型智能设备「邦布」，在街上「嗯呢嗯呢」地穿行。在空洞调查协会这样的官方机构与「盗洞客」之间，是一片灰色而忙碌的地带——这座城市里规模最小的一家万事屋，正是在这里摆了张桌子。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+			<Text>狡兔屋最初是妮可·德玛拉创立的一家微型人力资源派遣商社，注册名温温柔柔，叫「温柔之家」（Gentle House）；主营业务按官方说法，是「解决空洞灾害相关的任意委托」。只因创始人行事狡黠圆滑，街头便把「狡兔屋」这个名号扣在了它头上。比起原名，妮可本人反倒更喜欢这个外号，于是团队干脆以此为名，在新艾利都的街巷间开张营业。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+			<Text>它的广告词从未改过：「只要薪酬到位，不论是寻猫还是寻仇，狡兔屋随时为您服务！」业务范围因此宽得离谱：找走失的猫、找失踪的人、从空洞里抢运物资，或清剿高危的以骸。官方阵营介绍里还带着几分得意地补了一句——虽然规模不大，但团队成员都拥有值得瞩目的实力。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+			<Text>名册很短，而且从不对外张贴；挂在外头的是这家店的规矩：老板会给开销定上限，替伙计付电影票和汉堡钱时倒不怎么还价，任务结束就成批地买吃的，还请附近孤儿院的孩子吃拉面。「追随我就是最有效的战略！你们只要考虑怎么庆祝胜利就行！」在狡兔屋，没人被要求填过关于自己过去的表格，也没人在出任务时饿过肚子。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+			<Text>可惜账本和广告词讲的不是同一个故事。委托费要价不菲，事务所却常年在赤字边缘徘徊，还欠了不少债；官方对妮可的评语是「喜欢钱，理财能力却出奇地离谱」。绳网上曾有热帖追问她钻进钱眼里到底要做什么，当事人的公开回应是：她从来没有钻到钱眼里——因为根本就没钱。这个连每一笔开销都要抠的老板，被写进角色印象里的一句话是「在请孤儿院孩子吃饭时却格外大方」。这笔账怎么算都算不平，可偏偏没人饿着。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_7" Language="zh_Hans_CN">
+			<Text>委托从绳网上来，价钱当面磨，谈成的条件里总留着一条后路——通常留给狡兔屋。她谈报酬时惯常还藏着一手，圆滑狡黠、黑白通吃的作风也把她送进了不少委托人的黑名单。可记录又明明白白写着，她屡次把伙计从九死一生的险境里带出来，于是名气与经验 steadily 上涨，账面上的余额却始终没跟上。在这座拿「能从空洞里清出什么」衡量人的城市里，狡兔屋衡量自己的标准，是「能带回来什么」。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_8" Language="zh_Hans_CN">
+			<Text>同行给妮可的「美誉」是「狡兔有三窟，妮可三百窟」——说的是她永远还留着一条退路。没有卓绝的武力，也没有丰厚的资源，能把狡兔屋开到今天的，用街坊的话说，是「灵活的头脑」。它是家小买卖，也从不装成别的什么：门上的招牌写着它干什么，招牌底下那行字写着干这个要多少钱。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_9" Language="zh_Hans_CN">
+			<Text>狡兔屋从没打算把自己写成史书里的一页。它没有可以画进地图的东西，开张时也没宣读过什么章程，只有一句关于猫与寻仇的广告词，和一本怎么算都不平的账。它从六分街一路把生意做到城外，一手账本，一手烟雾弹。至于能不能经得起时间考验，万事屋不问这种问题——它只关心下一张委托单上，报酬那一栏填了没有。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_TITLE" Language="zh_Hans_CN">
+			<Text>妮可·德玛拉</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_SUBTITLE" Language="zh_Hans_CN">
+			<Text>狡兔屋创始人兼老大 · 六分街常驻 · 新艾利都街头最会算账的人</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_QUOTE" Language="zh_Hans_CN">
+			<Text>明智之选！不过提前说好，我出场费可不低哦！</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+			<Text>别把赤字当成软弱，也别把算计当成贪心。妮可经营着一家常年濒临破产的小事务所，却从没弄丢过她认作自己人的任何一个。她会报出一个离谱的价，为百分之十的补贴跟你磨半天，转头把这点差价花在成批的吃食和孤儿院的拉面上。账本最后再信，老大可以先信。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+			<Text>别指望在战场上找她算账——妮可的战场在谈判桌和账本上。委托费要价不菲，百分之十的补贴也要磨半天，谈成的条件里永远留着一条能让她全身而退的后路；转头她又把这点差价花在伙计们的吃喝与孤儿院的拉面上。想跟她做生意，先接受两件事：报价单永远有附加条款，而她认下的人一个都不会少。本模组的文明能力与领袖能力已拟定文本，但游戏内效果尚未实装，因此本章只写人设；等效果实装后需重写此节。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+			<Text>数据库里关于她只有三行：「万能事务所『狡兔屋』的经营者」「街头摸爬滚打出来的人精」「父母成谜的孤儿」。她早年在孤儿院里待过较长时间，有传闻说曾与有名望的家庭达成过收养协议，可不久之后，她又独自出现在新艾利都的某处，从此混迹街巷，直到现在。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+			<Text>街头把她塑成了什么模样，同行的记录比档案生动：在新艾利都摸爬滚打多年的「老江湖」，享有「狡兔有三窟，妮可三百窟」的「美誉」；圆滑狡黠、黑白通吃，也因此被很多委托人拉进了黑名单。绳网上曾有热帖追问她钻进钱眼里到底要做什么，当事人的公开回应是：她从来没有钻到钱眼里——因为根本就没钱。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+			<Text>她以「温柔之家」为名注册了商社，却因为更喜欢「狡兔屋」这个外号而把团队改了口。伙计是一个一个聚起来的，没人被要求交代来历；店里的规矩也简单：给开销定个上限，电影票和汉堡钱照付不误，任务结束就成批买吃的，再请孤儿院的孩子吃拉面。「追随我就是最有效的战略！你们只要考虑怎么庆祝胜利就行！」于是有人说，「温柔之家」这名字，其实从来没叫错人。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+			<Text>钱既是笑点，也是题眼。委托费要价不菲，账本常年在赤字边缘，欠六分街街坊的账多到得整理成一份清单，她却还能面不改色地再要「10% 的补贴」。这个连每一笔开销都要抠的老板，被写进角色印象里的一句话是「在请孤儿院孩子吃饭时却格外大方」。另据可靠消息，她怕鬼，做美甲时挑的是据说招财的颜色。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+			<Text>她做生意总留着后路，而且往往不止一条：谈报酬时藏起的一手，玩笑底下留着的退路。这习惯给她招来黑名单，也换来一种奇特的信任；记录里她屡次带着伙计从九死一生的险境里全身而退。她不肯越的那条线其实很简单——有人把委托人的安危摆上桌，当作平安脱身的价码时，她拒绝了。没有卓绝的武力，也没有丰厚的资源：靠的是灵活的头脑，以及一个从来不拿来谈的「不」。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+			<Text>若非要把她按游戏里的名目登记成一位「领袖」，那她管的也不是什么文明，而是一间万事屋撑起来的商业帝国：开张时没宣读过章程，只有一句关于猫与寻仇的广告词，和一本怎么算都不平的账。至于能不能经得起时间考验，她从没为回答这个问题报过价。面对这份殊荣，她大约还是会先问那句问过每一位委托人的话：定金到账了吗？</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GENTLE_HOUSE_NAME" Language="zh_Hans_CN">
+			<Text>狡兔屋</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GENTLE_HOUSE_TEASER" Language="zh_Hans_CN">
+			<Text>只要薪酬到位，不论是寻猫还是寻仇，狡兔屋随时为您服务！</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GENTLE_HOUSE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>以《绝区零》狡兔屋与妮可·德玛拉为主题的非官方同人空壳模组（占用一个文明槽位），能力、特色单位与建筑尚未实装。美术与相关素材版权归米哈游/HoYoverse 所有，仅供个人非商业使用，与官方无关、亦未获官方授权。</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_1" Language="zh_Hans_CN">
+			<Text>阿哲</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_2" Language="zh_Hans_CN">
+			<Text>凯文</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_3" Language="zh_Hans_CN">
+			<Text>老陈</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_4" Language="zh_Hans_CN">
+			<Text>罗伊</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_5" Language="zh_Hans_CN">
+			<Text>汤米</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_6" Language="zh_Hans_CN">
+			<Text>阿彻</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_7" Language="zh_Hans_CN">
+			<Text>米洛</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_8" Language="zh_Hans_CN">
+			<Text>莱昂</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_9" Language="zh_Hans_CN">
+			<Text>诺亚</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_10" Language="zh_Hans_CN">
+			<Text>阿福</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_1" Language="zh_Hans_CN">
+			<Text>小满</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_2" Language="zh_Hans_CN">
+			<Text>艾米</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_3" Language="zh_Hans_CN">
+			<Text>莉塔</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_4" Language="zh_Hans_CN">
+			<Text>阿雅</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_5" Language="zh_Hans_CN">
+			<Text>米娅</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_6" Language="zh_Hans_CN">
+			<Text>瑟琳</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_7" Language="zh_Hans_CN">
+			<Text>阿柠</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_8" Language="zh_Hans_CN">
+			<Text>薇拉</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_9" Language="zh_Hans_CN">
+			<Text>桃乐丝</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_10" Language="zh_Hans_CN">
+			<Text>妮娜</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>狡兔屋，妮可·德玛拉。别紧张，我只在谈钱的时候才认真——定金到账了吗？</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>来啦？先把账对一下，再谈别的。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>跟你做生意挺顺的，要不要签个长期？友情价，只此一次。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>成，记你一笔优惠。别到处说啊。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>交情不打折，先看看你的付款记录吧。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>别怪我，你欠的账比你的城值钱。这单我接了。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>宣战？行，先把违约金算清楚。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>各位都听听：这位连定金都赖，生意场上不能这么办。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>谴责我？那这单的报价，可就要往上调了。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>数对了，成交。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>这点钱连报销都不够，回去重报。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>再加百分之十，我就当没看见你砍价。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>明智之选！不过提前说好，附加条款另算。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>不识货。这价我留给下一个客人。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>行吧，就当做了回人情——记账上。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>白要？狡兔屋不做公益。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>打下去不划算，停战吧。账回头再算。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>停战可以，赔款按条款来。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>这点就想收场？我还亏着呢。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>……这单亏大了。记得把尾款结了。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>让我的人过去，过路费好商量。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>进吧，别碰货架就行。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>我这小本经营，不接待闲人。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>长期合作？可以，先谈分成。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>签了。违约条款第三条，看清楚。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>账目没对上，先不签。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>离得近好啊，送货费都省了。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>把你的地盘告诉我，我也可以说说六分街——信息互相算钱，公平吧？</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>想来看看？可以，参观费另算。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>你在我门口摆这么多人，是来谈生意还是来砸场子的？</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>狡兔屋的使团到了，带了点小礼……回礼的行情，你懂的。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>账本上你这一栏挺好看的……继续保持，下次委托优先给你。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_NICOLE_ANY" Language="zh_Hans_CN">
+			<Text>钱不多，也没跟我做成过一笔生意，还想让我给好脸色？</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_NICOLE_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（金库够鼓，且与狡兔屋有贸易往来）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_NICOLE_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（金库拮据，且与狡兔屋没有贸易往来）</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NICOLE_NAME" Language="zh_Hans_CN">
+			<Text>报酬那一栏</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NICOLE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>只认账本上的两行：[ICON_Gold] 金币够不够鼓，以及有没有跟狡兔屋做成过生意。喜欢钱多、且与她有贸易往来的文明；厌恶钱少、且与她没有贸易往来的文明。这里说的是做成过的交易，不是商人拉出来的商路。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_TITLE" Language="zh_Hans_CN">
+			<Text>比利·奇德</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_SUBTITLE" Language="zh_Hans_CN">
+			<Text>狡兔屋的王牌枪手 · 曾经可能是个传奇（？） · 星辉骑士永不灭</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_QUOTE" Language="zh_Hans_CN">
+			<Text>「本大爷比利·奇德，上膛待命——只要薪酬到位，随时为你效劳。」</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+			<Text>一台决定去当英雄、又决定要当得很帅的智能构造体。比利·奇德是狡兔屋最快的枪，也是嗓门最大的那个：他一口一个「本大爷」，引用着没人看过的漫画台词，还会不等人吩咐就替老大挡下子弹。浮夸底下藏着一点安静的倔强——星辉骑士永不灭，这句话他从来不只是说说而已。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+			<Text>别指望在账本前找到他——他的战场是开阔的街面，和扣下扳机前的那一瞬。他话说得大，动作更快，把每一场枪战都当成自己主演的漫画高潮；可子弹永远落在该落的地方，他身后的人也永远能平安回家。想跟他打交道，先接受两件事：不出一个小时他就会管你叫「小弟」，而且他从不把一单活干到一半就撂下。本模组的文明能力与领袖能力已拟定文本，但游戏内效果尚未实装，因此本章只写人设；等效果实装后需重写此节。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+			<Text>数据库里关于他只有三行：「狡兔屋的枪手」「一个对星辉骑士痴迷到极点的智能构造体」「自称新艾利都最帅的男人」。他不像寻常的造物——造出他的是一颗会思考的心，在某个角落翻到一摞旧英雄漫画，然后斩钉截铁地认定：人，就该这么活。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+			<Text>街头把他塑成了什么模样，和他并肩开过枪的人记得更生动：一个手快嘴更快的枪手，永远在摆造型，永远在给自己的登场配旁白。他一口一个「本大爷」，一口咬定自己从不怕事，还会为了把一句警告「说得帅一点」而先打一枪示警。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+			<Text>他从不掩饰自己对星辉骑士的痴迷：搜集绝版周边、追着每一部旧作重温、连台词都能背得一字不差。有人说他幼稚，他反倒一本正经地回一句——「星辉骑士永不灭」。在他看来，这不是崇拜谁，而是一份「英雄是怎样的」的答案。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+			<Text>浮夸既是笑点，也是他的盔甲。他会告诉你智能构造体没有心脏，转头又花一整晚坚称自己没在担心伙计们，最后还是会默默站到他们门外守夜。据可靠消息，他对漫画浪漫得一塌糊涂，对流浪猫也心软得一塌糊涂，而这两样他都会面不改色地矢口否认。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+			<Text>他做起活来从不留半截：子弹落在该落的地方，委托人平安回家，报酬这才收下。他有一条不肯越的线，和整间事务所守的是同一条——有人把委托人的安危摆上桌、当作平安脱身的价码时，没等对方把话说完，他就已经回绝了。一台决定去当英雄的智能构造体，是要说到做到的。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+			<Text>若非要把他也按游戏里的名目登记成一位「领袖」，那他站在这前头的也不是什么文明，而是一间嗓门很大、枪口很稳的小事务所：开张时没宣读过章程，只有一句关于猫与寻仇的广告词，和一本怎么算都不平的账。至于能不能经得起时间考验，这种问题他从没问过。面对这份殊荣，他大约还是会照接每一单活的样子来赴约——墨镜一戴，双臂一抱，说一句早就为此刻备好的台词。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>别紧张，我只是一个路过的星辉骑士。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>哟，来了？别紧张，本大爷今天心情不错——先说说你要办什么事。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>你也是星辉骑士的粉丝？！太好了，本大爷总算找到同担了——来，握个手，从今天起就是自己人！</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>哈，算你识货！本大爷认下你这个同担了——以后星辉骑士的话题，咱们聊个痛快！</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>连星辉骑士都没看过，还想跟本大爷交朋友？先去补完二十五话再来。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>本大爷的枪口在低语——它说你的名字，配得上被星辉骑士审判。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>宣战？很好——让本大爷看看，你够不够资格站上这片战场，做我的对手。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>以星辉骑士之名——本大爷在此宣告：此人背弃信义，不配与光明同行。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>谴责本大爷？哈——那就让这颗星记住，你今天说过的话。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>成交！这批限量版星辉骑士周边归你了，错过这村可没这店。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>就这？这点钱连本大爷的限定版星辉骑士手办都买不起，回去再想想。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>再加点，本大爷就忍痛出一件初版限定——别让我说第二遍。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>明智的选择！这件星辉骑士限定版可是本大爷压箱底的宝贝。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>不识货啊。这只限量版星辉骑士手办，本大爷留着给下一个懂行的。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>行吧，就当给个面子——本大爷可不常松口。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>白要？想得美。这可是限量版星辉骑士周边，可不是白送的东西。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>打下去不划算，本大爷收手。这仗到这儿为止。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>停战？行，本大爷说话算话。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>这点就想收场？本大爷还没打够呢。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>……这单栽了。本大爷认——但别以为我就是输了。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>让本大爷的人过去，顺便带几件星辉骑士周边——路上的事好商量。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>进吧——别乱碰本大爷的星辉骑士收藏就行。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>本大爷的收藏室概不外借，闲人不接待。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>长期同盟？就是『同担』的升级版吧！本大爷求之不得——一起把星辉骑士的应援打到全世界！</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>签了！从此谁再说星辉骑士过时，本大爷第一个不答应。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>同盟？先回答本大爷一个灵魂问题——星辉骑士的必杀技叫什么名字？答不上来免谈。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>离得近好啊，本大爷出趟门就能顺道瞧瞧。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>你把你的地盘说说，本大爷也跟你换点六分街的消息——这买卖不亏。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>想参观？行啊，本大爷亲自带你逛——这排场可不多见。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>你在我门口摆这么多人，是想谈事，还是想让本大爷热热身？</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>狡兔屋的使团到了，还带了点见面礼——星辉骑士限量周边，识货的都知道多稀罕。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>你这人做事够爽快，本大爷记下了——下次有好处优先想着你。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_BILLY_ANY" Language="zh_Hans_CN">
+			<Text>又没诚意，又没交情，本大爷凭什么给你好脸色？</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_BILLY_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（出手大方、又够爽快、朋友遍天下的家伙）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_BILLY_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（科技落后、又到处树敌的家伙）</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_BILLY_NAME" Language="zh_Hans_CN">
+			<Text>星辉骑士的共鸣</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_BILLY_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>喜欢科技发达、又与众多文明结为盟友的文明；厌恶科技落后、又与四方交恶的文明。</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_BILLY" Language="zh_Hans_CN">
+			<Text>比利·奇德，狡兔屋最张扬的代理人，一位自封的星辉骑士。他从旧艾利都的一处角落而来，此后走了很远的路；如今这条路铺到了六分街——轮到您来用星辉英雄闪耀的一刻，把这条街照亮了。您的家底并不丰厚：一个总在身边打转的智能伙伴，一个永远不缺麻烦的团队，还有一股「谁有危险就该有人站出来」的信念。放手去闯吧——每一次，都有一个等着被您抓住的英雄时刻。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_TITLE" Language="zh_Hans_CN">
+			<Text>安比·德玛拉</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_SUBTITLE" Language="zh_Hans_CN">
+			<Text>狡兔屋的武力担当 · 沉默寡言 · 汉堡吞噬者</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_QUOTE" Language="zh_Hans_CN">
+			<Text>「……嗯。这单，我接。」</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+			<Text>安比·德玛拉是狡兔屋话最少的人，也是出任务时最让人安心的那个。银白的短发，总是一副平静得近乎慢半拍的眼神，听人把一长串条件说完，通常只回一句「嗯，明白了」。她不提条件、不抱怨、也不多问，只把该做的事一件件做完；等对面回过神来，委托已经结了。她唯一的破例是汉堡——吃起汉堡来，连眨眼都比平时慢。沉默不是冷淡，她把要说的话都留在了行动里。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+			<Text>别指望在她那里听到漂亮的开场白。她的汇报永远短得像一条回执：地点、目标、结果，三句说完就站回原位。可这份简短底下，是一整套不肯打折的规矩：接下的委托就要做完，答应护住的人就要护住；有人想把委托人交出去换自己脱身时，她连条件都不会听完。想跟她打交道，先接受两件事：她几乎不主动开口，但她说「明白」的时候，就已经是承诺。本模组的领袖能力尚未设计，因此本章只写人设；等能力定稿后再补写能力段落。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+			<Text>数据库里关于她只有三行：「狡兔屋的代理人」「沉默寡言、缺少过往记录」「随身带着一柄长剑」。她早年的履历几乎是一片空白，连自己也说不清从前的事；被问起时，她只是眨一下眼，回一句「不记得了」，然后继续擦剑。没有谁追问第二次——在六分街，不追问别人的来历，本来就是一条不成文的规矩。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+			<Text>街头对她的印象比档案生动：一个总站在任务现场最前头的银发少女，动作干净得几乎没有多余的话，也不给自己配什么宣传词。有人说她反应慢半拍，讲个玩笑要等上几秒才「嗯」一声；也有人说，那是因为她正腾出一只手拿着汉堡。可真到以骸扑过来的那一瞬，她比谁都先动。熟一点的街坊会说，她不是迟钝，只是把注意力全留给了真正要紧的事。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+			<Text>她把「狡兔屋」这三个字看得很重。别的代理人谈的是各自的打算，她接单时更在意「这单是谁派下来的」；老大一声令下，她连细节都不多问就会出门。任务结束回来，她会安静地把装备收好，站在门边等下一句吩咐，像一本从不合上的值班表。有人问过她为什么留在这儿，她想了很久，只答了四个字：「这儿挺好。」</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+			<Text>她的温柔也不太会用话讲出来。谁在任务里擦了伤，她会把药递过去，顺手把人往安全的那一侧拨半步；谁被摆上台面当筹码，她会先站到那人前头，再慢慢说一句「不妥」。有人忙到顾不上吃饭，她会把手里那份还热着的汉堡递过去，自己低头继续擦剑。她记得每一单活里该护住的人——这些她从不提，却一件都没忘。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+			<Text>她拒绝事情的方式同样安静。不拍桌子，不抬高声音，只把剑往身前一横，说一句「不行」。有人许以重利要她交出委托人的位置，有人拿「别连累大家」劝她松口，她的回答始终没变过：接了这单，就得把人带回来。这条线她从来不拿来谈条件，也不拿来换人情。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+			<Text>若非要把她也按游戏里的名目登记成一位「领袖」，那她站在这前头的，依旧不是什么宏大的名号，而是一间门上贴满委托单的小事务所：开张时没宣读过章程，只有一句关于猫与寻仇的广告词，和一张总也擦不干净的桌子。面对这份殊荣，她大约还是会照接每一单活的样子来赴约——点一下头，把剑收好，咬一口汉堡，轻声说一句早就备好的回答。</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_ANBY" Language="zh_Hans_CN">
+			<Text>安比·德玛拉，狡兔屋话最少的代理人。银白的短发，一柄长剑，一只总也吃不完的汉堡，接单时只回一句「嗯，明白了」；她不提条件、不抱怨，也不追问从前的事。六分街一间不大的办公室给她留了张桌子、一份值班表，也留了一条不肯退让的线：接下的委托，就得把人带回来。从今往后，轮到您来替她把这句话，一站一站地走下去。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（抬眼，手按在剑柄上）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（伸手接过委托单，另一只手拿着汉堡）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（迟疑半拍，把手里多出来的汉堡递过去）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（接过汉堡，低头咬了一口）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（把汉堡袋往身后收了收，侧身避开）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（拔刀，横在身前）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（拔刀）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（把剑收回鞘里，没再看对方）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（抬眼，指尖轻敲剑柄）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（伸手接过文件）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……不行。」（把文件推回去）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（指尖点了点其中一行）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（点头，收下）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……不妥。」（合上文件，放回桌面）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（一顿，点头）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……不行。」（伸手挡在前头）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（收剑入鞘）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（点头）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（手仍按在剑柄上）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……」（垂下剑，单膝点地）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（侧身让开半步）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（低头借过）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……不行。」（伸手拦住）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（一手拿汉堡，一手伸出来）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（把汉堡分了一半过去）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……还早。」（咬了口汉堡，摇摇头）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（抬手晃了晃手里的汉堡）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（摊开地图，一只手还拿着汉堡）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（侧身让路）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（拔刀半寸，停住）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「嗯。」（使团递上汉堡，她接过）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……嗯。」（咽下最后一口汉堡，轻轻点头）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_ANBY_ANY" Language="zh_Hans_CN">
+			<Text>「……。」（转身背对）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_ANBY_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（守约定、办事利落、从不把委托人交出去的家伙）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_ANBY_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（反复变卦、把人当筹码的家伙）</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_ANBY_NAME" Language="zh_Hans_CN">
+			<Text>安静的距离</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_ANBY_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>喜欢较少参与国际事务的文明；厌恶较多参与国际事务的文明。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_TITLE" Language="zh_Hans_CN">
+			<Text>猫宫·又奈</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_SUBTITLE" Language="zh_Hans_CN">
+			<Text>灵巧的猫希人刺客 · 好奇心过剩 · 大青花鱼天下第一</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_QUOTE" Language="zh_Hans_CN">
+			<Text>「最好吃的青花鱼，永远是还没吃到的那一条~」</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+			<Text>活泼调皮会耍坏，你的钱包她也爱——这不是玩笑。猫宫·又奈，通常自称「猫又」，狡兔屋最好动的一位：两条尾巴，两把匕首，一股过剩的好奇心，再危险的空洞也敢往里钻，只为看看那边有什么。「猫爱吃鱼」据说是不正确的刻板印象，可她确实爱吃鱼，还咬定最好吃的青花鱼永远是还没吃到的那一条。小坏归小坏，她认下的人，谁也别想拿去换条件。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+			<Text>别指望她把一场谈判从头坐到尾。她会先绕着你的桌子转半圈，看看有什么亮晶晶的，再在你开口前把条件猜个八九不离十。可这份跳脱底下，是一整套不肯打折的规矩：接下的委托就要做完，答应护住的人就要护住；有人想把委托人交出去换自己脱身时，她连条件都不会听完。想跟她打交道，先接受两件事：她盯上的东西自己会开口要，以及她笑着答应下来的事，一件都不会落空。本模组的领袖能力尚未设计，因此本章只写人设；等能力定稿后再补写能力段落。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+			<Text>数据库里关于她只有三行：「狡兔屋的代理人」「猫希人，两条尾巴」「目前最感兴趣的东西是别人的钱包」。她自小在新艾利都一处老牌帮派里长大，被一位老大当作自家孩子照料；后来因为一些想不明白的事，她自己走掉了，独自在外面漂泊了很久。再往后，一连串谁也说不清来龙去脉的差事，把她带到了六分街的这间小事务所，成了这里的第三位雇员。没有谁追问过她从哪来——在六分街，不追问别人的来历，本来就是一条不成文的规矩。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+			<Text>街头对她的印象比档案生动：一个活泼调皮、会耍点无伤大雅小坏的少女，身手矫健，行事大胆，铃铛一响人已经在屋顶上了。她对外界怀有近乎过剩的好奇，经历过不少「好奇心害死猫」的瞬间，也见识过许多不能说的秘密。有人说「猫爱吃鱼」是刻板印象，她听见了只会晃晃尾巴——因为她确实爱吃鱼，上一顿青花鱼自助到现在还挂在嘴边。街坊的提醒很实在：与她相处时，请时刻关注自己钱包的去向。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+			<Text>她把「狡兔屋」这三个字看得很重。别人接单先谈报酬，她先问有没有意思、能不能顺路看看没去过的地方；答应下来的事却从不撂挑子，任务一结束就溜回办公室，把顺手拿走的亮晶晶小玩意一件件摆回原处——猫的报恩，她做起来一脸理所当然。有人问过她为什么留在这儿，她想都没想，尾巴先翘了起来：「这儿有鱼，还有……反正能回来。」野猫终于也有了可以回去的地方，那里通常被叫做「家」。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+			<Text>她的温柔也不肯好好说出口。谁在任务里擦了伤，她会把不知从哪顺来的绷带丢过去，装作本来就没打算留；谁忙到顾不上吃饭，她会把还热着的青花鱼分一半递过去，嘴里硬说「我不爱吃鱼，真的」。她记得每一单活里该护住的人，也记得谁请过她一顿鱼——这些都是她不说的事，却一件都没漏。至于被她顺走的钱包，通常第二天就会回到原处，里面还会多一条小鱼干。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+			<Text>她拒绝事情时难得不笑。不开玩笑，也不伸爪子，只把匕首往身前一横，说一句「这个不行喵」。有人许以重利要她交出委托人的位置，有人拿「别连累大家」劝她松口，她的回答始终没变过：接了这单，就得把人带回来。野猫最清楚被人随手丢掉是什么滋味。这条线她从来不拿来谈条件，也不拿来换人情，哪怕对面摆的是一整篓青花鱼。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+			<Text>若非要把她也按游戏里的名目登记成一位「领袖」，那她站在这前头的，依旧不是什么宏大的名号，而是一间门上贴满委托单的小事务所：开张时没宣读过章程，只有一句关于猫与寻仇的广告词，和一本怎么算都不平的账。面对这份殊荣，她大约还是会照接每一单活的样子来赴约——先伸爪翻翻你的口袋，再把顺走的钱包晃回来，笑着说一句早就备好的话：最好吃的青花鱼，永远是还没吃到的那一条~</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>我叫猫又，狡兔屋的代理人。咦，你的钱包是不是在抖？算了，先说说你找我来干什么喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>又来啦？上回说好的青花鱼可还没请呢，先把正事办完再算喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>跟你打交道挺有意思的，交个朋友怎么样？条件只有一个：请客要请大青花鱼喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>成交！从今天起你就是自己人了，钱包我也可以顺手替你看着喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>现在还不行啦，我这边的委托排得满满的，改天再来问吧喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>这单我接了。谁让你把委托人摆上桌当筹码的，那就没什么好谈的了喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>要打架？行呀，不过我可不会先打招呼，你最好现在就把钱包捂紧喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>各位都听听：这位连小鱼干都要赖，生意场上可不能这么办喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>谴责我？那接下来你可要小心自己的钱包了，我可不是说着玩的喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>数对了，成交！这单我接得很爽快，下次也照这个价来喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>就这点？连一条青花鱼都买不起，回去再想想条件吧喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>再加一点点就好，就一点点，我保证这是最后一句还价喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>明智之选！附加条款我可没细看，不过你既然敢拿来，我就敢签喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>不识货，这价我留给下一个客人了，你慢慢想喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>行吧，就当是猫的报恩，不过这笔我记在账上，别装作忘了喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>白要？猫猫的口袋可是只进不出的，你换个说法再来吧喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>打下去不划算，停战吧，赔款怎么算我们另外再谈喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>停战可以，鱼干拿来就行，其余的我不计较喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>这点就想收场？我还饿着呢，至少添一篓青花鱼再说喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>这单亏大了，钱包我还给你，鱼干就当医药费了喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>让我的人过去嘛，路上的东西随便看看，过路费好商量喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>进吧进吧，别碰鱼篓就行，其余地方随你逛喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>今天不接待闲人，我正忙着晒太阳和数钱，改天吧喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>长期合作？那不就是一起分鱼干嘛，我最擅长这个了，成交喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>签了！喏，这是回礼，一条顶好的青花鱼，别弄丢了喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>同盟还早啦，先把上次的鱼干结了，我们再谈正事喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>离得近好呀，串门顺路，有好吃的也能趁热送过来喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>把你的地盘说说嘛，我拿六分街的秘密跟你换，保证不亏喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>想来参观？可以呀，参观费嘛……你先猜猜看喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>你在我门口摆这么多人，是来谈事，还是来让我伸爪子的？说清楚喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>狡兔屋的使团到了，带了一篓青花鱼当见面礼，回礼的行情你懂的喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>你这人挺有意思的，下次好玩的委托优先给你，报酬照旧另算喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_NEKO_ANY" Language="zh_Hans_CN">
+			<Text>又不带鱼，又不带好玩的，还想让我给好脸色？想得美喵。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_NEKO_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（改良了最多海洋资源、鱼篓从不空着的家伙）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_NEKO_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（只改良陆地资源、鱼篓里一条鱼都没有的家伙）</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_NEKO" Language="zh_Hans_CN">
+			<Text>猫宫·又奈，狡兔屋好奇心最盛的雇员。两条尾巴、两把匕首，还有一只永远看不住的钱包；再危险的空洞也敢往里钻，只为看看那边有什么。她曾在街头的老帮派里被当作自家孩子养大，又为了想不明白的事独自出走，直到六分街一间不大的办公室给了她一个能回去的地方。从今往后，轮到您来陪她把那条「最好吃的青花鱼」，一单一单地找下去——请记得看好自己的钱包。</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NEKO_NAME" Language="zh_Hans_CN">
+			<Text>大青花鱼</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NEKO_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>喜欢改良最多海洋资源的文明；讨厌只改良陆地资源的文明。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NEKO_NAME" Language="zh_Hans_CN">
+			<Text>刃爪强袭</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NEKO_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>《刃爪强袭》[NEWLINE]《猎鸟技巧》：所有单位无视控制区，城市无法被围攻。[NEWLINE]《猫鼠游戏》：单位战斗时，若自身攻击力高于敌人，则额外 +5 [ICON_Strength] 战斗力。[NEWLINE]《好奇的左尾》：鱼资源被改良后，额外 +2 [ICON_Food] 食物、+2 [ICON_Amenities] 宜居度、+1 [ICON_Culture] 文化值；水域单元格能为区域提供标准的相邻加成；水域单元格每过一个时代便 +2 [ICON_Food] 食物、+1 [ICON_Production] 生产力、+1 [ICON_Science] 科技值、+1 [ICON_Culture] 文化值。[NEWLINE]《磨爪》：使用 [ICON_Gold] 金币购买军事单位时获得 25% 折扣；军事单位获得的经验值 +25%。[NEWLINE]《幸运的右尾》：建造港口及其中的建筑时 +50% [ICON_Production] 生产力加成；拥有港口的城市所有水域单元格 +1 [ICON_Production] 生产力，所有区域 +1 [ICON_Food] 食物 +2 [ICON_Production] 生产力；拥有港口的城市使用 [ICON_Gold] 金币购买平民单位时价格减半。[NEWLINE]《捕食者血统》：军事单位击杀敌人时，有 50% 概率把敌人转化为建造者并俘获；建造者处于港口区域时，能够消耗自身剩余劳动力为城市生产推进进度，每消耗一点劳动力便推进 5%。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_TITLE" Language="zh_Hans_CN">
+			<Text>星徽·比利·奇德</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_SUBTITLE" Language="zh_Hans_CN">
+			<Text>狡兔屋的星徽骑士 ·骑上我心爱的小摩托 · 希望妮可老大不要打我</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_QUOTE" Language="zh_Hans_CN">
+			<Text>「星徽骑士不挑舞台。巷口、天台、没人肯去的角落——只要有人喊一声，本大爷就到。」</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_CAPSULE_BODY" Language="zh_Hans_CN">
+			<Text>星徽·比利·奇德，六分街那个爱摆姿势、嗓门很大的家伙，也是把“帅”看得比输赢更重的人。他曾系着外环卡吕冬的红围巾，闯出过让对手先怯三分的名声；后来队伍散了，红围巾被收进箱底，他也学会了在平凡日子里做一个被人需要的人。如今白毛领重新扬起，红围巾又回到颈间——不是为再当谁的传说，只因有些被笑话过的梦，总得有人站在前头守着。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_DETAILED_BODY" Language="zh_Hans_CN">
+			<Text>他看上去不太像人们想象中的英雄：爱听夸奖，听见镜头响会比谁都先摆好姿势；被人多看两眼，就忍不住把“本大爷”三个字说得更响。可只要真有人被逼到墙角，那些弯弯绕绕的玩笑就会忽然收起来。伸出去的手很稳，挡在前面的肩膀也不会挪。问他为什么，他大概会歪着头说：这事不做，回头照镜子会觉得不够帅。星徽骑士的规矩在他这里并不复杂——被嘲笑的梦要有人守，走在前头的人不能回头把同伴落下。他不保证自己永远正确，但轮到他站出来的时候，他不会躲。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_1" Language="zh_Hans_CN">
+			<Text>外环的风沙里，曾有一支叫卡吕冬的车队。那里的人说，最不好惹的不是车头，而是那条迎风飘的红围巾。年轻的比利·奇德就系着它。他打赢过许多旁人不敢接的硬仗，名字被越传越响，最后传成一个让对手先怯三分的名号。人们只看见“红围巾”三个字有多管用，却很少有人问过，那个被推在名字前头的年轻人，究竟想成为一把好用的枪，还是别的什么。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_2" Language="zh_Hans_CN">
+			<Text>后来，卡吕冬散了。有人离开，有人留下，风把车辙一点点填平。那条红围巾没有立刻跟他走进六分街，而是被叠好压在箱子最底下。外头的人偶尔还提起“红围巾”的旧事，他听见了也不接话，只把话题岔到别处。不是不怀念，只是他比谁都清楚：被害怕和被相信不是一回事；要当英雄，不能靠别人发抖来证明。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_3" Language="zh_Hans_CN">
+			<Text>六分街收留了他。这里没人追问一条旧围巾曾经属于谁，也没人要求他随时像一把上了膛的枪。他接活、抢着付账、给旧漫画摆最显眼的位置，听见街坊喊一声就探头出来。他把这些琐碎日子过得很认真：帮人找回走丢的猫，替熟客顶过麻烦，在暴雨里把伞往别人那边偏。星徽骑士的戏还在电视里重播，而他慢慢明白，英雄故事从来不止一种开场。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_4" Language="zh_Hans_CN">
+			<Text>再后来，他从箱底翻出了那条红围巾。有人以为那不过是一身更威风的行头，是为了再次出风头；他也没急着解释，只低头把结系紧，白毛领叫风掀起来，像一面终于肯展开的旗。只有极熟的人看得出，他这次不为当回常胜冠军，也不为向旧名字讨个说法。他只是走过足够长的夜路，知道有人在暗处等人拉一把的时候，不能总指望电视里的英雄及时赶到。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_5" Language="zh_Hans_CN">
+			<Text>星徽骑士在他这里，不是一句永远漂亮的口号。他知道自己贪玩、爱现，偶尔还会把台词念错，也知道“帅”这个字挡不住一场硬仗。可每逢要有人让路、要有人挡一下、要有人在所有人都沉默时装作毫不紧张地走出来，他还是会先把红围巾理好，或者先摆一个只有他自己觉得满分的姿势。等姿势摆完，正事也绝不会落下。对他来说，勇敢不是从不害怕，而是手心冒了汗，仍然站在该站的位置上。</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_6" Language="zh_Hans_CN">
+			<Text>若有人非要问他，每次出场前为什么要喊那么长一串开场白，他大概会清清嗓子当场再演一遍，再因为超时匆匆收尾。可若问他在守着什么，他反而会认真想一会儿，然后给出一个再普通不过的回答：那些笑过之后还愿意相信的东西，那些被说不切实际却仍有人偷偷攥在手里的梦，还有约好了要一起回家的人。至于“星徽·比利·奇德”这个名字够不够响——他早就想通了，名字不过是披风外面的扣子，真正要紧的，是风来时敢不敢把披风披上。</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「别紧张，只是路过的星徽骑士——等等，这句是不是太老套了？……算了，帅就行。你这边有什么需要帮忙的吗？」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「住得近好啊，哪条巷子里有人喊一声，本大爷翻个墙就能赶到——顺便还能挑个帅点的落地姿势。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「拿消息换消息，公平。不过先说好，本大爷只换能帮上忙的情报，不拿谁的家底出来当筹码。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「想参观？行，跟紧点。本大爷亲自带路，你可得认真看——这种机会可不常有。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「来得正好，本大爷刚把姿势摆好。先谈正事，耍帅的部分留到最后再讲。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「狡兔屋的使团到了。别紧张，本大爷今天不是来砸场的——虽然这身打扮确实很像。我们带了点诚意，也带了耳朵，你先说。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「本大爷看上的是你做事的样子：该站出来时不往后缩，身边人也护得牢牢的。这种帅法，值得交个朋友。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「哈哈，有眼光！那以后就是朋友了。事先声明，本大爷交朋友不看身份排场，只看你下次还敢不敢站对地方。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「朋友不是今天握手、明天就能拿来挡枪的东西。等你真把身边人看得比自己那点面子重，再来找本大爷聊。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「你踩到不该踩的底线了。本大爷不站在这儿跟你讲大道理——但有人要被护住的时候，我一步都不会让。准备好吧。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「想动手？行，本大爷奉陪。不过把不相干的人牵连进来，可就不帅了。你要打，就冲着我来。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「本大爷原以为你只是不好相处，没想到你把弱者当垫脚石还能笑得出来。这种戏码，连反派都嫌难看。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「谴责本大爷？随你。可别指望我为了让你顺眼，就把该护的人丢在身后——那不是本大爷的戏路。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「带这么多人到本大爷门口，是来谈事，还是想看我热身？先把来意说明白，别让大伙都下不了台。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「成交。价钱谈妥了，答应的事本大爷一件不少地办到——这跟喜不喜欢你没关系，跟帅不帅有关系。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「这条件本大爷不接。不是嫌钱少，是照你这么办，回头照镜子都觉得这张脸没法要。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「再添一点，给彼此都留个下台的位置。别让本大爷觉得这单接得不痛快。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「行，就按这个来。你可别让本大爷回去翻合同翻到失眠——说好的事，就好好做到。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「你开的价，是在赌本大爷没得选。可惜了，本大爷最不缺的就是站起来走人的勇气。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「拿去。别误会，本大爷不是怕你，只是不想为这点东西让谁在中间为难。记住这份面子是谁给的。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「想白拿？你总得有个能说服本大爷的理由。光靠摆出这副理所当然的脸，可换不来星徽骑士的东西。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「再打下去，受伤的只会是更多不该被卷进来的人。本大爷先收手。这不算认输，算我想明白了。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「停战？好。把武器放下之后，再好好谈谈怎么补偿那些被波及的人。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「这种条件也叫和平？本大爷没兴趣陪你把一场糊弄演完。回去重新拟一份像样的。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「……这局是本大爷输了。别摆出那种表情，英雄也有摔跤的时候。只要还站得起来，下一场就还没完。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「借个道。本大爷只是路过看看，要是碰巧有人需要帮忙，也不介意顺手管一管。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「欢迎。随便看，别乱翻收藏柜就行——那里面的宝贝，可都是本大爷的命根子。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「今天不方便。屋里有人在休息，本大爷得替他们看着门，改天再请你来。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「同盟？就是以后你被人欺负，本大爷替你出头；本大爷回头，你也别装作没看见——听起来很帅，干不干？」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「签了！以后谁敢动你，先问过本大爷的——不对，先问过星徽骑士的名号。放心吧，这名字借你用。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「同盟不是一起拍照摆姿势。真到了要挨打的时候不后退，再来跟本大爷谈这个。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「你做事不拖泥带水，答应过的事也放在心上。这年头，肯把“说到做到”写在行动里的人，不多，挺帅的。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_STARBILLY_ANY" Language="zh_Hans_CN">
+			<Text>「嘴上说得漂亮，转头就把旁人推到前头挨着。本大爷不讨厌明着来的对手，最看不上的就是这一套。」</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_STARBILLY_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（会把弱小护在身后、说了就做到、跌倒了还能笑着站起来的人）</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_STARBILLY_REASON_ANY" Language="zh_Hans_CN">
+			<Text>（拿旁人当垫脚石、还把别人的梦想当笑话的人）</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_STARBILLY_NAME" Language="zh_Hans_CN">
+			<Text>小摩托的工业巡礼</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_STARBILLY_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>喜欢拥有最多工业区的文明；讨厌不关注工业区的文明。</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_STARBILLY_NAME" Language="zh_Hans_CN">
+			<Text>骑士飞踢</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_STARBILLY_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>《骑士飞踢》[NEWLINE]《英雄登场》：建立首都后获得特殊单位“星徽·比利”：4 [ICON_Movement] 移动力、20 [ICON_Strength] 近战攻击力、25 [ICON_Ranged] 远程攻击力、1 [ICON_Range] 射程；被击杀时保留 1 点体力值并撤退至首都；每完成一项科技，+1 [ICON_Strength] 战斗力。该单位走轻骑兵晋升路线。[NEWLINE]《荒原机兵》：沙漠单元格 +3 [ICON_Production] 生产力、+2 [ICON_Food] 食物、+1 [ICON_Faith] 信仰。[NEWLINE]《骑士精神》：军事单位受伤后不会受到 [ICON_Strength] 战斗力减益。[NEWLINE]《审判底火》：单位与信仰不同宗教或没有宗教信仰的单位战斗时，+10 [ICON_Strength] 战斗力。[NEWLINE]《辉光武装》：可使用 [ICON_Gold] 金币为单位完成晋升；首次花费为该单位本次晋升所需经验值的 2 倍，此后每次以此方式晋升时所需金币翻倍。[NEWLINE]《星徽骑士》：创立宗教后，所有单位 +1 [ICON_Movement] 移动力。特殊单位“星徽·比利”每次进攻时都会将敌方单位击退到其后方的单元格；若被击退的敌方单位无法后退，则额外受到星徽·比利 50% 的伤害。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_SIEGE_STRENGTH_BASE_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（增压强化弹）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_SIEGE_STRENGTH_MACH_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（增压强化弹·机械）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_EROSIVE_STRENGTH_PREVIEW" Language="zh_Hans_CN">
+			<Text>{1_Amount} [ICON_Strength] 战斗力（侵蚀能量场）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_BILLY_RANGED_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（游斗射术）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_SCIENCE" Language="zh_Hans_CN">
+			<Text>相邻水域单元格 +1 科技值</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_FAITH" Language="zh_Hans_CN">
+			<Text>相邻水域单元格 +1 信仰值</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_PRODUCTION" Language="zh_Hans_CN">
+			<Text>相邻水域单元格 +1 生产力</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_CULTURE" Language="zh_Hans_CN">
+			<Text>相邻水域单元格 +1 文化值</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_CAT_AND_MOUSE_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（猫鼠游戏：战力高于敌人）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_CAT_AND_MOUSE_BACK_PREVIEW" Language="zh_Hans_CN">
+			<Text>{1_Amount} [ICON_Strength] 战斗力（猫鼠游戏：敌强于己，抵消）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_STARBILLY_JUDGMENT_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《审判底火》：对手信奉不同宗教或没有宗教信仰）</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_NO_UNIT" Language="zh_Hans_CN">
+			<Text>《辉光武装》：选中己方拥有晋升树的单位后，可用 [ICON_Gold] 金币购买下一次晋升。</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_READY" Language="zh_Hans_CN">
+			<Text>《辉光武装》：花费 {1} [ICON_Gold] 金币购买下一次晋升资格（升到下一级需 {2} 经验；本次金币倍率 x{3}）。已有零散经验不抵扣金币花费。点击后选择晋升。</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_NOT_ENOUGH_GOLD" Language="zh_Hans_CN">
+			<Text>《辉光武装》：购买下一次晋升资格需要 {1} [ICON_Gold] 金币（升到下一级需 {2} 经验；本次金币倍率 x{3}）。国库不足；已有零散经验不抵扣花费。</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_ALREADY_READY" Language="zh_Hans_CN">
+			<Text>《辉光武装》：该单位已有待选择的晋升，请直接使用原版晋升按钮。</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_MAXED" Language="zh_Hans_CN">
+			<Text>《辉光武装》：该单位已达到最高晋升等级，无法继续购买。</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_UNAVAILABLE" Language="zh_Hans_CN">
+			<Text>《辉光武装》：该单位不能通过金币购买晋升。</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_READY" Language="zh_Hans_CN">
+			<Text>《捕食者血统》：消耗 1 点劳动力，为“{2}”推进 {1} [ICON_Production] 生产力（按其总成本 {3} [ICON_Production] 的 5% 计算）。剩余劳动力：{4}。</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_NOT_HARBOR" Language="zh_Hans_CN">
+			<Text>《捕食者血统》：建造者必须站在己方城市所属港口区域所在的单元格上。</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_NO_CHARGES" Language="zh_Hans_CN">
+			<Text>《捕食者血统》：该建造者已没有剩余劳动力。</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_NO_PRODUCTION" Language="zh_Hans_CN">
+			<Text>《捕食者血统》：拥有该港口的城市当前没有正在进行的生产项目。</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_UNAVAILABLE" Language="zh_Hans_CN">
+			<Text>《捕食者血统》：当前无法使用该能力。</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_STARBILLY_NAME" Language="zh_Hans_CN">
+			<Text>星徽·比利·奇德</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_INFO_LEADER_STARBILLY" Language="zh_Hans_CN">
+			<Text>星徽·比利，六分街的灯又亮起来了。你总说帅不帅比赢不赢更要紧，可每逢真有人需要你，你还是会先系紧红围巾，站到前面去。骑上心爱的小摩托，带上狡兔屋的伙伴出发吧。这条路也许会被人笑作不切实际的梦，但星徽骑士从不挑舞台——只要你还肯向前冲，被你护在身后的人，就永远有一个可以回去的地方。</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_STARBILLY_HERO_NAME" Language="zh_Hans_CN">
+			<Text>星徽·比利</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_STARBILLY_HERO_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>4 [ICON_Movement] 移动力、20 [ICON_Strength] 近战攻击力、25 [ICON_Ranged] 远程攻击力、1 [ICON_Range] 射程；被击杀时保留 1 点体力值并撤退至首都；每完成一项科技，+1 [ICON_Strength] 战斗力。该单位走轻骑兵晋升路线。</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_STARBILLY_TECH_NAME" Language="zh_Hans_CN">
+			<Text>英雄登场</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_STARBILLY_TECH_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+1 [ICON_Strength] 战斗力（每完成一项科技）。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_STARBILLY_TECH_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《英雄登场》）</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_BILLY_PUNISHER_PREVIEW" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（星辉-惩戒弹药）</Text>
+		</Row>
+		<Row Tag="LOC_GH_WONDER_BUY_TOOLTIP" Language="zh_Hans_CN">
+			<Text>《狡兔智慧》：花费 {1} 金币立即完成「{2}」（2 × 剩余 {3} 生产力）</Text>
+		</Row>
+		<Row Tag="LOC_GH_WONDER_BUY_TOOLTIP_NONE" Language="zh_Hans_CN">
+			<Text>《狡兔智慧》：选中正在建造奇观的狡兔屋城市后，可用 2 倍于剩余生产力的金币立即完成</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_READY" Language="zh_Hans_CN">
+			<Text>《快充模式》：消耗 {1} 点 [ICON_Power] 电力，为「{2}」注入 {3} [ICON_Production] 生产力（1 点 [ICON_Power] 电力 = 300 [ICON_Production] 生产力）。使用后冷却 5 回合。当前可用电力：{4} 点。</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_COOLDOWN" Language="zh_Hans_CN">
+			<Text>《快充模式》：冷却中，还需 {1} 回合。</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_LOW_POWER" Language="zh_Hans_CN">
+			<Text>《快充模式》：本城当前没有可用 [ICON_Power] 电力（完成当前生产最多需要 {1} 点）。</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_NONE" Language="zh_Hans_CN">
+			<Text>《快充模式》：请先为城市选择一个生产项目。</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_OFFICE_NAME" Language="zh_Hans_CN">
+			<Text>狡兔万事屋</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_OFFICE_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>狡兔万事屋特色建筑。影响力点数每回合+1，以获得城邦 [ICON_Envoy] 使者。建成时获得1名 [ICON_Envoy] 使者。</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_BILLY_IZ_RELIC_NAME" Language="zh_Hans_CN">
+			<Text>失落技术遗物槽座</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_BILLY_IZ_RELIC_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>《失落技术构造体》的隐藏遗物槽承载结构。为已建成的工业区提供1个遗物槽位；工业区内的普通建筑不会获得遗物槽位。</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_TUNNELER_NAME" Language="zh_Hans_CN">
+			<Text>盗洞客</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_TUNNELER_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>狡兔屋特色单位，替代侦察兵。4 [ICON_Movement] 移动力；无视控制区；攻击蛮族时 +10 [ICON_Strength] 战斗力。</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_IGNORE_ZOC_NAME" Language="zh_Hans_CN">
+			<Text>如入无人</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_IGNORE_ZOC_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>无视控制区。</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_NAME" Language="zh_Hans_CN">
+			<Text>蛮族猎人</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>攻击蛮族时 +10 [ICON_Strength] 战斗力。</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_CLASS_GH_ANBY_TRAINED_NAME" Language="zh_Hans_CN">
+			<Text>训练有素</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_1_NAME" Language="zh_Hans_CN">
+			<Text>训练有素 I</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_1_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+1 [ICON_Strength] 战斗力（《训练有素》：每经过一回合 +1，最多 +5）。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_1" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《训练有素》第 1 回合，累计 +1）</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_2_NAME" Language="zh_Hans_CN">
+			<Text>训练有素 II</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_2_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+1 [ICON_Strength] 战斗力（《训练有素》：每经过一回合 +1，最多 +5）。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_2" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《训练有素》第 2 回合，累计 +2）</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_3_NAME" Language="zh_Hans_CN">
+			<Text>训练有素 III</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_3_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+1 [ICON_Strength] 战斗力（《训练有素》：每经过一回合 +1，最多 +5）。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_3" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《训练有素》第 3 回合，累计 +3）</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_4_NAME" Language="zh_Hans_CN">
+			<Text>训练有素 IV</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_4_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+1 [ICON_Strength] 战斗力（《训练有素》：每经过一回合 +1，最多 +5）。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_4" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《训练有素》第 4 回合，累计 +4）</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_5_NAME" Language="zh_Hans_CN">
+			<Text>训练有素 V</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_5_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+1 [ICON_Strength] 战斗力（《训练有素》：每经过一回合 +1，最多 +5）。</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_5" Language="zh_Hans_CN">
+			<Text>+{1_Amount} [ICON_Strength] 战斗力（《训练有素》第 5 回合，累计 +5）</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

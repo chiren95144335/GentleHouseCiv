@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../CivTech/Libs/ForgeUI/ForgeUI_Assets/Controls.xsd">
+	<Button ID="GH_RadiantArmamentButton" Size="44,53" Texture="UnitPanel_ActionButton" ToolTip="" Hidden="1">
+		<Label ID="GH_RadiantArmamentGoldIcon" Anchor="C,C" Offset="0,-2" Style="FontNormal22" FontStyle="Glow" ColorSet="ResGoldLabelCS" String="[ICON_GoldLarge]"/>
+	</Button>
+</Context>

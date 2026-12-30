@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="UNIT_GH_TUNNELER" Kind="KIND_UNIT"/>
+		<Row Type="TRAIT_CIVILIZATION_UNIT_GH_TUNNELER" Kind="KIND_TRAIT"/>
+		<Row Type="ABILITY_GH_TUNNELER_IGNORE_ZOC" Kind="KIND_ABILITY"/>
+		<Row Type="ABILITY_GH_TUNNELER_BARBARIAN_BONUS" Kind="KIND_ABILITY"/>
+	</Types>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_UNIT_GH_TUNNELER" Name="LOC_UNIT_GH_TUNNELER_NAME"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" TraitType="TRAIT_CIVILIZATION_UNIT_GH_TUNNELER"/>
+	</CivilizationTraits>
+	<Units>
+		<Row UnitType="UNIT_GH_TUNNELER"
+			Name="LOC_UNIT_GH_TUNNELER_NAME"
+			Description="LOC_UNIT_GH_TUNNELER_DESCRIPTION"
+			BaseSightRange="2"
+			BaseMoves="4"
+			Combat="15"
+			RangedCombat="0"
+			Range="0"
+			Bombard="0"
+			Domain="DOMAIN_LAND"
+			FormationClass="FORMATION_CLASS_LAND_COMBAT"
+			Cost="35"
+			CanCapture="1"
+			CostProgressionModel="NO_COST_PROGRESSION"
+			CostProgressionParam1="0"
+			PromotionClass="PROMOTION_CLASS_RECON"
+			InitialLevel="1"
+			NumRandomChoices="0"
+			CanTrain="1"
+			PurchaseYield="YIELD_GOLD"
+			MustPurchase="0"
+			Maintenance="0"
+			Stackable="0"
+			PseudoYieldType="PSEUDOYIELD_UNIT_EXPLORER"
+			ZoneOfControl="1"
+			AdvisorType="ADVISOR_GENERIC"
+			CanEarnExperience="1"
+			TraitType="TRAIT_CIVILIZATION_UNIT_GH_TUNNELER"/>
+	</Units>
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_GH_TUNNELER" ReplacesUnitType="UNIT_SCOUT"/>
+	</UnitReplaces>
+	<Tags>
+		<Row Tag="CLASS_GH_TUNNELER" Vocabulary="ABILITY_CLASS"/>
+	</Tags>
+	<TypeTags>
+		<Row Type="UNIT_GH_TUNNELER" Tag="CLASS_RECON"/>
+		<Row Type="UNIT_GH_TUNNELER" Tag="CLASS_REVEAL_STEALTH"/>
+		<Row Type="UNIT_GH_TUNNELER" Tag="CLASS_GH_TUNNELER"/>
+		<Row Type="ABILITY_GH_TUNNELER_IGNORE_ZOC" Tag="CLASS_GH_TUNNELER"/>
+		<Row Type="ABILITY_GH_TUNNELER_BARBARIAN_BONUS" Tag="CLASS_GH_TUNNELER"/>
+	</TypeTags>
+	<UnitAbilities>
+		<Row UnitAbilityType="ABILITY_GH_TUNNELER_IGNORE_ZOC"
+			Name="LOC_ABILITY_GH_TUNNELER_IGNORE_ZOC_NAME"
+			Description="LOC_ABILITY_GH_TUNNELER_IGNORE_ZOC_DESCRIPTION"
+			Inactive="0" ShowFloatTextWhenEarned="0" Permanent="1"/>
+		<Row UnitAbilityType="ABILITY_GH_TUNNELER_BARBARIAN_BONUS"
+			Name="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_NAME"
+			Description="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_DESCRIPTION"
+			Inactive="0" ShowFloatTextWhenEarned="0" Permanent="1"/>
+	</UnitAbilities>
+	<Modifiers>
+		<Row ModifierId="GH_TUNNELER_IGNORE_ZOC"
+			ModifierType="MODIFIER_PLAYER_UNIT_ADJUST_IGNORE_ZOC"/>
+		<Row ModifierId="GH_TUNNELER_BARBARIAN_BONUS"
+			ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"
+			SubjectRequirementSetId="REQUIREMENTS_OPPONENT_IS_BARBARIAN"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_TUNNELER_IGNORE_ZOC" Name="Ignore" Value="1"/>
+		<Row ModifierId="GH_TUNNELER_BARBARIAN_BONUS" Name="Amount" Value="10"/>
+	</ModifierArguments>
+	<ModifierStrings>
+		<Row ModifierId="GH_TUNNELER_BARBARIAN_BONUS" Context="Preview" Text="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_DESCRIPTION"/>
+	</ModifierStrings>
+	<UnitAbilityModifiers>
+		<Row UnitAbilityType="ABILITY_GH_TUNNELER_IGNORE_ZOC" ModifierId="GH_TUNNELER_IGNORE_ZOC"/>
+		<Row UnitAbilityType="ABILITY_GH_TUNNELER_BARBARIAN_BONUS" ModifierId="GH_TUNNELER_BARBARIAN_BONUS"/>
+	</UnitAbilityModifiers>
+</GameInfo>

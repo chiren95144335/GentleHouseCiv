@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Requirements>
+		<Row RequirementId="GH_REQ_CITY_HAS_INDUSTRIAL_ZONE" RequirementType="REQUIREMENT_CITY_HAS_DISTRICT"/>
+	</Requirements>
+	<RequirementArguments>
+		<Row RequirementId="GH_REQ_CITY_HAS_INDUSTRIAL_ZONE" Name="DistrictType" Value="DISTRICT_INDUSTRIAL_ZONE"/>
+	</RequirementArguments>
+	<RequirementSets>
+		<Row RequirementSetId="GH_REQSET_CITY_HAS_INDUSTRIAL_ZONE" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="GH_REQSET_CITY_HAS_INDUSTRIAL_ZONE" RequirementId="GH_REQ_CITY_HAS_INDUSTRIAL_ZONE"/>
+	</RequirementSetRequirements>
+	<Modifiers>
+		<Row ModifierId="GH_NICOLE_IC_WORKSHOP_PROD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE"/>
+		<Row ModifierId="GH_NICOLE_IC_FACTORY_PROD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE"/>
+		<Row ModifierId="GH_NICOLE_IC_ELECTRONICS_FACTORY_PROD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE"/>
+		<Row ModifierId="GH_NICOLE_IC_POWER_PLANT_PROD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE"/>
+		<Row ModifierId="GH_NICOLE_IC_COAL_POWER_PLANT_PROD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE"/>
+		<Row ModifierId="GH_NICOLE_IC_FOSSIL_FUEL_POWER_PLANT_PROD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE"/>
+		<Row ModifierId="GH_NICOLE_IC_FREE_POWER" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_CITY_HAS_INDUSTRIAL_ZONE"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NICOLE_IC_WORKSHOP_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_WORKSHOP_PROD" Name="BuildingType" Value="BUILDING_WORKSHOP"/>
+		<Row ModifierId="GH_NICOLE_IC_WORKSHOP_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NICOLE_IC_FACTORY_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_FACTORY_PROD" Name="BuildingType" Value="BUILDING_FACTORY"/>
+		<Row ModifierId="GH_NICOLE_IC_FACTORY_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NICOLE_IC_ELECTRONICS_FACTORY_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_ELECTRONICS_FACTORY_PROD" Name="BuildingType" Value="BUILDING_ELECTRONICS_FACTORY"/>
+		<Row ModifierId="GH_NICOLE_IC_ELECTRONICS_FACTORY_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NICOLE_IC_POWER_PLANT_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_POWER_PLANT_PROD" Name="BuildingType" Value="BUILDING_POWER_PLANT"/>
+		<Row ModifierId="GH_NICOLE_IC_POWER_PLANT_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NICOLE_IC_COAL_POWER_PLANT_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_COAL_POWER_PLANT_PROD" Name="BuildingType" Value="BUILDING_COAL_POWER_PLANT"/>
+		<Row ModifierId="GH_NICOLE_IC_COAL_POWER_PLANT_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NICOLE_IC_FOSSIL_FUEL_POWER_PLANT_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_FOSSIL_FUEL_POWER_PLANT_PROD" Name="BuildingType" Value="BUILDING_FOSSIL_FUEL_POWER_PLANT"/>
+		<Row ModifierId="GH_NICOLE_IC_FOSSIL_FUEL_POWER_PLANT_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NICOLE_IC_FREE_POWER" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NICOLE_IC_FREE_POWER" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_WORKSHOP_PROD"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_FACTORY_PROD"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_ELECTRONICS_FACTORY_PROD"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_POWER_PLANT_PROD"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_COAL_POWER_PLANT_PROD"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_FOSSIL_FUEL_POWER_PLANT_PROD"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_IC_FREE_POWER"/>
+	</TraitModifiers>
+</GameInfo>

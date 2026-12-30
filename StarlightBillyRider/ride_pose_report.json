@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "fk_matrix_max_diff": 3.635883331298828e-06,
+  "tail_before": {
+    "Forearm.L": [
+      0.2433,
+      -0.5754,
+      0.8569
+    ],
+    "Forearm.R": [
+      -0.37,
+      -0.14,
+      0.84
+    ],
+    "Shin.L": [
+      0.17,
+      0.32,
+      0.37
+    ],
+    "Shin.R": [
+      -0.17,
+      0.32,
+      0.37
+    ],
+    "Hand.L": [
+      0.2465,
+      -0.621,
+      0.8113
+    ],
+    "Hand.R": [
+      -0.3617,
+      -0.1568,
+      0.7782
+    ]
+  },
+  "tail_after": {
+    "Forearm.L": [
+      0.2433,
+      -0.5754,
+      0.8569
+    ],
+    "Forearm.R": [
+      -0.37,
+      -0.14,
+      0.84
+    ],
+    "Shin.L": [
+      0.17,
+      0.32,
+      0.37
+    ],
+    "Shin.R": [
+      -0.17,
+      0.32,
+      0.37
+    ],
+    "Hand.L": [
+      0.2465,
+      -0.621,
+      0.8113
+    ],
+    "Hand.R": [
+      -0.3617,
+      -0.1568,
+      0.7782
+    ]
+  },
+  "max_diff_ok": true,
+  "blend": "E:\\Civ6zzzMods\\StarlightBillyRider\\stage2_ride.blend",
+  "previews": [
+    "_ride_pose_front.png",
+    "_ride_pose_side.png",
+    "_ride_pose_back.png"
+  ]
+}

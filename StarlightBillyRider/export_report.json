@@ -1,0 +1,187 @@
+{
+  "ok": true,
+  "steps": [
+    "addon enabled",
+    "geometry/animation/AST configured",
+    "invoking CivModelTool export",
+    "export returned"
+  ],
+  "addon_enable": [
+    "FINISHED"
+  ],
+  "slot_counts": {
+    "attack": 4,
+    "move": 11,
+    "idle": 54
+  },
+  "slot_mapping": {
+    "ACTION_1": "GH_StarBilly_Idle",
+    "ATTACK_1": "GH_StarBilly_Attack",
+    "ATTACK_2": "GH_StarBilly_Attack",
+    "ATTACK_3": "GH_StarBilly_Attack",
+    "ATTACK_A": "GH_StarBilly_Attack",
+    "BACKWARD_A": "GH_StarBilly_Move",
+    "BREATHING_A": "GH_StarBilly_Idle",
+    "BREATHING_COMBAT_A": "GH_StarBilly_Idle",
+    "DEATH_1": "GH_StarBilly_Idle",
+    "DEATH_10": "GH_StarBilly_Idle",
+    "DEATH_11": "GH_StarBilly_Idle",
+    "DEATH_12": "GH_StarBilly_Idle",
+    "DEATH_13": "GH_StarBilly_Idle",
+    "DEATH_14": "GH_StarBilly_Idle",
+    "DEATH_15": "GH_StarBilly_Idle",
+    "DEATH_16": "GH_StarBilly_Idle",
+    "DEATH_17": "GH_StarBilly_Idle",
+    "DEATH_18": "GH_StarBilly_Idle",
+    "DEATH_19": "GH_StarBilly_Idle",
+    "DEATH_2": "GH_StarBilly_Idle",
+    "DEATH_20": "GH_StarBilly_Idle",
+    "DEATH_21": "GH_StarBilly_Idle",
+    "DEATH_22": "GH_StarBilly_Idle",
+    "DEATH_23": "GH_StarBilly_Idle",
+    "DEATH_24": "GH_StarBilly_Idle",
+    "DEATH_25": "GH_StarBilly_Idle",
+    "DEATH_26": "GH_StarBilly_Idle",
+    "DEATH_27": "GH_StarBilly_Idle",
+    "DEATH_28": "GH_StarBilly_Idle",
+    "DEATH_3": "GH_StarBilly_Idle",
+    "DEATH_4": "GH_StarBilly_Idle",
+    "DEATH_5": "GH_StarBilly_Idle",
+    "DEATH_6": "GH_StarBilly_Idle",
+    "DEATH_7": "GH_StarBilly_Idle",
+    "DEATH_8": "GH_StarBilly_Idle",
+    "DEATH_9": "GH_StarBilly_Idle",
+    "DEATH_A": "GH_StarBilly_Idle",
+    "DEFEND_1": "GH_StarBilly_Idle",
+    "DEFEND_A": "GH_StarBilly_Idle",
+    "DODGE_A": "GH_StarBilly_Idle",
+    "FORWARD_A": "GH_StarBilly_Move",
+    "HERO_1": "GH_StarBilly_Idle",
+    "HERO_A": "GH_StarBilly_Idle",
+    "IDLE_A": "GH_StarBilly_Idle",
+    "IDLE_B": "GH_StarBilly_Idle",
+    "IDLE_C": "GH_StarBilly_Idle",
+    "IDLE_COMBAT_A": "GH_StarBilly_Idle",
+    "IDLE_COMBAT_B": "GH_StarBilly_Idle",
+    "IDLE_COMBAT_C": "GH_StarBilly_Idle",
+    "IDLE_COMBAT_D": "GH_StarBilly_Idle",
+    "IDLE_D": "GH_StarBilly_Idle",
+    "REACT_A": "GH_StarBilly_Idle",
+    "REACT_RANGED_A": "GH_StarBilly_Idle",
+    "REACT_RANGED_B": "GH_StarBilly_Idle",
+    "REACT_RANGED_C": "GH_StarBilly_Idle",
+    "REACT_RANGED_D": "GH_StarBilly_Idle",
+    "RUN_A": "GH_StarBilly_Move",
+    "RUN_COMBAT": "GH_StarBilly_Move",
+    "RUN_COMBAT_START": "GH_StarBilly_Move",
+    "RUN_COMBAT_STOP": "GH_StarBilly_Move",
+    "RUN_START": "GH_StarBilly_Move",
+    "RUN_STOP": "GH_StarBilly_Move",
+    "RUN_STOP_B": "GH_StarBilly_Move",
+    "RUN_STOP_C": "GH_StarBilly_Move",
+    "RUN_STOP_D": "GH_StarBilly_Move",
+    "SPAWN": "GH_StarBilly_Idle",
+    "TURN_L": "GH_StarBilly_Idle",
+    "TURN_R": "GH_StarBilly_Idle",
+    "VICTORY": "GH_StarBilly_Idle"
+  },
+  "material_list_count": 1,
+  "materials": [
+    {
+      "name": "GH_StarBillyRiderMat",
+      "class_before": "Unit",
+      "textures_before": [
+        [
+          "BaseColor",
+          "GH_StarBillyRider_BaseColor.png",
+          "BaseColor"
+        ],
+        [
+          "Normal",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "AO",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "Metalness",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "TintMask",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "Gloss",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "Emissive",
+          "None",
+          "BaseColor"
+        ]
+      ],
+      "class_after": "Unit",
+      "textures_after": [
+        [
+          "BaseColor",
+          "GH_StarBillyRider_BaseColor.png",
+          "BaseColor"
+        ],
+        [
+          "Normal",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "AO",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "Metalness",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "TintMask",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "Gloss",
+          "None",
+          "BaseColor"
+        ],
+        [
+          "Emissive",
+          "None",
+          "BaseColor"
+        ]
+      ]
+    }
+  ],
+  "export_result": [
+    "FINISHED"
+  ],
+  "files": {
+    "Animations/GH_StarBilly_Attack.anm": 725,
+    "Animations/GH_StarBilly_Attack.fgx": 13124,
+    "Animations/GH_StarBilly_Idle.anm": 719,
+    "Animations/GH_StarBilly_Idle.fgx": 11400,
+    "Animations/GH_StarBilly_Move.anm": 719,
+    "Animations/GH_StarBilly_Move.fgx": 12368,
+    "Assets/GH_StarBillyRider.ast": 76114,
+    "Geometries/GH_StarBillyRider_LOD0.fgx": 574444,
+    "Geometries/GH_StarBillyRider_LOD0.geo": 1985,
+    "Materials/GH_StarBillyRiderMat.mtl": 2138,
+    "Textures/GH_StarBillyRider_BaseColor.dds": 22369748,
+    "Textures/GH_StarBillyRider_BaseColor.tex": 1513
+  }
+}

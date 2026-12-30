@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="GH_MODIFIER_PLAYER_UNITS_ADJUST_IGNORE_ZOC" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_MODIFIER_PLAYER_CITIES_ADJUST_SIEGE_PROTECTION" Kind="KIND_MODIFIER"/>
+	</Types>
+	<DynamicModifiers>
+		<Row ModifierType="GH_MODIFIER_PLAYER_UNITS_ADJUST_IGNORE_ZOC" CollectionType="COLLECTION_PLAYER_UNITS" EffectType="EFFECT_ADJUST_UNIT_IGNORE_ZOC"/>
+		<Row ModifierType="GH_MODIFIER_PLAYER_CITIES_ADJUST_SIEGE_PROTECTION" CollectionType="COLLECTION_PLAYER_CITIES" EffectType="EFFECT_ADJUST_CITY_SIEGE_PROTECTION"/>
+	</DynamicModifiers>
+	<Modifiers>
+		<Row ModifierId="GH_NEKO_BIRD_HUNTING_IGNORE_ZOC" ModifierType="GH_MODIFIER_PLAYER_UNITS_ADJUST_IGNORE_ZOC"/>
+		<Row ModifierId="GH_NEKO_BIRD_HUNTING_NO_SIEGE" ModifierType="GH_MODIFIER_PLAYER_CITIES_ADJUST_SIEGE_PROTECTION"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NEKO_BIRD_HUNTING_IGNORE_ZOC" Name="Ignore" Value="1"/>
+		<Row ModifierId="GH_NEKO_BIRD_HUNTING_NO_SIEGE" Name="Protected" Value="1"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_BIRD_HUNTING_IGNORE_ZOC"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_BIRD_HUNTING_NO_SIEGE"/>
+	</TraitModifiers>
+</GameInfo>

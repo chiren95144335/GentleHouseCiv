@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="PROMOTION_CLASS_GH_ANBY_TRAINED" Kind="KIND_PROMOTION_CLASS"/>
+		<Row Type="PROMOTION_GH_ANBY_TRAINED_1" Kind="KIND_PROMOTION"/>
+		<Row Type="GH_ANBY_TRAINED_MOD_1" Kind="KIND_MODIFIER"/>
+		<Row Type="PROMOTION_GH_ANBY_TRAINED_2" Kind="KIND_PROMOTION"/>
+		<Row Type="GH_ANBY_TRAINED_MOD_2" Kind="KIND_MODIFIER"/>
+		<Row Type="PROMOTION_GH_ANBY_TRAINED_3" Kind="KIND_PROMOTION"/>
+		<Row Type="GH_ANBY_TRAINED_MOD_3" Kind="KIND_MODIFIER"/>
+		<Row Type="PROMOTION_GH_ANBY_TRAINED_4" Kind="KIND_PROMOTION"/>
+		<Row Type="GH_ANBY_TRAINED_MOD_4" Kind="KIND_MODIFIER"/>
+		<Row Type="PROMOTION_GH_ANBY_TRAINED_5" Kind="KIND_PROMOTION"/>
+		<Row Type="GH_ANBY_TRAINED_MOD_5" Kind="KIND_MODIFIER"/>
+	</Types>
+	<UnitPromotionClasses>
+		<Row PromotionClassType="PROMOTION_CLASS_GH_ANBY_TRAINED" Name="LOC_PROMOTION_CLASS_GH_ANBY_TRAINED_NAME"/>
+	</UnitPromotionClasses>
+	<UnitPromotions>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_1" Name="LOC_PROMOTION_GH_ANBY_TRAINED_1_NAME" Description="LOC_PROMOTION_GH_ANBY_TRAINED_1_DESCRIPTION" Level="1" PromotionClass="PROMOTION_CLASS_GH_ANBY_TRAINED" Column="0"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_2" Name="LOC_PROMOTION_GH_ANBY_TRAINED_2_NAME" Description="LOC_PROMOTION_GH_ANBY_TRAINED_2_DESCRIPTION" Level="2" PromotionClass="PROMOTION_CLASS_GH_ANBY_TRAINED" Column="1"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_3" Name="LOC_PROMOTION_GH_ANBY_TRAINED_3_NAME" Description="LOC_PROMOTION_GH_ANBY_TRAINED_3_DESCRIPTION" Level="3" PromotionClass="PROMOTION_CLASS_GH_ANBY_TRAINED" Column="2"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_4" Name="LOC_PROMOTION_GH_ANBY_TRAINED_4_NAME" Description="LOC_PROMOTION_GH_ANBY_TRAINED_4_DESCRIPTION" Level="4" PromotionClass="PROMOTION_CLASS_GH_ANBY_TRAINED" Column="3"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_5" Name="LOC_PROMOTION_GH_ANBY_TRAINED_5_NAME" Description="LOC_PROMOTION_GH_ANBY_TRAINED_5_DESCRIPTION" Level="5" PromotionClass="PROMOTION_CLASS_GH_ANBY_TRAINED" Column="4"/>
+	</UnitPromotions>
+	<Modifiers>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_1" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_2" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_3" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_4" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_5" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_1" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_2" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_3" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_4" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_5" Name="Amount" Value="1"/>
+	</ModifierArguments>
+	<ModifierStrings>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_1" Context="Preview" Text="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_1"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_2" Context="Preview" Text="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_2"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_3" Context="Preview" Text="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_3"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_4" Context="Preview" Text="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_4"/>
+		<Row ModifierId="GH_ANBY_TRAINED_MOD_5" Context="Preview" Text="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_5"/>
+	</ModifierStrings>
+	<UnitPromotionModifiers>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_1" ModifierId="GH_ANBY_TRAINED_MOD_1"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_2" ModifierId="GH_ANBY_TRAINED_MOD_2"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_3" ModifierId="GH_ANBY_TRAINED_MOD_3"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_4" ModifierId="GH_ANBY_TRAINED_MOD_4"/>
+		<Row UnitPromotionType="PROMOTION_GH_ANBY_TRAINED_5" ModifierId="GH_ANBY_TRAINED_MOD_5"/>
+	</UnitPromotionModifiers>
+</GameInfo>

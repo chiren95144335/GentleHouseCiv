@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "steps": [
+    "cloned source meshes",
+    "decimated",
+    "aligned motorcycle and mounted gun",
+    "atlas applied",
+    "weights retargeted",
+    "meshes joined and bound",
+    "reference scene removed"
+  ],
+  "error": null,
+  "bones": 30,
+  "bone_names": [
+    "Root",
+    "MotoBody",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Shoulder.L",
+    "UpperArm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Shoulder.R",
+    "UpperArm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Gun.R",
+    "ClothBack",
+    "ClothFront",
+    "ClothCoat.L",
+    "ClothCoat.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Toe.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Toe.R",
+    "MotoWheelF",
+    "MotoWheelR"
+  ],
+  "vertices": 16596,
+  "triangles": 8248,
+  "materials": [
+    "GH_StarBillyRiderMat"
+  ],
+  "vertex_groups": 30,
+  "dimensions": [
+    1.5454,
+    3.065,
+    1.9689
+  ],
+  "preview": "E:\\Civ6zzzMods\\StarlightBillyRider\\base_tpose_preview.png"
+}

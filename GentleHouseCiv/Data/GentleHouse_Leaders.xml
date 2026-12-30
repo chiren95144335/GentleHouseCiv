@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="LEADER_NICOLE" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_NICOLE" Kind="KIND_TRAIT"/>
+		<Row Type="LEADER_BILLY" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_BILLY" Kind="KIND_TRAIT"/>
+		<Row Type="LEADER_ANBY" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_ANBY" Kind="KIND_TRAIT"/>
+		<Row Type="LEADER_NEKO" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_NEKO" Kind="KIND_TRAIT"/>
+		<Row Type="LEADER_STARBILLY" Kind="KIND_LEADER"/>
+		<Row Type="TRAIT_LEADER_STARBILLY" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_LEADER_UNIT_GH_STARBILLY" Kind="KIND_TRAIT"/>
+	</Types>
+	<Leaders>
+		<Row LeaderType="LEADER_NICOLE" Name="LOC_LEADER_NICOLE_NAME" InheritFrom="LEADER_DEFAULT" Sex="Female" SceneLayers="4"/>
+		<Row LeaderType="LEADER_BILLY" Name="LOC_LEADER_BILLY_NAME" InheritFrom="LEADER_DEFAULT" Sex="Male" SceneLayers="4"/>
+		<Row LeaderType="LEADER_ANBY" Name="LOC_LEADER_ANBY_NAME" InheritFrom="LEADER_DEFAULT" Sex="Female" SceneLayers="4"/>
+		<Row LeaderType="LEADER_NEKO" Name="LOC_LEADER_NEKO_NAME" InheritFrom="LEADER_DEFAULT" Sex="Female" SceneLayers="4"/>
+		<Row LeaderType="LEADER_STARBILLY" Name="LOC_LEADER_STARBILLY_NAME" InheritFrom="LEADER_DEFAULT" Sex="Male" SceneLayers="4"/>
+	</Leaders>
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_NICOLE" Quote="LOC_LEADER_NICOLE_QUOTE"/>
+		<Row LeaderType="LEADER_BILLY" Quote="LOC_LEADER_BILLY_QUOTE"/>
+		<Row LeaderType="LEADER_ANBY" Quote="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_QUOTE"/>
+		<Row LeaderType="LEADER_STARBILLY" Quote="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_QUOTE"/>
+	</LeaderQuotes>
+	<LeaderTraits>
+		<Row LeaderType="LEADER_NICOLE" TraitType="TRAIT_LEADER_NICOLE"/>
+		<Row LeaderType="LEADER_BILLY" TraitType="TRAIT_LEADER_BILLY"/>
+		<Row LeaderType="LEADER_ANBY" TraitType="TRAIT_LEADER_ANBY"/>
+		<Row LeaderType="LEADER_NEKO" TraitType="TRAIT_LEADER_NEKO"/>
+		<Row LeaderType="LEADER_STARBILLY" TraitType="TRAIT_LEADER_STARBILLY"/>
+		<Row LeaderType="LEADER_STARBILLY" TraitType="TRAIT_LEADER_UNIT_GH_STARBILLY"/>
+	</LeaderTraits>
+	<Traits>
+		<Row TraitType="TRAIT_LEADER_NICOLE" Name="LOC_TRAIT_LEADER_NICOLE_NAME" Description="LOC_TRAIT_LEADER_NICOLE_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" Name="LOC_TRAIT_LEADER_BILLY_NAME" Description="LOC_TRAIT_LEADER_BILLY_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" Name="LOC_TRAIT_LEADER_ANBY_NAME" Description="LOC_TRAIT_LEADER_ANBY_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" Name="LOC_TRAIT_LEADER_NEKO_NAME" Description="LOC_TRAIT_LEADER_NEKO_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_STARBILLY" Name="LOC_TRAIT_LEADER_STARBILLY_NAME" Description="LOC_TRAIT_LEADER_STARBILLY_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_UNIT_GH_STARBILLY" Name="LOC_UNIT_GH_STARBILLY_HERO_NAME"/>
+	</Traits>
+</GameInfo>

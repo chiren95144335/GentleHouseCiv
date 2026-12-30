@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="TRAIT_AGENDA_ANBY_QUIET_DISTANCE" Kind="KIND_TRAIT"/>
+	</Types>
+	<Traits>
+		<Row TraitType="TRAIT_AGENDA_ANBY_QUIET_DISTANCE"/>
+	</Traits>
+	<Agendas>
+		<Row AgendaType="AGENDA_ANBY_QUIET_DISTANCE" Name="LOC_AGENDA_ANBY_NAME" Description="LOC_AGENDA_ANBY_DESCRIPTION"/>
+	</Agendas>
+	<HistoricalAgendas>
+		<Row LeaderType="LEADER_ANBY" AgendaType="AGENDA_ANBY_QUIET_DISTANCE"/>
+	</HistoricalAgendas>
+	<AgendaTraits>
+		<Row AgendaType="AGENDA_ANBY_QUIET_DISTANCE" TraitType="TRAIT_AGENDA_ANBY_QUIET_DISTANCE"/>
+	</AgendaTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_AGENDA_ANBY_QUIET_DISTANCE" ModifierId="GH_ANBY_AGENDA_LOW_INVOLVEMENT"/>
+		<Row TraitType="TRAIT_AGENDA_ANBY_QUIET_DISTANCE" ModifierId="GH_ANBY_AGENDA_HIGH_INVOLVEMENT"/>
+	</TraitModifiers>
+	<Modifiers>
+		<Row ModifierId="GH_ANBY_AGENDA_LOW_INVOLVEMENT" ModifierType="MODIFIER_PLAYER_DIPLOMACY_SIMPLE_MODIFIER" SubjectRequirementSetId="PLAYER_ANBY_LOW_INVOLVEMENT"/>
+		<Row ModifierId="GH_ANBY_AGENDA_HIGH_INVOLVEMENT" ModifierType="MODIFIER_PLAYER_DIPLOMACY_SIMPLE_MODIFIER" SubjectRequirementSetId="PLAYER_ANBY_HIGH_INVOLVEMENT"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_ANBY_AGENDA_LOW_INVOLVEMENT" Name="InitialValue" Value="6"/>
+		<Row ModifierId="GH_ANBY_AGENDA_LOW_INVOLVEMENT" Name="SimpleModifierDescription" Value="LOC_AGENDA_ANBY_NAME"/>
+		<Row ModifierId="GH_ANBY_AGENDA_LOW_INVOLVEMENT" Name="StatementKey" Value="LOC_DIPLO_KUDO_LEADER_ANBY_REASON_ANY"/>
+		<Row ModifierId="GH_ANBY_AGENDA_HIGH_INVOLVEMENT" Name="InitialValue" Value="-6"/>
+		<Row ModifierId="GH_ANBY_AGENDA_HIGH_INVOLVEMENT" Name="SimpleModifierDescription" Value="LOC_AGENDA_ANBY_NAME"/>
+		<Row ModifierId="GH_ANBY_AGENDA_HIGH_INVOLVEMENT" Name="StatementKey" Value="LOC_DIPLO_WARNING_LEADER_ANBY_REASON_ANY"/>
+	</ModifierArguments>
+	<RequirementSets>
+		<Row RequirementSetId="ANBY_LOW_INVOLVEMENT_SIGNALS" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+		<Row RequirementSetId="ANBY_HIGH_INVOLVEMENT_SIGNALS" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+		<Row RequirementSetId="PLAYER_ANBY_LOW_INVOLVEMENT" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="PLAYER_ANBY_HIGH_INVOLVEMENT" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="ANBY_LOW_INVOLVEMENT_SIGNALS" RequirementId="REQUIRES_HAS_FEW_ALLIANCES"/>
+		<Row RequirementSetId="ANBY_LOW_INVOLVEMENT_SIGNALS" RequirementId="REQUIRES_NOT_INVOLVED_MINORS"/>
+		<Row RequirementSetId="ANBY_LOW_INVOLVEMENT_SIGNALS" RequirementId="REQUIRES_NOT_AT_WAR_WITH_NEIGHBORS"/>
+		<Row RequirementSetId="ANBY_HIGH_INVOLVEMENT_SIGNALS" RequirementId="REQUIRES_HAS_MANY_ALLIANCES"/>
+		<Row RequirementSetId="ANBY_HIGH_INVOLVEMENT_SIGNALS" RequirementId="REQUIRES_CONQUERING_ALLYING_MINORS"/>
+		<Row RequirementSetId="ANBY_HIGH_INVOLVEMENT_SIGNALS" RequirementId="REQUIRES_AT_WAR_WITH_NEIGHBORS"/>
+		<Row RequirementSetId="PLAYER_ANBY_LOW_INVOLVEMENT" RequirementId="REQUIRES_MAJOR_CIV_OPPONENT"/>
+		<Row RequirementSetId="PLAYER_ANBY_LOW_INVOLVEMENT" RequirementId="REQUIRES_MET_10_TURNS_AGO"/>
+		<Row RequirementSetId="PLAYER_ANBY_LOW_INVOLVEMENT" RequirementId="REQUIRES_ANBY_LOW_INVOLVEMENT"/>
+		<Row RequirementSetId="PLAYER_ANBY_HIGH_INVOLVEMENT" RequirementId="REQUIRES_MAJOR_CIV_OPPONENT"/>
+		<Row RequirementSetId="PLAYER_ANBY_HIGH_INVOLVEMENT" RequirementId="REQUIRES_MET_10_TURNS_AGO"/>
+		<Row RequirementSetId="PLAYER_ANBY_HIGH_INVOLVEMENT" RequirementId="REQUIRES_ANBY_HIGH_INVOLVEMENT"/>
+	</RequirementSetRequirements>
+	<Requirements>
+		<Row RequirementId="REQUIRES_ANBY_LOW_INVOLVEMENT" RequirementType="REQUIREMENT_REQUIREMENTSET_IS_MET"/>
+		<Row RequirementId="REQUIRES_ANBY_HIGH_INVOLVEMENT" RequirementType="REQUIREMENT_REQUIREMENTSET_IS_MET"/>
+	</Requirements>
+	<RequirementArguments>
+		<Row RequirementId="REQUIRES_ANBY_LOW_INVOLVEMENT" Name="RequirementSetId" Value="ANBY_LOW_INVOLVEMENT_SIGNALS"/>
+		<Row RequirementId="REQUIRES_ANBY_HIGH_INVOLVEMENT" Name="RequirementSetId" Value="ANBY_HIGH_INVOLVEMENT_SIGNALS"/>
+	</RequirementArguments>
+</GameInfo>

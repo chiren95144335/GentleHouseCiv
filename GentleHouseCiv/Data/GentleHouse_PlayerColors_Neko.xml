@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<PlayerColors>
+		<Row>
+			<Type>LEADER_NEKO</Type>
+			<Usage>Unique</Usage>
+			<PrimaryColor>COLOR_GH_RED</PrimaryColor>
+			<SecondaryColor>COLOR_GH_GRAY</SecondaryColor>
+			<Alt1PrimaryColor>COLOR_GH_GRAY</Alt1PrimaryColor>
+			<Alt1SecondaryColor>COLOR_GH_RED</Alt1SecondaryColor>
+			<Alt2PrimaryColor>COLOR_GH_RED_LT</Alt2PrimaryColor>
+			<Alt2SecondaryColor>COLOR_GH_GRAY_LT</Alt2SecondaryColor>
+			<Alt3PrimaryColor>COLOR_GH_RED_DK</Alt3PrimaryColor>
+			<Alt3SecondaryColor>COLOR_GH_GRAY_DK</Alt3SecondaryColor>
+		</Row>
+	</PlayerColors>
+</GameInfo>

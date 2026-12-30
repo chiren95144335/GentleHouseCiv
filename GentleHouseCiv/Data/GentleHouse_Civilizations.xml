@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="CIVILIZATION_GENTLE_HOUSE" Kind="KIND_CIVILIZATION"/>
+		<Row Type="TRAIT_CIVILIZATION_GENTLE_HOUSE" Kind="KIND_TRAIT"/>
+	</Types>
+	<Civilizations>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE"
+			Name="LOC_CIVILIZATION_GENTLE_HOUSE_NAME"
+			Description="LOC_CIVILIZATION_GENTLE_HOUSE_DESCRIPTION"
+			Adjective="LOC_CIVILIZATION_GENTLE_HOUSE_ADJECTIVE"
+			StartingCivilizationLevelType="CIVILIZATION_LEVEL_FULL_CIV"
+			RandomCityNameDepth="10"
+			Ethnicity="ETHNICITY_ASIAN"/>
+	</Civilizations>
+	<CivilizationLeaders>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" LeaderType="LEADER_NICOLE" CapitalName="LOC_CITY_NAME_GH_SIXTH_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" LeaderType="LEADER_BILLY" CapitalName="LOC_CITY_NAME_GH_SIXTH_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" LeaderType="LEADER_ANBY" CapitalName="LOC_CITY_NAME_GH_SIXTH_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" LeaderType="LEADER_NEKO" CapitalName="LOC_CITY_NAME_GH_SIXTH_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" LeaderType="LEADER_STARBILLY" CapitalName="LOC_CITY_NAME_GH_SIXTH_STREET"/>
+	</CivilizationLeaders>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" TraitType="TRAIT_CIVILIZATION_GENTLE_HOUSE"/>
+	</CivilizationTraits>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_GENTLE_HOUSE" Name="LOC_TRAIT_CIVILIZATION_GENTLE_HOUSE_NAME" Description="LOC_TRAIT_CIVILIZATION_GENTLE_HOUSE_DESCRIPTION"/>
+	</Traits>
+	<CityNames>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_SIXTH_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_LUMEN"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_BRANT_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_SCOOP_VALLEY"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_BLACK_GULL"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_REVERB_ARENA"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_BALLET_TWINS"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_WATERFALL_STREET"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_PORT_ELPIS"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_HARUMASAN"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_CITY_HALL"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CityName="LOC_CITY_NAME_GH_HOLLOW_OUTER"/>
+
+	</CityNames>
+	<CivilizationCitizenNames>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_1" Female="0"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_2" Female="0"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_3" Female="0"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_4" Female="0"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_5" Female="0"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_6" Female="0"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_7" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_8" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_9" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_10" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_11" Female="1"/>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" CitizenName="LOC_CITIZEN_GH_12" Female="1"/>
+
+	</CivilizationCitizenNames>
+	<CivilizationInfo>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" Header="LOC_CIVINFO_GH_ORIGIN" Caption="LOC_CIVINFO_GH_ORIGIN_CAPTION" SortIndex="10"/>
+	</CivilizationInfo>
+	<LoadingInfo>
+		<Row LeaderType="LEADER_NICOLE" ForegroundImage="LEADER_NICOLE_NEUTRAL_EMPTY" BackgroundImage="LEADER_NICOLE_BACKGROUND_LOAD" LeaderText="LOADING_INFO_LEADER_NICOLE" PlayDawnOfManAudio="0"/>
+		<Row LeaderType="LEADER_BILLY" ForegroundImage="LEADER_BILLY_NEUTRAL_EMPTY" BackgroundImage="LEADER_BILLY_BACKGROUND_LOAD" LeaderText="LOADING_INFO_LEADER_BILLY" PlayDawnOfManAudio="0"/>
+		<Row LeaderType="LEADER_ANBY" ForegroundImage="LEADER_ANBY_NEUTRAL_EMPTY" BackgroundImage="LEADER_ANBY_BACKGROUND_LOAD" LeaderText="LOADING_INFO_LEADER_ANBY" PlayDawnOfManAudio="0"/>
+		<Row LeaderType="LEADER_NEKO" ForegroundImage="LEADER_NEKO_NEUTRAL_EMPTY" BackgroundImage="LEADER_NEKO_BACKGROUND_LOAD" LeaderText="LOADING_INFO_LEADER_NEKO" PlayDawnOfManAudio="0"/>
+		<Row LeaderType="LEADER_STARBILLY" ForegroundImage="LEADER_STARBILLY_NEUTRAL_EMPTY" BackgroundImage="LEADER_STARBILLY_BACKGROUND_LOAD" LeaderText="LOC_LOADING_INFO_LEADER_STARBILLY" PlayDawnOfManAudio="0"/>
+	</LoadingInfo>
+	<DiplomacyInfo>
+		<Row Type="LEADER_NICOLE" BackgroundImage="LEADER_NICOLE_BACKGROUND"/>
+		<Row Type="LEADER_BILLY" BackgroundImage="LEADER_BILLY_BACKGROUND"/>
+		<Row Type="LEADER_ANBY" BackgroundImage="LEADER_ANBY_BACKGROUND"/>
+		<Row Type="LEADER_NEKO" BackgroundImage="LEADER_NEKO_BACKGROUND"/>
+		<Row Type="LEADER_STARBILLY" BackgroundImage="LEADER_STARBILLY_BACKGROUND"/>
+	</DiplomacyInfo>
+</GameInfo>

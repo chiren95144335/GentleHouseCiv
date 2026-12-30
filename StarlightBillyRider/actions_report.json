@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "fps": 30,
+  "actions": {
+    "GH_StarBilly_Idle": {
+      "range": [
+        1.0,
+        60.0
+      ],
+      "slots": [
+        "GH_StarBillyRider_Rig"
+      ],
+      "fcurves": 300
+    },
+    "GH_StarBilly_Move": {
+      "range": [
+        1.0,
+        30.0
+      ],
+      "slots": [
+        "GH_StarBillyRider_Rig"
+      ],
+      "fcurves": 300
+    },
+    "GH_StarBilly_Attack": {
+      "range": [
+        1.0,
+        45.0
+      ],
+      "slots": [
+        "GH_StarBillyRider_Rig"
+      ],
+      "fcurves": 300
+    }
+  },
+  "base_gun_pitch": 12.0,
+  "aim_gun_pitch": -4.0,
+  "recoil_gun_pitch": -10.0,
+  "aim_target": [
+    -0.42,
+    -0.47,
+    1.09
+  ],
+  "recoil_target": [
+    -0.41,
+    -0.395,
+    1.115
+  ],
+  "blend": "E:\\Civ6zzzMods\\StarlightBillyRider\\stage3_actions.blend"
+}

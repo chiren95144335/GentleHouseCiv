@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Requirements>
+		<Row RequirementId="GH_REQ_ANBY_CITY_IS_POWERED" RequirementType="REQUIREMENT_CITY_IS_POWERED"/>
+	</Requirements>
+	<RequirementSets>
+		<Row RequirementSetId="GH_REQSET_ANBY_CITY_IS_POWERED" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="GH_REQSET_ANBY_CITY_IS_POWERED" RequirementId="GH_REQ_ANBY_CITY_IS_POWERED"/>
+	</RequirementSetRequirements>
+	<Modifiers>
+		<Row ModifierId="GH_ANBY_PRECISION_DISCHARGE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_MODIFIER" SubjectRequirementSetId="GH_REQSET_ANBY_CITY_IS_POWERED"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_ANBY_PRECISION_DISCHARGE" Name="Amount" Value="15, 15, 15, 15, 15, 15"/>
+		<Row ModifierId="GH_ANBY_PRECISION_DISCHARGE" Name="YieldType" Value="YIELD_FOOD, YIELD_PRODUCTION, YIELD_GOLD, YIELD_SCIENCE, YIELD_CULTURE, YIELD_FAITH"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_PRECISION_DISCHARGE"/>
+	</TraitModifiers>
+</GameInfo>

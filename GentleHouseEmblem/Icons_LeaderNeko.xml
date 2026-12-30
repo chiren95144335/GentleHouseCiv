@@ -1,0 +1,12 @@
+<IconTextureAtlases>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO32.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO45.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO50.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO55.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO64.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO80.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_NEKO" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO256.dds"/>
+</IconTextureAtlases>
+<IconDefinitions>
+  <Row Name="ICON_LEADER_NEKO" Atlas="ICON_ATLAS_LEADER_NEKO" Index="0"/>
+</IconDefinitions>

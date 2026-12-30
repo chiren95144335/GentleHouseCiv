@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Requirements>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_1" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_2" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_3" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_4" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_5" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_6" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_7" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_8" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_9" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_10" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_11" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_12" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_13" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_14" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_15" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_16" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_17" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_18" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_19" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_20" RequirementType="REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS"/>
+	</Requirements>
+	<RequirementArguments>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_1" Name="Amount" Value="1"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_2" Name="Amount" Value="2"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_3" Name="Amount" Value="3"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_4" Name="Amount" Value="4"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_5" Name="Amount" Value="5"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_6" Name="Amount" Value="6"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_7" Name="Amount" Value="7"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_8" Name="Amount" Value="8"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_9" Name="Amount" Value="9"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_10" Name="Amount" Value="10"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_11" Name="Amount" Value="11"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_12" Name="Amount" Value="12"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_13" Name="Amount" Value="13"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_14" Name="Amount" Value="14"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_15" Name="Amount" Value="15"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_16" Name="Amount" Value="16"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_17" Name="Amount" Value="17"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_18" Name="Amount" Value="18"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_19" Name="Amount" Value="19"/>
+		<Row RequirementId="GH_REQ_ANBY_DISTRICTS_20" Name="Amount" Value="20"/>
+	</RequirementArguments>
+	<RequirementSets>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_1" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_2" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_3" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_4" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_5" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_6" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_7" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_8" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_9" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_10" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_11" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_12" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_13" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_14" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_15" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_16" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_17" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_18" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_19" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_20" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_1" RequirementId="GH_REQ_ANBY_DISTRICTS_1"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_2" RequirementId="GH_REQ_ANBY_DISTRICTS_2"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_3" RequirementId="GH_REQ_ANBY_DISTRICTS_3"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_4" RequirementId="GH_REQ_ANBY_DISTRICTS_4"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_5" RequirementId="GH_REQ_ANBY_DISTRICTS_5"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_6" RequirementId="GH_REQ_ANBY_DISTRICTS_6"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_7" RequirementId="GH_REQ_ANBY_DISTRICTS_7"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_8" RequirementId="GH_REQ_ANBY_DISTRICTS_8"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_9" RequirementId="GH_REQ_ANBY_DISTRICTS_9"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_10" RequirementId="GH_REQ_ANBY_DISTRICTS_10"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_11" RequirementId="GH_REQ_ANBY_DISTRICTS_11"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_12" RequirementId="GH_REQ_ANBY_DISTRICTS_12"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_13" RequirementId="GH_REQ_ANBY_DISTRICTS_13"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_14" RequirementId="GH_REQ_ANBY_DISTRICTS_14"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_15" RequirementId="GH_REQ_ANBY_DISTRICTS_15"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_16" RequirementId="GH_REQ_ANBY_DISTRICTS_16"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_17" RequirementId="GH_REQ_ANBY_DISTRICTS_17"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_18" RequirementId="GH_REQ_ANBY_DISTRICTS_18"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_19" RequirementId="GH_REQ_ANBY_DISTRICTS_19"/>
+		<Row RequirementSetId="GH_REQSET_ANBY_DISTRICTS_20" RequirementId="GH_REQ_ANBY_DISTRICTS_20"/>
+	</RequirementSetRequirements>
+	<Modifiers>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_1" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_2" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_2"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_3" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_3"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_4" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_4"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_5" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_5"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_6" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_6"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_7" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_7"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_8" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_8"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_9" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_9"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_10" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_10"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_11" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_11"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_12" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_12"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_13" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_13"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_14" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_14"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_15" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_15"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_16" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_16"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_17" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_17"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_18" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_18"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_19" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_19"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_20" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_FREE_POWER" SubjectRequirementSetId="GH_REQSET_ANBY_DISTRICTS_20"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_1" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_1" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_2" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_2" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_3" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_3" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_4" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_4" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_5" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_5" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_6" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_6" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_7" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_7" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_8" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_8" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_9" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_9" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_10" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_10" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_11" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_11" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_12" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_12" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_13" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_13" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_14" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_14" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_15" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_15" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_16" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_16" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_17" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_17" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_18" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_18" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_19" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_19" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_20" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_ANBY_CHARGE_CONDUCTION_20" Name="SourceType" Value="FREE_POWER_SOURCE_MISC"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_1"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_2"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_3"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_4"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_5"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_6"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_7"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_8"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_9"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_10"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_11"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_12"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_13"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_14"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_15"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_16"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_17"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_18"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_19"/>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_CHARGE_CONDUCTION_20"/>
+	</TraitModifiers>
+</GameInfo>

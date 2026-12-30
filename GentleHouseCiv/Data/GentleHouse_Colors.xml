@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Colors>
+		<Row><Type>COLOR_GH_PINK</Type><Color>255,124,164,255</Color></Row>
+		<Row><Type>COLOR_GH_PINK_LT</Type><Color>255,168,196,255</Color></Row>
+		<Row><Type>COLOR_GH_PINK_DK</Type><Color>198,72,116,255</Color></Row>
+		<Row><Type>COLOR_GH_BLACK</Type><Color>26,22,26,255</Color></Row>
+		<Row><Type>COLOR_GH_CHARCOAL</Type><Color>52,44,50,255</Color></Row>
+		<Row><Type>COLOR_GH_RED</Type><Color>214,40,40,255</Color></Row>
+		<Row><Type>COLOR_GH_RED_LT</Type><Color>236,92,84,255</Color></Row>
+		<Row><Type>COLOR_GH_RED_DK</Type><Color>150,22,28,255</Color></Row>
+		<Row><Type>COLOR_GH_SCARLET</Type><Color>224,66,41,255</Color></Row>
+		<Row><Type>COLOR_GH_SCARLET_LT</Type><Color>247,124,91,255</Color></Row>
+		<Row><Type>COLOR_GH_SCARLET_DK</Type><Color>156,39,30,255</Color></Row>
+		<Row><Type>COLOR_GH_GREEN</Type><Color>180,215,30,255</Color></Row>
+		<Row><Type>COLOR_GH_GREEN_LT</Type><Color>216,242,21,255</Color></Row>
+		<Row><Type>COLOR_GH_GREEN_DK</Type><Color>43,103,33,255</Color></Row>
+		<Row><Type>COLOR_GH_GRAY</Type><Color>128,132,140,255</Color></Row>
+		<Row><Type>COLOR_GH_GRAY_LT</Type><Color>188,192,198,255</Color></Row>
+		<Row><Type>COLOR_GH_GRAY_DK</Type><Color>64,68,76,255</Color></Row>
+	</Colors>
+</GameInfo>

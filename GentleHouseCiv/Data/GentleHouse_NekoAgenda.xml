@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="TRAIT_AGENDA_NEKO_GREAT_MACKEREL" Kind="KIND_TRAIT"/>
+	</Types>
+	<Traits>
+		<Row TraitType="TRAIT_AGENDA_NEKO_GREAT_MACKEREL"/>
+	</Traits>
+	<Agendas>
+		<Row AgendaType="AGENDA_NEKO_GREAT_MACKEREL" Name="LOC_AGENDA_NEKO_NAME" Description="LOC_AGENDA_NEKO_DESCRIPTION"/>
+	</Agendas>
+	<HistoricalAgendas>
+		<Row LeaderType="LEADER_NEKO" AgendaType="AGENDA_NEKO_GREAT_MACKEREL"/>
+	</HistoricalAgendas>
+	<AgendaTraits>
+		<Row AgendaType="AGENDA_NEKO_GREAT_MACKEREL" TraitType="TRAIT_AGENDA_NEKO_GREAT_MACKEREL"/>
+	</AgendaTraits>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_AGENDA_NEKO_GREAT_MACKEREL" ModifierId="GH_NEKO_AGENDA_LOVES_SEA"/>
+		<Row TraitType="TRAIT_AGENDA_NEKO_GREAT_MACKEREL" ModifierId="GH_NEKO_AGENDA_HATES_LAND_ONLY"/>
+	</TraitModifiers>
+	<Modifiers>
+		<Row ModifierId="GH_NEKO_AGENDA_LOVES_SEA" ModifierType="MODIFIER_PLAYER_DIPLOMACY_SIMPLE_MODIFIER" SubjectRequirementSetId="PLAYER_NEKO_LOVES_SEA"/>
+		<Row ModifierId="GH_NEKO_AGENDA_HATES_LAND_ONLY" ModifierType="MODIFIER_PLAYER_DIPLOMACY_SIMPLE_MODIFIER" SubjectRequirementSetId="PLAYER_NEKO_HATES_LAND_ONLY"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NEKO_AGENDA_LOVES_SEA" Name="InitialValue" Value="6"/>
+		<Row ModifierId="GH_NEKO_AGENDA_LOVES_SEA" Name="SimpleModifierDescription" Value="LOC_AGENDA_NEKO_NAME"/>
+		<Row ModifierId="GH_NEKO_AGENDA_LOVES_SEA" Name="StatementKey" Value="LOC_DIPLO_KUDO_LEADER_NEKO_REASON_ANY"/>
+		<Row ModifierId="GH_NEKO_AGENDA_HATES_LAND_ONLY" Name="InitialValue" Value="-6"/>
+		<Row ModifierId="GH_NEKO_AGENDA_HATES_LAND_ONLY" Name="SimpleModifierDescription" Value="LOC_AGENDA_NEKO_NAME"/>
+		<Row ModifierId="GH_NEKO_AGENDA_HATES_LAND_ONLY" Name="StatementKey" Value="LOC_DIPLO_WARNING_LEADER_NEKO_REASON_ANY"/>
+	</ModifierArguments>
+	<RequirementSets>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+		<Row RequirementSetId="PLAYER_NEKO_LOVES_SEA" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="PLAYER_NEKO_HATES_LAND_ONLY" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_FISH"/>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_CRABS"/>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_WHALES"/>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_PEARLS"/>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_TURTLES"/>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_AMBER"/>
+		<Row RequirementSetId="NEKO_SEA_SIGNALS" RequirementId="GH_NEKO_SEA_SHIPWRECK"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_FISH_N"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_CRABS_N"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_WHALES_N"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_PEARLS_N"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_TURTLES_N"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_AMBER_N"/>
+		<Row RequirementSetId="NEKO_SEA_NONE_SIGNALS" RequirementId="GH_NEKO_SEA_SHIPWRECK_N"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_ALUMINUM"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_ANTIQUITY_SITE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_BANANAS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_CATTLE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_CINNAMON"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_CITRUS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_CLOVES"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_COAL"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_COCOA"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_COFFEE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_COPPER"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_COSMETICS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_COTTON"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_DEER"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_DIAMONDS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_DYES"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_FURS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_GYPSUM"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_HONEY"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_HORSES"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_INCENSE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_IRON"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_IVORY"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_JADE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_JEANS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_MAIZE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_MARBLE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_MERCURY"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_NITER"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_OLIVES"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_PERFUME"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_RICE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_SALT"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_SHEEP"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_SILK"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_SILVER"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_SPICES"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_STONE"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_SUGAR"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_TEA"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_TOBACCO"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_TOYS"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_TRUFFLES"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_URANIUM"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_WHEAT"/>
+		<Row RequirementSetId="NEKO_LAND_SIGNALS" RequirementId="GH_NEKO_LAND_WINE"/>
+		<Row RequirementSetId="PLAYER_NEKO_LOVES_SEA" RequirementId="REQUIRES_MAJOR_CIV_OPPONENT"/>
+		<Row RequirementSetId="PLAYER_NEKO_LOVES_SEA" RequirementId="REQUIRES_MET_10_TURNS_AGO"/>
+		<Row RequirementSetId="PLAYER_NEKO_LOVES_SEA" RequirementId="GH_NEKO_REQ_HAS_SEA"/>
+		<Row RequirementSetId="PLAYER_NEKO_HATES_LAND_ONLY" RequirementId="REQUIRES_MAJOR_CIV_OPPONENT"/>
+		<Row RequirementSetId="PLAYER_NEKO_HATES_LAND_ONLY" RequirementId="REQUIRES_MET_10_TURNS_AGO"/>
+		<Row RequirementSetId="PLAYER_NEKO_HATES_LAND_ONLY" RequirementId="GH_NEKO_REQ_HAS_LAND"/>
+		<Row RequirementSetId="PLAYER_NEKO_HATES_LAND_ONLY" RequirementId="GH_NEKO_REQ_NO_SEA"/>
+	</RequirementSetRequirements>
+	<Requirements>
+		<Row RequirementId="GH_NEKO_SEA_FISH" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_CRABS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_WHALES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_PEARLS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_TURTLES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_AMBER" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_SHIPWRECK" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_ALUMINUM" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_ANTIQUITY_SITE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_BANANAS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_CATTLE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_CINNAMON" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_CITRUS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_CLOVES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_COAL" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_COCOA" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_COFFEE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_COPPER" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_COSMETICS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_COTTON" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_DEER" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_DIAMONDS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_DYES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_FURS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_GYPSUM" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_HONEY" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_HORSES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_INCENSE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_IRON" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_IVORY" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_JADE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_JEANS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_MAIZE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_MARBLE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_MERCURY" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_NITER" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_OLIVES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_PERFUME" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_RICE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_SALT" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_SHEEP" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_SILK" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_SILVER" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_SPICES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_STONE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_SUGAR" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_TEA" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_TOBACCO" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_TOYS" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_TRUFFLES" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_URANIUM" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_WHEAT" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_LAND_WINE" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED"/>
+		<Row RequirementId="GH_NEKO_SEA_FISH_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_SEA_CRABS_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_SEA_WHALES_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_SEA_PEARLS_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_SEA_TURTLES_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_SEA_AMBER_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_SEA_SHIPWRECK_N" RequirementType="REQUIREMENT_PLAYER_HAS_RESOURCE_IMPROVED" Inverse="1"/>
+		<Row RequirementId="GH_NEKO_REQ_HAS_SEA" RequirementType="REQUIREMENT_REQUIREMENTSET_IS_MET"/>
+		<Row RequirementId="GH_NEKO_REQ_HAS_LAND" RequirementType="REQUIREMENT_REQUIREMENTSET_IS_MET"/>
+		<Row RequirementId="GH_NEKO_REQ_NO_SEA" RequirementType="REQUIREMENT_REQUIREMENTSET_IS_MET"/>
+	</Requirements>
+	<RequirementArguments>
+		<Row RequirementId="GH_NEKO_SEA_FISH" Name="ResourceType" Value="RESOURCE_FISH"/>
+		<Row RequirementId="GH_NEKO_SEA_CRABS" Name="ResourceType" Value="RESOURCE_CRABS"/>
+		<Row RequirementId="GH_NEKO_SEA_WHALES" Name="ResourceType" Value="RESOURCE_WHALES"/>
+		<Row RequirementId="GH_NEKO_SEA_PEARLS" Name="ResourceType" Value="RESOURCE_PEARLS"/>
+		<Row RequirementId="GH_NEKO_SEA_TURTLES" Name="ResourceType" Value="RESOURCE_TURTLES"/>
+		<Row RequirementId="GH_NEKO_SEA_AMBER" Name="ResourceType" Value="RESOURCE_AMBER"/>
+		<Row RequirementId="GH_NEKO_SEA_SHIPWRECK" Name="ResourceType" Value="RESOURCE_SHIPWRECK"/>
+		<Row RequirementId="GH_NEKO_LAND_ALUMINUM" Name="ResourceType" Value="RESOURCE_ALUMINUM"/>
+		<Row RequirementId="GH_NEKO_LAND_ANTIQUITY_SITE" Name="ResourceType" Value="RESOURCE_ANTIQUITY_SITE"/>
+		<Row RequirementId="GH_NEKO_LAND_BANANAS" Name="ResourceType" Value="RESOURCE_BANANAS"/>
+		<Row RequirementId="GH_NEKO_LAND_CATTLE" Name="ResourceType" Value="RESOURCE_CATTLE"/>
+		<Row RequirementId="GH_NEKO_LAND_CINNAMON" Name="ResourceType" Value="RESOURCE_CINNAMON"/>
+		<Row RequirementId="GH_NEKO_LAND_CITRUS" Name="ResourceType" Value="RESOURCE_CITRUS"/>
+		<Row RequirementId="GH_NEKO_LAND_CLOVES" Name="ResourceType" Value="RESOURCE_CLOVES"/>
+		<Row RequirementId="GH_NEKO_LAND_COAL" Name="ResourceType" Value="RESOURCE_COAL"/>
+		<Row RequirementId="GH_NEKO_LAND_COCOA" Name="ResourceType" Value="RESOURCE_COCOA"/>
+		<Row RequirementId="GH_NEKO_LAND_COFFEE" Name="ResourceType" Value="RESOURCE_COFFEE"/>
+		<Row RequirementId="GH_NEKO_LAND_COPPER" Name="ResourceType" Value="RESOURCE_COPPER"/>
+		<Row RequirementId="GH_NEKO_LAND_COSMETICS" Name="ResourceType" Value="RESOURCE_COSMETICS"/>
+		<Row RequirementId="GH_NEKO_LAND_COTTON" Name="ResourceType" Value="RESOURCE_COTTON"/>
+		<Row RequirementId="GH_NEKO_LAND_DEER" Name="ResourceType" Value="RESOURCE_DEER"/>
+		<Row RequirementId="GH_NEKO_LAND_DIAMONDS" Name="ResourceType" Value="RESOURCE_DIAMONDS"/>
+		<Row RequirementId="GH_NEKO_LAND_DYES" Name="ResourceType" Value="RESOURCE_DYES"/>
+		<Row RequirementId="GH_NEKO_LAND_FURS" Name="ResourceType" Value="RESOURCE_FURS"/>
+		<Row RequirementId="GH_NEKO_LAND_GYPSUM" Name="ResourceType" Value="RESOURCE_GYPSUM"/>
+		<Row RequirementId="GH_NEKO_LAND_HONEY" Name="ResourceType" Value="RESOURCE_HONEY"/>
+		<Row RequirementId="GH_NEKO_LAND_HORSES" Name="ResourceType" Value="RESOURCE_HORSES"/>
+		<Row RequirementId="GH_NEKO_LAND_INCENSE" Name="ResourceType" Value="RESOURCE_INCENSE"/>
+		<Row RequirementId="GH_NEKO_LAND_IRON" Name="ResourceType" Value="RESOURCE_IRON"/>
+		<Row RequirementId="GH_NEKO_LAND_IVORY" Name="ResourceType" Value="RESOURCE_IVORY"/>
+		<Row RequirementId="GH_NEKO_LAND_JADE" Name="ResourceType" Value="RESOURCE_JADE"/>
+		<Row RequirementId="GH_NEKO_LAND_JEANS" Name="ResourceType" Value="RESOURCE_JEANS"/>
+		<Row RequirementId="GH_NEKO_LAND_MAIZE" Name="ResourceType" Value="RESOURCE_MAIZE"/>
+		<Row RequirementId="GH_NEKO_LAND_MARBLE" Name="ResourceType" Value="RESOURCE_MARBLE"/>
+		<Row RequirementId="GH_NEKO_LAND_MERCURY" Name="ResourceType" Value="RESOURCE_MERCURY"/>
+		<Row RequirementId="GH_NEKO_LAND_NITER" Name="ResourceType" Value="RESOURCE_NITER"/>
+		<Row RequirementId="GH_NEKO_LAND_OLIVES" Name="ResourceType" Value="RESOURCE_OLIVES"/>
+		<Row RequirementId="GH_NEKO_LAND_PERFUME" Name="ResourceType" Value="RESOURCE_PERFUME"/>
+		<Row RequirementId="GH_NEKO_LAND_RICE" Name="ResourceType" Value="RESOURCE_RICE"/>
+		<Row RequirementId="GH_NEKO_LAND_SALT" Name="ResourceType" Value="RESOURCE_SALT"/>
+		<Row RequirementId="GH_NEKO_LAND_SHEEP" Name="ResourceType" Value="RESOURCE_SHEEP"/>
+		<Row RequirementId="GH_NEKO_LAND_SILK" Name="ResourceType" Value="RESOURCE_SILK"/>
+		<Row RequirementId="GH_NEKO_LAND_SILVER" Name="ResourceType" Value="RESOURCE_SILVER"/>
+		<Row RequirementId="GH_NEKO_LAND_SPICES" Name="ResourceType" Value="RESOURCE_SPICES"/>
+		<Row RequirementId="GH_NEKO_LAND_STONE" Name="ResourceType" Value="RESOURCE_STONE"/>
+		<Row RequirementId="GH_NEKO_LAND_SUGAR" Name="ResourceType" Value="RESOURCE_SUGAR"/>
+		<Row RequirementId="GH_NEKO_LAND_TEA" Name="ResourceType" Value="RESOURCE_TEA"/>
+		<Row RequirementId="GH_NEKO_LAND_TOBACCO" Name="ResourceType" Value="RESOURCE_TOBACCO"/>
+		<Row RequirementId="GH_NEKO_LAND_TOYS" Name="ResourceType" Value="RESOURCE_TOYS"/>
+		<Row RequirementId="GH_NEKO_LAND_TRUFFLES" Name="ResourceType" Value="RESOURCE_TRUFFLES"/>
+		<Row RequirementId="GH_NEKO_LAND_URANIUM" Name="ResourceType" Value="RESOURCE_URANIUM"/>
+		<Row RequirementId="GH_NEKO_LAND_WHEAT" Name="ResourceType" Value="RESOURCE_WHEAT"/>
+		<Row RequirementId="GH_NEKO_LAND_WINE" Name="ResourceType" Value="RESOURCE_WINE"/>
+		<Row RequirementId="GH_NEKO_SEA_FISH_N" Name="ResourceType" Value="RESOURCE_FISH"/>
+		<Row RequirementId="GH_NEKO_SEA_CRABS_N" Name="ResourceType" Value="RESOURCE_CRABS"/>
+		<Row RequirementId="GH_NEKO_SEA_WHALES_N" Name="ResourceType" Value="RESOURCE_WHALES"/>
+		<Row RequirementId="GH_NEKO_SEA_PEARLS_N" Name="ResourceType" Value="RESOURCE_PEARLS"/>
+		<Row RequirementId="GH_NEKO_SEA_TURTLES_N" Name="ResourceType" Value="RESOURCE_TURTLES"/>
+		<Row RequirementId="GH_NEKO_SEA_AMBER_N" Name="ResourceType" Value="RESOURCE_AMBER"/>
+		<Row RequirementId="GH_NEKO_SEA_SHIPWRECK_N" Name="ResourceType" Value="RESOURCE_SHIPWRECK"/>
+		<Row RequirementId="GH_NEKO_REQ_HAS_SEA" Name="RequirementSetId" Value="NEKO_SEA_SIGNALS"/>
+		<Row RequirementId="GH_NEKO_REQ_HAS_LAND" Name="RequirementSetId" Value="NEKO_LAND_SIGNALS"/>
+		<Row RequirementId="GH_NEKO_REQ_NO_SEA" Name="RequirementSetId" Value="NEKO_SEA_NONE_SIGNALS"/>
+	</RequirementArguments>
+</GameInfo>

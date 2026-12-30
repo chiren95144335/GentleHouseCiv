@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="GH_MODIFIER_ANBY_NO_BARB_XP_LIMIT" Kind="KIND_MODIFIER"/>
+	</Types>
+	<DynamicModifiers>
+		<Row ModifierType="GH_MODIFIER_ANBY_NO_BARB_XP_LIMIT" CollectionType="COLLECTION_PLAYER_UNITS" EffectType="EFFECT_ADJUST_UNIT_NO_BARB_XP_LIMIT"/>
+	</DynamicModifiers>
+	<Modifiers>
+		<Row ModifierId="GH_ANBY_STREET_EXPERIENCE" ModifierType="GH_MODIFIER_ANBY_NO_BARB_XP_LIMIT"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_ANBY_STREET_EXPERIENCE" Name="NoLimit" Value="1"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_ANBY" ModifierId="GH_ANBY_STREET_EXPERIENCE"/>
+	</TraitModifiers>
+</GameInfo>

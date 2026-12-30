@@ -1,0 +1,12 @@
+<IconTextureAtlases>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY32.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY45.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY50.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY55.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY64.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY80.dds"/>
+  <Row Name="ICON_ATLAS_LEADER_STARBILLY" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY256.dds"/>
+</IconTextureAtlases>
+<IconDefinitions>
+  <Row Name="ICON_LEADER_STARBILLY" Atlas="ICON_ATLAS_LEADER_STARBILLY" Index="0"/>
+</IconDefinitions>

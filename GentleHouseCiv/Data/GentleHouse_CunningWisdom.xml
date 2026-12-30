@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="MODIFIER_PLAYER_CITIES_ENABLE_GOLD_PURCHASE_DISTRICTS" Kind="KIND_MODIFIER"/>
+	</Types>
+	<DynamicModifiers>
+		<Row ModifierType="MODIFIER_PLAYER_CITIES_ENABLE_GOLD_PURCHASE_DISTRICTS" CollectionType="COLLECTION_PLAYER_CITIES" EffectType="EFFECT_ADJUST_CITY_CAN_PURCHASE_DISTRICTS"/>
+	</DynamicModifiers>
+	<Modifiers>
+		<Row ModifierId="GH_NICOLE_ENABLE_GOLD_PURCHASE_DISTRICTS" ModifierType="MODIFIER_PLAYER_CITIES_ENABLE_GOLD_PURCHASE_DISTRICTS"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NICOLE_ENABLE_GOLD_PURCHASE_DISTRICTS" Name="CanPurchase" Value="1"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_ENABLE_GOLD_PURCHASE_DISTRICTS"/>
+	</TraitModifiers>
+</GameInfo>

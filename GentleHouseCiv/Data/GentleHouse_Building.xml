@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="BUILDING_GH_OFFICE" Kind="KIND_BUILDING"/>
+		<Row Type="TRAIT_CIVILIZATION_BUILDING_GH_OFFICE" Kind="KIND_TRAIT"/>
+	</Types>
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_BUILDING_GH_OFFICE" Name="LOC_BUILDING_GH_OFFICE_NAME"/>
+	</Traits>
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_GENTLE_HOUSE" TraitType="TRAIT_CIVILIZATION_BUILDING_GH_OFFICE"/>
+	</CivilizationTraits>
+	<Buildings>
+		<Row BuildingType="BUILDING_GH_OFFICE"
+			Name="LOC_BUILDING_GH_OFFICE_NAME"
+			Description="LOC_BUILDING_GH_OFFICE_DESCRIPTION"
+			PrereqCivic="CIVIC_FOREIGN_TRADE"
+			Cost="75"
+			PrereqDistrict="DISTRICT_CITY_CENTER"
+			PurchaseYield="YIELD_GOLD"
+			MaxPlayerInstances="-1"
+			Capital="0"
+			IsWonder="0"
+			AdvisorType="ADVISOR_GENERIC"
+			TraitType="TRAIT_CIVILIZATION_BUILDING_GH_OFFICE"/>
+	</Buildings>
+	<Modifiers>
+		<Row ModifierId="GH_OFFICE_INFLUENCE_PER_TURN" ModifierType="MODIFIER_PLAYER_ADJUST_INFLUENCE_POINTS_PER_TURN"/>
+		<Row ModifierId="GH_OFFICE_FREE_ENVOY" ModifierType="MODIFIER_PLAYER_GRANT_INFLUENCE_TOKEN" RunOnce="1" Permanent="1"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_OFFICE_INFLUENCE_PER_TURN" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_OFFICE_FREE_ENVOY" Name="Amount" Value="1"/>
+	</ModifierArguments>
+	<BuildingModifiers>
+		<Row BuildingType="BUILDING_GH_OFFICE" ModifierId="GH_OFFICE_INFLUENCE_PER_TURN"/>
+		<Row BuildingType="BUILDING_GH_OFFICE" ModifierId="GH_OFFICE_FREE_ENVOY"/>
+	</BuildingModifiers>
+</GameInfo>

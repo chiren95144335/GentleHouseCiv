@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="GH_NEKO_LUCKY_RIGHT_PURCHASE_SETTLER" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_NEKO_LUCKY_RIGHT_PURCHASE_BUILDER" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_NEKO_LUCKY_RIGHT_PURCHASE_TRADER" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_NEKO_LUCKY_RIGHT_PURCHASE_ARCHAEOLOGIST" Kind="KIND_MODIFIER"/>
+	</Types>
+	<Modifiers>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILD" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILDINGS" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PRODUCTION"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_ATTACH" ModifierType="MODIFIER_PLAYER_CITIES_ATTACH_MODIFIER" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_WATER_PROD" ModifierType="MODIFIER_CITY_PLOT_YIELDS_ADJUST_PLOT_YIELD" SubjectRequirementSetId="GH_REQSET_NEKO_PLOT_WATER"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_FOOD" ModifierType="MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_CHANGE" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_PROD" ModifierType="MODIFIER_PLAYER_DISTRICTS_ADJUST_YIELD_CHANGE" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_SETTLER" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_UNIT_PURCHASE_COST" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR" SubjectStackLimit="1"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_BUILDER" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_UNIT_PURCHASE_COST" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR" SubjectStackLimit="1"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_TRADER" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_UNIT_PURCHASE_COST" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR" SubjectStackLimit="1"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_ARCHAEOLOGIST" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_UNIT_PURCHASE_COST" SubjectRequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR" SubjectStackLimit="1"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILD" Name="Amount" Value="50"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILD" Name="DistrictType" Value="DISTRICT_HARBOR"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILDINGS" Name="Amount" Value="50"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILDINGS" Name="DistrictType" Value="DISTRICT_HARBOR"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_ATTACH" Name="ModifierId" Value="GH_NEKO_LUCKY_RIGHT_WATER_PROD"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_WATER_PROD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_WATER_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_FOOD" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_FOOD" Name="YieldType" Value="YIELD_FOOD"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_PROD" Name="Amount" Value="2"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_PROD" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_SETTLER" Name="UnitType" Value="UNIT_SETTLER"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_SETTLER" Name="Amount" Value="50"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_BUILDER" Name="UnitType" Value="UNIT_BUILDER"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_BUILDER" Name="Amount" Value="50"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_TRADER" Name="UnitType" Value="UNIT_TRADER"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_TRADER" Name="Amount" Value="50"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_ARCHAEOLOGIST" Name="UnitType" Value="UNIT_ARCHAEOLOGIST"/>
+		<Row ModifierId="GH_NEKO_LUCKY_RIGHT_PURCHASE_ARCHAEOLOGIST" Name="Amount" Value="50"/>
+	</ModifierArguments>
+	<Requirements>
+		<Row RequirementId="GH_REQ_NEKO_CITY_HAS_HARBOR" RequirementType="REQUIREMENT_CITY_HAS_DISTRICT"/>
+		<Row RequirementId="GH_REQ_NEKO_PLOT_WATER" RequirementType="REQUIREMENT_PLOT_TERRAIN_TYPE_MATCHES"/>
+	</Requirements>
+	<RequirementArguments>
+		<Row RequirementId="GH_REQ_NEKO_CITY_HAS_HARBOR" Name="DistrictType" Value="DISTRICT_HARBOR"/>
+		<Row RequirementId="GH_REQ_NEKO_PLOT_WATER" Name="TerrainType" Value="TERRAIN_COAST"/>
+	</RequirementArguments>
+	<RequirementSets>
+		<Row RequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="GH_REQSET_NEKO_PLOT_WATER" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="GH_REQSET_NEKO_CITY_HAS_HARBOR" RequirementId="GH_REQ_NEKO_CITY_HAS_HARBOR"/>
+		<Row RequirementSetId="GH_REQSET_NEKO_PLOT_WATER" RequirementId="GH_REQ_NEKO_PLOT_WATER"/>
+	</RequirementSetRequirements>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILD"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_BUILDINGS"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_LUCKY_RIGHT_HARBOR_ATTACH"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_FOOD"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_LUCKY_RIGHT_DISTRICT_PROD"/>
+	</TraitModifiers>
+</GameInfo>

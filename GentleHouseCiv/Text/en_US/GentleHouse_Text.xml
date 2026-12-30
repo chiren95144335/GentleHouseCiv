@@ -1,0 +1,1160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_CIVILIZATION_GENTLE_HOUSE_NAME" Language="en_US">
+			<Text>Gentle House</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_GENTLE_HOUSE_DESCRIPTION" Language="en_US">
+			<Text>A scrappy Hollow-response agency that takes any commission so long as the invoice clears.</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_GENTLE_HOUSE_ADJECTIVE" Language="en_US">
+			<Text>Gentle House</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_NICOLE_NAME" Language="en_US">
+			<Text>Nicole Demara</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_GENTLE_HOUSE_NAME" Language="en_US">
+			<Text>Street-Side Jack-of-All-Trades</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_GENTLE_HOUSE_DESCRIPTION" Language="en_US">
+			<Text>Each time a City-State quest is completed, receive [ICON_Gold] Gold equal to 40 x the Cunning Hares' current [ICON_Citizen] Population this turn. For each active trade deal with the Cunning Hares (excluding [ICON_TradeRoute] Trade Routes run by Traders), +5% [ICON_Gold] Gold per turn.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NICOLE_NAME" Language="en_US">
+			<Text>A Hundred Burrows</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NICOLE_DESCRIPTION" Language="en_US">
+			<Text>A Hundred Burrows[NEWLINE]The Industry's Go-To: After establishing your own [ICON_TradingPost] Trading Post in a City-State, send 1 free [ICON_Envoy] Envoy there; establishing your own [ICON_TradingPost] Trading Post in another civilization's city grants +1 level of diplomatic visibility with that civilization.[NEWLINE]Cunning of the Hares: Districts, buildings and units (including military and civilian units) may be purchased with [ICON_Gold] Gold; Wonders may be purchased for twice their remaining [ICON_Production] Production in Gold.[NEWLINE]Supercharged Shells: Siege units gain +5 [ICON_Strength] Combat Strength; after unlocking the Machinery technology, siege units gain a further +5 [ICON_Strength] Combat Strength and +1 [ICON_Movement] Movement.[NEWLINE]Energy Condenser: Every building in an Industrial Zone gains +1 [ICON_Production] Production. Each Industrial Zone provides 1 free [ICON_Power] Power.[NEWLINE]Domain Expansion: After completing a district, gain Gold equal to that district's base Production cost; purchasing plots costs 50% less.[NEWLINE]Erosive Energy Field: Units of other civilizations, City-States and Barbarians lose 5 [ICON_Strength] Combat Strength and 1 [ICON_Movement] Movement while inside Cunning Hares territory.</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_NICOLE_QUOTE" Language="en_US">
+			<Text>Did the deposit go through?</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_BILLY_NAME" Language="en_US">
+			<Text>Billy Kid</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_BILLY_NAME" Language="en_US">
+			<Text>Starlight Shines Here</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_BILLY_DESCRIPTION" Language="en_US">
+			<Text>Starlight Shines Here[NEWLINE]Flashy Debut: Unlock the Refining technology at the start of the game, reveal Oil resources on the map, and unlock the ability to build the Oil Well improvement with Builders.[NEWLINE]Running and Gunning: Ranged units on land gain +10 Ranged Attack Strength and ignore Zone of Control.[NEWLINE]Teachings of the Starlight Knight: When a Barbarian unit is killed, gain Science and Culture equal to 20% of that unit's Combat Strength.[NEWLINE]Starlight - Punisher Rounds: Ranged units gain +5 Ranged Attack Strength when attacking Barbarian units, Free City units, or Free Cities.[NEWLINE]Lost-Tech Construct: The city-center building Cunning Hares Agency gains +1 Relic slot. Every completed Industrial Zone provides +1 Relic slot. Each Relic provides an additional +4 Science and +2 Production (this bonus applies wherever the Relic is placed), and each government tier you unlock doubles all Relic yields. Each Oil Well improvement you improve rewards one Relic. Water resources provide no Housing bonus, and every improved tile and district provides +1 Housing on top of its original Housing.[NEWLINE]Starlight - Heroic Moment: If a Historical Moment is earned this turn, all units gain +1 Movement this turn.</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_BILLY_QUOTE" Language="en_US">
+			<Text>Locked and loaded. Let's see who's paying.</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ANBY_NAME" Language="en_US">
+			<Text>Anby Demara</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_NEKO_NAME" Language="en_US">
+			<Text>Nekomiya Mana</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ANBY_NAME" Language="en_US">
+			<Text>Overload Engine</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_ANBY_DESCRIPTION" Language="en_US">
+			<Text>Overload Engine[NEWLINE]Fast Charge: Spend [ICON_Power] Power to complete a city's current production directly; each 1 [ICON_Power] Power is worth 300 [ICON_Production] Production. After Power is converted into Production, this ability goes on cooldown for 5 turns.[NEWLINE]Precision Discharge: Cities with sufficient [ICON_Power] Power gain +15% to all yields.[NEWLINE]Well-Drilled: Military units gain +1 [ICON_Strength] Combat Strength each turn; this bonus can reach at most +5.[NEWLINE]Charge Conduction: Each specialty district provides 1 additional [ICON_Power] Power (other districts provide none).[NEWLINE]Street Experience: Removes the experience cap on military units defeating Barbarian units; military units gain experience normally from defeating Barbarians.[NEWLINE]Charged Field: At the start of a turn, units within your territory gain +2 [ICON_Movement] Movement.</Text>
+		</Row>
+		<Row Tag="LOC_CIVINFO_GH_ORIGIN" Language="en_US">
+			<Text>Origin</Text>
+		</Row>
+		<Row Tag="LOC_CIVINFO_GH_ORIGIN_CAPTION" Language="en_US">
+			<Text>Sixth Street</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_SIXTH_STREET" Language="en_US">
+			<Text>Sixth Street</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_LUMEN" Language="en_US">
+			<Text>Lumen Square</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_BRANT_STREET" Language="en_US">
+			<Text>Brant Street</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_SCOOP_VALLEY" Language="en_US">
+			<Text>Scoop Valley</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_BLACK_GULL" Language="en_US">
+			<Text>Black Gull Construction Site</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_REVERB_ARENA" Language="en_US">
+			<Text>Reverb Arena</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_BALLET_TWINS" Language="en_US">
+			<Text>Ballet Twins</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_WATERFALL_STREET" Language="en_US">
+			<Text>Waterfall Street</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_PORT_ELPIS" Language="en_US">
+			<Text>Port Elpis</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_HARUMASAN" Language="en_US">
+			<Text>Harumasan</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_CITY_HALL" Language="en_US">
+			<Text>City Hall</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_GH_HOLLOW_OUTER" Language="en_US">
+			<Text>Outer Hollow</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_1" Language="en_US">
+			<Text>Anby</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_2" Language="en_US">
+			<Text>Corin</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_3" Language="en_US">
+			<Text>Amon</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_4" Language="en_US">
+			<Text>Lucy</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_5" Language="en_US">
+			<Text>Eli</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_6" Language="en_US">
+			<Text>Nekomata</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_7" Language="en_US">
+			<Text>Billy</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_8" Language="en_US">
+			<Text>Piper</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_9" Language="en_US">
+			<Text>Soukaku</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_10" Language="en_US">
+			<Text>Yanagi</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_11" Language="en_US">
+			<Text>Grace</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_12" Language="en_US">
+			<Text>Nicole</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_NICOLE" Language="en_US">
+			<Text>Nicole Demara, boss of the Cunning Hares and the sharpest ledger-keeper on New Eridu's streets, it falls to you to turn this little jack-of-all-trades agency into a legend. From a perpetually indebted office on Sixth Street, your road runs past Hollows that swallow everything, Ethereals that hunt everything, and invoices that never quite balance. Your entire capital is a flexible head, a ledger full of clauses reading 'surcharge applies', and a slogan you have never once revised. Carry the business to the ends of the earth and build a commercial empire that will stand the test of time - provided, of course, that the deposit has cleared.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>Before there was any business at all, there was a city that refused to die. Old Eridu was swallowed by the Zero Hollow, and on its edge rose New Eridu, the last and first of cities, kept alive by Ether drawn from the very disaster that had erased its predecessor. Around it, Hollows appear without warning: spherical wounds in the world where space and time come undone, where the unknown substance called Ether hangs in the air like breath, and where the twisted creatures known as Ethereals wait for anything that wanders in.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>Necessity invented a whole economy around these wounds. Agents with Ether aptitude enter the Hollows to fight; Proxies, officially 'unlawful Hollow investigation coordinators', guide them back out through the anonymous commissions of the Inter-Knot; Bangboo, knee-high intelligent units originally built for evacuation, beep their way along the streets. Between the official Hollow Investigative Association and the freebooters called Hollow Raiders lies a grey and busy middle ground - and it is there that the smallest jack-of-all-trades agency in the city set up its desk.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>The Cunning Hares began as a micro-sized staffing agency founded by Nicole Demara, registered under the rather gentle name of 'Gentle House'. Its line of business was, in the official wording, 'any commission related to Hollow disasters'. Because its founder proved slippery and sly in her dealings, the street bestowed on it the name 'Cunning Hares'. Nicole preferred the nickname to her own registered title, and so the team took it as their banner and went to work on the streets of New Eridu.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>Their advertisement has never changed: 'So long as the pay is right, whether you have lost a cat or an enemy, the Cunning Hares are at your service!' The scope of work is correspondingly wide - finding a missing cat, finding a missing person, hauling supplies out of a Hollow, or clearing out high-threat Ethereals. The official introduction adds, with some pride, that although the agency is small, every member possesses remarkable ability.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_5" Language="en_US">
+			<Text>The roster is short and, as a rule, not posted anywhere. What is posted is the house style: the boss sets a ceiling on expenses, pays for the crew's movie tickets and burgers without much argument, buys food in bulk after every job, and treats the children of the nearby orphanage to noodles. 'Follow me, that's the most effective strategy - you only need to think about how to celebrate the win.' Nobody at the Cunning Hares has ever been asked to fill in a form about their past, and nobody has ever gone hungry on the job.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_6" Language="en_US">
+			<Text>The books, unfortunately, tell a different story from the advertisement. Commissions are priced dearly, yet the agency has hovered at the edge of deficit for years and carries a quantity of debts; Nicole is said to love money while possessing a spectacularly improbable talent for managing it. A thread on the Inter-Knot once demanded to know what she does with all the money she chases; her public reply was that she has never crawled into the money - because there isn't any. The same woman who pinches every line of the budget is described as unusually generous when the orphanage children are eating. The arithmetic never works, and somehow everyone eats.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_7" Language="en_US">
+			<Text>Commissions come in through the Inter-Knot, prices are argued over in person, and the terms always leave someone a way out - usually the Hares. She is known for keeping one more trick in the box when the fee is being settled, and her black-and-white way of doing business has put her on a great many clients' blacklists. Yet the record shows her bringing her crew out of desperate situations again and again, which is why the agency's name and its experience keep growing even while its balance sheet does not. In a city that measures everyone by what they can clear out of a Hollow, the Cunning Hares measure themselves by what they can bring back.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_8" Language="en_US">
+			<Text>Among colleagues Nicole enjoys the 'compliment' that 'a cunning hare has three burrows, but Nicole has three hundred' - a nod to the way she always keeps another exit open. Neither outstanding force nor abundant resources: what kept the Cunning Hares running was, as the street puts it, a flexible head. It is a small outfit, and it has never pretended otherwise; the sign above the door says what it does, and the slogan under it says what it costs.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_GENTLE_HOUSE_CHAPTER_HISTORY_PARA_9" Language="en_US">
+			<Text>The Cunning Hares never set out to be a page in anyone's history book. There is nothing of theirs to draw onto a map, no charter read aloud at the opening, only a slogan about cats and grudges and a ledger that never balances. From Sixth Street they carried the business beyond the city, a book in one hand and a smoke bomb in the other. Whether it will stand the test of time is not a question an agency asks; it asks only whether the fee column on the next commission has been filled in.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_TITLE" Language="en_US">
+			<Text>Nicole Demara</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_SUBTITLE" Language="en_US">
+			<Text>Founder and boss of the Cunning Hares; Sixth Street regular; the sharpest ledger-keeper in New Eridu</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_QUOTE" Language="en_US">
+			<Text>A wise choice! Fair warning, though - my appearance fee isn't cheap.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>Do not mistake the deficit for weakness, or the haggling for greed. Nicole runs a tiny agency on the edge of insolvency and has never once lost one of her own. She will quote you an outrageous fee, argue about a ten percent subsidy, and then spend the margin on food in bulk and noodles for the orphanage. Trust the ledger last and the boss first.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>You will not find her settling accounts on a battlefield; her ground is the negotiating table and the ledger. Her fees are dear, she will haggle over a ten percent subsidy, and every deal she signs leaves her one more way out; the margin then goes straight back into the crew's meals and the orphanage's noodles. Do business with her and accept two things: the quote always carries extra clauses, and the people she has taken under her wing all come home. The civilization and leader abilities of this mod have been written down, but their in-game effects are not yet implemented; this chapter therefore describes the character rather than any gameplay effect. Rewrite this section once those effects are implemented.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>The database returns three lines on her: 'operator of the jack-of-all-trades agency Cunning Hares', 'a street-sharpened operator', 'an orphan of unknown parentage'. She spent a considerable part of her early years in an orphanage. There are rumors of an adoption agreement with a prominent family; not long afterwards she was back on the streets of New Eridu alone, and there she stayed.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>What the streets made of her is recorded more vividly by her peers. A veteran operator with 'a cunning hare has three burrows, Nicole has three hundred' as her celebrated reputation; slick, sly, at home on both sides of the law, and consequently blacklisted by a great many clients. A thread on the Inter-Knot once demanded to know what she does with all the money she chases; her public reply was that she has never crawled into the money - because there isn't any.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>She founded the agency under the registered name 'Gentle House', and kept the nickname 'Cunning Hares' because she liked it better. The crew was gathered one at a time, nobody asked to explain where they came from, and the house rules were simple: an expense ceiling, movie tickets and burgers paid without argument, food bought in bulk after every job, and noodles for the children at the orphanage. 'Follow me, that's the most effective strategy - you only need to think about how to celebrate the win.' The name Gentle House, some say, was never entirely wrong about her.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>The money is the joke and the point at once. Commissions are dear, the books are permanently in the red, the debts owed around Sixth Street have to be consolidated into a list, and she will still ask for 'ten percent more subsidy' with a straight face. The same woman who pinches every line of the budget is described as unusually generous when treating the orphanage children to noodles. She is also, by reliable account, afraid of ghosts, and chooses her nail colour for its reputed ability to attract money.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_5" Language="en_US">
+			<Text>Her way of doing business leaves a way out, and usually more than one: one more trick held back when the fee is settled, one more exit kept open behind the joke. That habit has earned her blacklists and an odd kind of trust in equal measure, and the record shows her leading her crew out of desperate situations again and again. The line she would not cross is a simple one - when a client's safety was put on the table as the price of a clean exit, she refused. Neither outstanding force nor abundant resources: a flexible head, and a refusal that never got negotiated.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NICOLE_CHAPTER_HISTORY_PARA_6" Language="en_US">
+			<Text>If the game insists on filing her under 'leader', what she heads is not a civilization at all but a commercial empire built out of a jack-of-all-trades agency: no charter read at the opening, only a slogan about cats and grudges, and a ledger that never balances. Whether it will stand the test of time is not a question she has ever quoted a price for answering. She would presumably meet the honour with the same first question she asks of every client: has the deposit cleared?</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GENTLE_HOUSE_NAME" Language="en_US">
+			<Text>Cunning Hares</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GENTLE_HOUSE_TEASER" Language="en_US">
+			<Text>So long as the pay is right, whether you have lost a cat or an enemy, the Cunning Hares are at your service!</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GENTLE_HOUSE_DESCRIPTION" Language="en_US">
+			<Text>A non-official fan-made shell mod themed on the Cunning Hares and Nicole Demara from Zenless Zone Zero, occupying a civilization slot; abilities, unique units and buildings are not yet implemented. Art and related assets belong to miHoYo/HoYoverse; for personal, non-commercial use only, and not affiliated with or endorsed by the official game.</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_1" Language="en_US">
+			<Text>Zhe</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_2" Language="en_US">
+			<Text>Kevin</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_3" Language="en_US">
+			<Text>Chen</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_4" Language="en_US">
+			<Text>Roy</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_5" Language="en_US">
+			<Text>Tommy</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_6" Language="en_US">
+			<Text>Archer</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_7" Language="en_US">
+			<Text>Milo</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_8" Language="en_US">
+			<Text>Leon</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_9" Language="en_US">
+			<Text>Noah</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_MALE_10" Language="en_US">
+			<Text>Fu</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_1" Language="en_US">
+			<Text>Xiaoman</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_2" Language="en_US">
+			<Text>Amy</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_3" Language="en_US">
+			<Text>Rita</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_4" Language="en_US">
+			<Text>Aya</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_5" Language="en_US">
+			<Text>Mia</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_6" Language="en_US">
+			<Text>Selin</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_7" Language="en_US">
+			<Text>Ning</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_8" Language="en_US">
+			<Text>Vera</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_9" Language="en_US">
+			<Text>Doris</Text>
+		</Row>
+		<Row Tag="LOC_CITIZEN_GH_MODERN_FEMALE_10" Language="en_US">
+			<Text>Nina</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Cunning Hares, Nicole Demara. Relax, I only get serious when we're talking money. Has the deposit cleared?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>You're here? Let's settle the ledger first, then everything else.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Doing business with you has been smooth. How about a long-term arrangement? Friendship rate, one time only.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Deal. I'll put you down for a discount. Don't go telling everyone.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Friendship isn't discounted. Let's see your payment history first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Don't take it personally. Your outstanding balance is worth more than your cities. I took the commission.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>War? Fine. Let's settle the breach fee first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Let everyone hear it: this one welched on the deposit. That's no way to do business.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Denouncing me? Then the quote on this job just went up.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>The numbers add up. Done.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>That wouldn't even cover expenses. Come back with a proper offer.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Ten percent more, and I'll pretend I didn't see you haggling.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>A wise choice! Fair warning, extra clauses are billed separately.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Can't spot a bargain. I'll save this price for the next client.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Fine, call it a favor. It's going in the ledger.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>For free? The Cunning Hares aren't a charity.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>This isn't cost-effective anymore. Let's stop. We'll settle the bill later.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Peace is fine. Reparations per the clause.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>That's supposed to end it? I'm still in the red.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>...This job is a total loss. Settle the balance, will you?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Let my people through; we can talk about the toll.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Come in. Just don't touch the shelves.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Small operation. No walk-ins.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>A long-term partnership? Sure. Let's discuss the split first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Signed. Read clause three on penalties carefully.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>The books don't match. Not signing yet.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Close by? Perfect, saves on delivery.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Tell me about your patch and I'll tell you about Sixth Street. We bill each other for the information - fair, no?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Want a look around? Sure. The tour is billed separately.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>That many troops at my door - here to deal or to wreck the place?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>A Cunning Hares delegation with a few gifts. You know how return gifts are priced.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Your line in the ledger looks good. Keep it up and you get first refusal on the next commission.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_NICOLE_ANY" Language="en_US">
+			<Text>Not much gold and not a single deal with me - and you expect a friendly face?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_NICOLE_REASON_ANY" Language="en_US">
+			<Text>(A healthy treasury and an established trade relationship with the Cunning Hares)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_NICOLE_REASON_ANY" Language="en_US">
+			<Text>(A thin treasury and no trade relationship with the Cunning Hares)</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NICOLE_NAME" Language="en_US">
+			<Text>The Fee Column</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NICOLE_DESCRIPTION" Language="en_US">
+			<Text>Judges others by two lines in the ledger: a healthy [ICON_Gold] Gold treasury, and business actually concluded with the Cunning Hares. Likes wealthy civilizations with an established trade relationship; dislikes poor ones with none. Deals struck, not trader routes.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_TITLE" Language="en_US">
+			<Text>Billy Kid</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_SUBTITLE" Language="en_US">
+			<Text>Cunning Hares' ace gunman; maybe a legend once (?); the Starlight Knight lives on</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_QUOTE" Language="en_US">
+			<Text>"Name's Billy Kid. Locked, loaded, and at your service — so long as the pay's right."</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>A synthetic construct who decided to be a hero, and then decided to be cool about it. Billy Kid is the Cunning Hares' fastest gun and loudest mouth: he calls himself "this great one," quotes comics nobody else has read, and would take a bullet for the boss without being asked. Under the bravado there is something quietly stubborn — the Starlight Knight never falls, and that is a line he has never only said.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>You will not find him hunched over a ledger; his ground is the open street and the split second before the trigger. He talks big, moves faster, and treats every firefight like the climax of a comic he is starring in — yet the shot always lands where it needs to, and the people behind him always come home. Do business with him and accept two things: he will call you "sidekick" within the hour, and he will never leave a job half-finished. The civilization and leader abilities of this mod have been written down, but their in-game effects are not yet implemented; this chapter therefore describes the character rather than any gameplay effect. Rewrite this section once those effects are implemented.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>The database returns three lines on him: "Cunning Hares' gunman", "a synthetic construct obsessed with the Starlight Knight", "self-declared coolest man in New Eridu". He is no mere creation — built to think, he found a stack of old hero comics somewhere and decided, firmly, that this was how a person ought to live.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>What the streets made of him is recorded more vividly by the people he shoots beside. A gunman with a quick trigger and a quicker mouth, forever striking a pose, forever narrating his own entrance. He calls himself "this great one," insists he does not get nervous, and has been known to fire a warning shot purely so the warning can be delivered in style.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>He makes no secret of his love for the Starlight Knight: he collects out-of-print merch, rewatches every old instalment, and can recite the dialogue word for word. Some call it childish; he answers with total seriousness — "the Starlight Knight never falls." To him it is not worship, but an answer to what a hero is supposed to be.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>The bravado is the joke and the armor at once. He will tell you a synthetic construct has no heart, then spend the rest of the evening insisting he is not worried about the crew, then quietly stand guard outside their door anyway. He is, by reliable account, a hopeless romantic about comics and a hopeless soft touch about stray cats, and he will deny both with a straight face.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_5" Language="en_US">
+			<Text>His way of doing a job leaves nothing half-done: the shot lands, the client comes home, the fee is collected. He has a line he will not cross, and it is the same line the whole agency holds — when someone put a client's safety on the table as the price of a clean exit, he refused before anyone could finish the sentence. A synthetic construct who decided to be a hero has to mean it.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BILLY_CHAPTER_HISTORY_PARA_6" Language="en_US">
+			<Text>If the game insists on filing him under "leader", what he stands at the head of is not a civilization at all, but a small agency with a big mouth and a steady trigger finger: no charter read aloud at the opening, only a slogan about cats and grudges and a ledger that never balances. Whether it will stand the test of time is not a question he has ever posed. He would presumably meet the honour the way he meets every job — sunglasses on, arms crossed, and a line he has been saving for exactly this moment.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Don't be nervous — I'm just a Starlight Knight passing by.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Yo, you're here? Relax, this great one's in a good mood today — so tell me what you need done.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>You're a Starlight Knight fan too?! Great — this great one finally found a fellow fan! Come on, shake hands — we're on the same side from today.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Ha, you know your stuff! This great one counts you as a fellow fan now — we'll talk Starlight Knight all you like!</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>You haven't even seen the Starlight Knight and want to be my friend? Go finish all twenty-five episodes first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>This great one's gun barrel is whispering — it says your name is worthy of the Starlight Knight's judgment.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>War? Excellent — let this great one see if you're worthy of standing on this battlefield as my opponent.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>In the name of the Starlight Knight — this great one declares: this one has forsaken honour, and is unworthy to walk in the light.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Denounce this great one? Ha — then let this star remember what you said today.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Deal! This batch of limited-edition Starlight Knight merch is yours — miss it and it's gone.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_BILLY_ANY" Language="en_US">
+			<Text>That's it? This won't even cover this great one's limited-edition Starlight Knight figure. Go think again.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Sweeten it a little, and this great one will reluctantly part with a first-edition limited piece — don't make me say it twice.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Wise choice! This limited Starlight Knight edition is the treasure this great one keeps at the bottom of the box.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>No taste at all. This great one will keep this limited-edition Starlight Knight figure for the next one who knows their stuff.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Fine, call it a favour — this great one doesn't give in often.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_BILLY_ANY" Language="en_US">
+			<Text>For nothing? Dream on. This is limited-edition Starlight Knight merch — not something you give away.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>No profit in dragging this on — this great one's calling it. This fight ends here.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Peace? Fine — this great one's word is good.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Think that settles it? This great one isn't done yet.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>...Lost this one. This great one will own it — but don't count that as losing for good.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Let this great one's people through, and bring a few Starlight Knight pieces along — we can talk about the road.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Come in — just don't touch this great one's Starlight Knight collection.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>This great one's collection room is closed to outsiders — no walk-ins.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>A lasting alliance? That's just 'fellow fan' upgraded! This great one wouldn't miss it — let's take the Starlight Knight's support worldwide!</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Signed! From now on, anyone who dares say the Starlight Knight is outdated will answer to this great one first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_BILLY_ANY" Language="en_US">
+			<Text>An alliance? Answer this great one one question first — what's the Starlight Knight's finishing move called? Can't answer, no deal.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Close by, nice — this great one can swing past on the way.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_BILLY_ANY" Language="en_US">
+			<Text>Tell me about your patch, and this great one will trade you news of Sixth Street — fair's fair.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_BILLY_ANY" Language="en_US">
+			<Text>A tour? Sure — this great one will show you around personally. You don't get this kind of treatment often.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_BILLY_ANY" Language="en_US">
+			<Text>That many troops at my door — here to talk, or to give this great one a warm-up?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_BILLY_ANY" Language="en_US">
+			<Text>The Cunning Hares delegation has arrived, with a little gift — limited-edition Starlight Knight merch; anyone who knows, knows how rare it is.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_BILLY_ANY" Language="en_US">
+			<Text>You're straightforward about things — this great one will remember that. Next good job goes to you first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_BILLY_ANY" Language="en_US">
+			<Text>No good faith, no history between us — why should this great one give you a warm face?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_BILLY_REASON_ANY" Language="en_US">
+			<Text>(Generous, straight about it, and a friend to everyone)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_BILLY_REASON_ANY" Language="en_US">
+			<Text>(Backward in tech, and at odds with everyone)</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_BILLY_NAME" Language="en_US">
+			<Text>Starlight Resonance</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_BILLY_DESCRIPTION" Language="en_US">
+			<Text>Likes civilizations that are advanced in technology and allied with many others; dislikes those that lag behind in tech and feud with the world.</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_BILLY" Language="en_US">
+			<Text>Billy Kid, the Cunning Hares' most flamboyant agent and a self-proclaimed Starlight Knight. He came out of a corner called Old Eridu, and he has walked a long road since then; now the road runs through Sixth Street, and it falls to you to light it up with one Starlight Hero's shining moment. Your start is not much: a smart companion who is always around, a crew that never runs out of trouble, and a belief that anyone in danger deserves someone to stand up for them. So go ahead and make the trip worth it — a Heroic Moment is waiting for you to seize it, every time.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_TITLE" Language="en_US">
+			<Text>Anby Demara</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_SUBTITLE" Language="en_US">
+			<Text>Cunning Hares' frontline agent; quiet and sparing with words; the Burger Devourer</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_QUOTE" Language="en_US">
+			<Text>"...Mm. I'll take this job."</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>Anby Demara is the quietest member of the Cunning Hares, and the one you are glad to have at your side when a job turns ugly. White hair, a calm gaze that often seems a half-beat behind the conversation, and a single "Mm, understood" after anyone finishes laying out terms. She does not bargain, does not complain, and does not ask unnecessary questions; she simply does what needs doing until the job is closed. The one exception is burgers — when eating one, even her blinks slow down. Her silence is not coldness; everything she would have said is in what she actually does.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>Do not expect a flourish of words from her. Her reports are as short as a receipt: location, target, outcome — three lines, then back to her post. Beneath that brevity sits a set of rules she will not discount: a job taken is a job finished, and anyone she promised to shield stays shielded. When someone offers to hand over a client to save themselves, she does not even hear out the offer. To deal with her, accept two things: she rarely speaks first, and when she says "Understood," it is already a promise. The leader ability for this mod has not been designed yet, so this chapter covers characterization only and will be expanded once the ability is finalized.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>The database carries only three lines on her: "agent of the Cunning Hares," "sparse with words, no prior records," and "carries a longsword." The early chapters of her life are nearly blank, and she cannot quite account for them herself; asked, she blinks once, says "I don't remember," and goes back to wiping down her blade. Nobody asks a second time — on Sixth Street, minding your own business about where someone came from is an unwritten rule.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>The street remembers her better than the files do: a silver-haired girl always at the front of a job, moving with almost no wasted motion and never bothering with a tagline of her own. Some say she is slow on the uptake — tell a joke and it takes a few seconds before an "Mm" arrives; others say that is because one hand is busy holding a burger. Yet the instant a Hollow threat lunges, she is already moving ahead of everyone. The regulars will tell you she is not slow; she simply saves her attention for what actually matters.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>She takes the name "Cunning Hares" seriously. Other agents weigh their own stakes; what she wants to know first is who sent the job. When the boss gives an order, she is out the door without asking for details. Back from a job, she stows her gear in silence and waits by the door for the next instruction, like a duty roster that is never closed. Asked once why she stays, she thought about it for a long while and answered, "It's good here."</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>Her kindness is not something she knows how to announce. If someone gets scratched on a job, she hands over the bandages and quietly steers them half a step toward the safe side; if someone is put on the table as leverage, she steps in front of them first and only then says, slowly, "That's not right." If someone is too busy to eat, she holds out the burger still warm in her hand and goes back to wiping down her blade. She remembers everyone she was meant to bring home — she never brings it up, and she has never forgotten a single one.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_5" Language="en_US">
+			<Text>Even her refusals are quiet. No slammed tables, no raised voice — just her blade laid across the front of her and one word: "No." Great rewards offered for a client's whereabouts, or pleas not to drag the rest of the agency into trouble, have all met the same answer: if she took the job, she brings the person back. That line is not something she bargains with, and not something she trades for favors.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_ANBY_CHAPTER_HISTORY_PARA_6" Language="en_US">
+			<Text>If the game insists on filing her under the heading of "leader," what she stands in front of is still no grand banner, but a small agency with job sheets plastered across its door: no charter was ever read at its opening, only an advertisement about lost cats and settled scores, and a table that never quite gets clean. Faced with the honor, she would likely show up the same way she shows up for any job — give one nod, sheathe her blade, take a bite of burger, and say the short line she has already prepared.</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_ANBY" Language="en_US">
+			<Text>Anby Demara, the quietest agent of the Cunning Hares. White hair, a longsword, a burger that never seems to run out, and a single "Mm, understood" whenever a job comes in; she does not bargain, does not complain, and does not ask about what came before. A modest office on Sixth Street has kept a desk for her, a duty roster for her, and one line she will not bend: take the job, and bring the person back. From here on, it falls to you to carry that sentence forward, one assignment at a time.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (looks up, hand resting on her hilt)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (reaches for the job sheet, a burger in her other hand)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (a half-beat's pause, then holds out a spare burger)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (takes the burger and bites into it)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (tucks the burger bag behind her, steps aside)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (draws her blade and holds it across her front)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (draws her blade)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (sheathes her blade without looking back)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (looks up, fingertips tapping her hilt)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (takes the document)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...No." (pushes the document back)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (taps one line with her fingertip)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (nods and takes it)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Not right." (closes the file and sets it down)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (a pause, then a nod)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...No." (holds out a hand to block the way)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (sheathes her blade)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (nods)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (her hand stays on her hilt)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (lowers her blade, drops to one knee)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (steps half aside)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (nods and passes through)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...No." (raises a hand to stop them)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (burger in one hand, the other extended)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (splits the burger in half and offers half)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Not yet." (bites into her burger and shakes her head)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (lifts the burger in a small greeting)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (spreads out a map, burger still in one hand)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (steps aside to let you in)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (draws her blade halfway, then stops)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"Mm." (the delegation hands over burgers; she takes one)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"...Mm." (swallows the last bite, gives a small nod)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_ANBY_ANY" Language="en_US">
+			<Text>"..." (turns her back)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_ANBY_REASON_ANY" Language="en_US">
+			<Text>(Keeps their word, works cleanly, never hands over a client)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_ANBY_REASON_ANY" Language="en_US">
+			<Text>(Changes terms constantly, treats people as leverage)</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_ANBY_NAME" Language="en_US">
+			<Text>A Quiet Distance</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_ANBY_DESCRIPTION" Language="en_US">
+			<Text>Likes civilizations that stay out of international affairs; dislikes those heavily involved in them.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_TITLE" Language="en_US">
+			<Text>Nekomiya Mana</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_SUBTITLE" Language="en_US">
+			<Text>A nimble cat-thiren assassin; far too curious; long live the great mackerel</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_QUOTE" Language="en_US">
+			<Text>The best mackerel is always the one you haven't eaten yet~</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>Playful, mischievous, and fond of your wallet — that part is not a joke. Nekomiya Mana, who usually just calls herself Neko, is the most restless of the Cunning Hares: two tails, two blades, and more curiosity than is good for her. She will slip into even the nastiest Hollow simply to see what is on the other side. Cat-loves-fish is supposedly an inaccurate stereotype, yet she really does love fish, and insists the best mackerel is always the one still uneaten. She may be a little bad, but nobody gets to trade away someone she has decided is hers.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>Do not expect her to sit through a negotiation from start to finish. She will circle your desk once to see what shines, then guess most of your terms before you have spoken. Under all that restlessness sits a set of rules she will not discount: a job taken is a job finished, and anyone she promised to shield stays shielded. When someone offers to hand over a client to save themselves, she does not even hear out the offer. To deal with her, accept two things: she will ask outright for anything that catches her eye, and whatever she agrees to with a grin always gets done. The leader ability for this mod has not been designed yet, so this chapter covers characterization only and will be expanded once the ability is finalized.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>The database carries only three lines on her: agent of the Cunning Hares; a cat thiren with two tails; currently most interested in other people's wallets. She grew up in an old New Eridu gang, raised like a daughter by the man who ran it; later, over matters she could not quite square with herself, she walked away and drifted on her own for a long while. After that, a string of jobs nobody can fully account for brought her to the little office on Sixth Street, where she became its third hire. Nobody asked where she came from — on Sixth Street, minding your own business about where someone came from is an unwritten rule.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>The street remembers her better than the files do: bright, mischievous, given to harmless little pranks, quick on her feet and far too bold — hear the bell and she is already up on the roof. Her curiosity about the outside world is almost excessive; she has lived through any number of curiosity-killed-the-cat moments and seen plenty of secrets best left unmentioned. Tell her cat-loves-fish is a stereotype and she only flicks her tails, because she really does love fish, and the last mackerel buffet is still a fond memory. The regulars' advice is practical: in her company, keep track of where your wallet went.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>She takes the name Cunning Hares seriously. Others ask about the pay first; she asks whether the job sounds fun and whether it takes her somewhere new. Yet she never leaves a job half done, and the moment one ends she slips back to the office and puts every shiny trinket she lifted neatly back where it came from — a cat's repayment, delivered as though it were the most obvious thing in the world. Asked once why she stays, she did not even have to think; her tails went up first. There is fish here, and... well, there is somewhere to come back to. The stray cat finally had a place to return to, and places like that are usually called home.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>Her kindness never comes out properly. If someone gets scratched on a job, she tosses over bandages she somehow acquired, pretending she never meant to keep them. If someone is too busy to eat, she holds out half of a still-warm mackerel and insists she does not even like fish, honestly. She remembers everyone she was meant to bring home, and everyone who ever bought her a fish — none of it is ever mentioned, and none of it is forgotten. As for the wallet she lifted, it is usually back where it belongs by the next day, with a strip of dried fish tucked inside.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_5" Language="en_US">
+			<Text>Her refusals are the rare moments when she is not smiling. No joke, no unsheathed claws — just her blades laid across her front and one line: not this one, meow. Great rewards offered for a client's whereabouts, or pleas not to drag the rest of the agency into trouble, have all met the same answer: if she took the job, she brings the person back. A stray cat knows exactly what it feels like to be dropped and left behind. That line is not something she bargains with, and not something she trades for favors, not even for a whole basket of mackerel.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_NEKO_CHAPTER_HISTORY_PARA_6" Language="en_US">
+			<Text>If the game insists on filing her under the heading of leader, what she stands in front of is still no grand banner, but a small agency with job sheets plastered across its door: no charter was ever read at its opening, only an advertisement about lost cats and settled scores, and a ledger that never balances. Faced with the honor, she would likely show up the same way she shows up for any job — dip a paw into your pocket, wave the lifted wallet back at you, and say the line she has had ready all along: the best mackerel is always the one you have not eaten yet~</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_NEKO_ANY" Language="en_US">
+			<Text>I'm Neko, an agent of the Cunning Hares. Huh, is your wallet shaking? Never mind, tell me what you called me for, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Back again? You still owe me that mackerel. Let's finish the business first and settle up after, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>You're fun to deal with. How about friends? Just one condition: you're buying the great mackerel, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Deal! From today you're one of ours, and I can keep an eye on your wallet for you, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Not yet, I'm booked solid with jobs right now. Ask me again another day, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>I'm taking this job. You put a client on the table as leverage, so there's nothing left to talk about, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>A fight? Sure, but I won't warn you first. You'd better hold on to your wallet right now, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Everyone listen up: this one even cheats on dried fish. That's not how business is done, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Denouncing me? You'd better watch your wallet from here on. I'm not joking, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_NEKO_ANY" Language="en_US">
+			<Text>That's the right number, sold! I took this one gladly, let's keep the same rate next time, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_NEKO_ANY" Language="en_US">
+			<Text>That's it? Can't even buy one mackerel. Go rethink the terms, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Just a little more, a teeny bit, and I promise that's my last counteroffer, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Smart choice! I didn't read the fine print, but if you dare bring it, I dare sign it, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>No taste. I'll save this price for the next customer, take your time, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Fine, call it a cat's repayment, but it goes on the tab. Don't pretend you forgot, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_NEKO_ANY" Language="en_US">
+			<Text>For free? This cat's pockets only go one way. Come back with a different pitch, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>This isn't paying off, let's stop. We'll talk reparations separately, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Truce is fine, just hand over the dried fish, I'll let the rest slide, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_NEKO_ANY" Language="en_US">
+			<Text>That's all? I'm still hungry. Add at least a basket of mackerel before we talk, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>This job was a loss. Here's your wallet back, and I'm keeping the dried fish as medical expenses, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Let my people through, we'll just have a look at what's on the road, and the toll is negotiable, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Come in, come in, just don't touch the fish basket. Look anywhere else you like, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>No visitors today, I'm busy with a sunbeam and counting coins. Another day, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Long-term? That's just sharing dried fish, and I'm great at that. Deal, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Signed! Here, a return gift, a really fine mackerel. Don't lose it, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Too soon for an alliance. Settle the dried fish from last time first, then we'll talk, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Close by is nice, easy to drop in, and anything good to eat arrives while it's still warm, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Tell me about your turf, and I'll trade you secrets about Sixth Street. You won't lose out, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_NEKO_ANY" Language="en_US">
+			<Text>Want a look around? Sure. The tour fee... take a guess first, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_NEKO_ANY" Language="en_US">
+			<Text>All these troops at my door — business, or are you asking me to unsheathe my claws? Say it plainly, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_NEKO_ANY" Language="en_US">
+			<Text>The Cunning Hares delegation is here with a basket of mackerel as a greeting gift. You know how return gifts work, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_NEKO_ANY" Language="en_US">
+			<Text>You're fun, next interesting job goes to you first. The fee is still extra, of course, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_NEKO_ANY" Language="en_US">
+			<Text>No fish, nothing fun, and you expect a friendly face? Dream on, meow.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_NEKO_REASON_ANY" Language="en_US">
+			<Text>(Improves the most sea resources, keeps the fish basket full)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_NEKO_REASON_ANY" Language="en_US">
+			<Text>(Improves only land resources, never a fish in the basket)</Text>
+		</Row>
+		<Row Tag="LOADING_INFO_LEADER_NEKO" Language="en_US">
+			<Text>Nekomiya Mana, the most curious hire the Cunning Hares ever took on. Two tails, two blades, and a wallet that is never quite where you left it; she will slip into even the nastiest Hollow just to see what is on the other side. Raised like a daughter in an old street gang, she walked away over matters she could not square with herself, until a modest office on Sixth Street gave her somewhere to come back to. From here on, it falls to you to keep hunting that best mackerel with her, one job at a time — do keep an eye on your wallet.</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NEKO_NAME" Language="en_US">
+			<Text>The Great Mackerel</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_NEKO_DESCRIPTION" Language="en_US">
+			<Text>Likes civilizations that improve the most sea resources; dislikes those that improve only land resources.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NEKO_NAME" Language="en_US">
+			<Text>Blade Claw Assault</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_NEKO_DESCRIPTION" Language="en_US">
+			<Text>Blade Claw Assault[NEWLINE]Bird Hunting Techniques: All units ignore Zone of Control; cities cannot be besieged.[NEWLINE]Cat and Mouse: When a unit fights, if its Combat Strength is higher than the enemy's, it gains an additional +5 [ICON_Strength] Combat Strength.[NEWLINE]Curious Left Tail: Improved Fish resources provide an additional +2 [ICON_Food] Food, +2 [ICON_Amenities] Amenities, and +1 [ICON_Culture] Culture; water tiles provide a standard adjacency bonus to districts; water tiles gain +2 [ICON_Food] Food, +1 [ICON_Production] Production, +1 [ICON_Science] Science, and +1 [ICON_Culture] Culture for each era.[NEWLINE]Claw Sharpening: Purchasing military units with [ICON_Gold] Gold grants a 25% discount; military units gain +25% experience.[NEWLINE]Lucky Right Tail: +50% [ICON_Production] Production when building the Harbor and its buildings; cities with a Harbor gain +1 [ICON_Production] Production on all water tiles and +1 [ICON_Food] Food +2 [ICON_Production] Production on all districts; cities with a Harbor purchase civilian units with [ICON_Gold] Gold at half price.[NEWLINE]Predator Bloodline: When a military unit kills an enemy, there is a 50% chance to convert the enemy into a Builder and capture it; when a Builder is in a Harbor district, it can spend its remaining build charges to advance the city's production progress, with each charge advancing it by 5%.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_TITLE" Language="en_US">
+			<Text>Starlight - Billy Kid</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_SUBTITLE" Language="en_US">
+			<Text>The Cunning Hares' Starlight Knight · Riding my beloved little motorbike · Hopefully Boss Nicole won't hit me</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_QUOTE" Language="en_US">
+			<Text>The Starlight Knight doesn't pick his stage. An alley, a rooftop, some corner nobody else will go to—call out once, and this great one will be there.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>Starlight - Billy Kid is that loud, pose-loving fixture of Sixth Street who prizes looking cool above winning. He once wore the red scarf of Calydon out beyond the city limits, and built a name that made rivals flinch before a fight began. When the crew scattered, the scarf went to the bottom of a box, and he learned to be someone people could lean on in ordinary days. Now the white fur collar is up again and the red scarf is back around his neck—not to become anyone's legend again, but because somebody has to stand in front of the dreams other people laughed at.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>He doesn't look much like the hero people imagine: he loves a compliment, finds a camera before anyone else and strikes a pose, and if you look twice he'll say 'this great one' twice as loud. But the moment someone is truly cornered, all the jokes fold away. The hand he holds out is steady; the shoulder he puts in front does not move. Ask him why, and he'll tilt his head and say: if I don't do this, I won't be able to look at myself in the mirror and call it cool. The Starlight Knight's rules are simple in his keeping—someone has to guard the dreams people laugh at, and whoever walks in front doesn't get to leave the crew behind. He doesn't promise he's always right. He only promises that when his turn comes to stand, he won't hide.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>Out in the wind and dust beyond the city, there was once a biker crew called Calydon. People there said the one thing you didn't want to cross wasn't the lead bike—it was that red scarf snapping in the wind. Young Billy Kid wore it. He won many hard fights others wouldn't touch, and his name was repeated louder and louder until it became a title that made rivals flinch before a fight began. People only saw how well those three words 'red scarf' worked; few stopped to ask whether the young man pushed out in front of that name wanted to be a fine weapon, or something else.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>Then Calydon fell apart. Some left, some stayed, and the wind slowly filled in the tire tracks. The red scarf did not follow him straight into Sixth Street; it was folded and buried at the bottom of a trunk. Old-timers still brought up the red scarf now and then, and when he heard it he let the subject slide. It wasn't that he didn't miss it. He simply knew, better than most, that being feared and being trusted are not the same thing. You don't prove yourself a hero by making other people shake.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>Sixth Street took him in. Nobody here asked who the old scarf used to belong to, or expected him to be a loaded gun at all hours. He took jobs, insisted on covering the bill, gave his old comics the most prominent spot on the shelf, and stuck his head out whenever a neighbor called his name. He took the small days seriously: finding stray cats, standing in for a regular when trouble came around, tipping his umbrella toward somebody else in a downpour. The Starlight Knight show still played in reruns on TV, and he slowly understood that hero stories don't have only one opening scene.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>Then one day he dug that red scarf back out of the trunk. Some thought it was just a flashier outfit, a bid for the spotlight again. He didn't rush to explain; he just lowered his head and pulled the knot tight, the white collar lifting in the wind like a flag that had finally decided to unfurl. Only people who knew him very well could tell: he wasn't trying to be the undefeated champion again, or settle a score with an old name. He had walked through enough long nights to know that when someone is waiting in the dark for a hand, you can't always count on the hero on TV to arrive in time.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_5" Language="en_US">
+			<Text>To him, the Starlight Knight was never just a pretty slogan. He knew he was playful, a show-off, sometimes got his own lines wrong, and knew that the word 'cool' couldn't stop a hard fight. Yet whenever someone needed to clear a path, take a hit, or be the first to step out while everyone else went quiet, he'd straighten his red scarf or strike a pose that only he considered ten out of ten. And once the pose was done, the real work never got left behind. To him, courage wasn't having no fear. It was standing where you belonged with sweaty palms and your heart pounding.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_STARBILLY_CHAPTER_HISTORY_PARA_6" Language="en_US">
+			<Text>Ask him why he has to shout such a long opening speech before every entrance, and he'll probably clear his throat and perform the whole thing on the spot, then rush the ending because he ran out of time. But ask what he's actually guarding, and he'll think it over in earnest before giving a very ordinary answer: the things people still choose to believe in after they've been laughed at, the dreams still quietly held tight after being called impractical, and the people he promised to walk home with. As for whether the name 'Starlight - Billy Kid' sounds impressive enough—he's long since made up his mind. A name is only a button on the outside of a cape. What matters is whether you dare put the cape on when the wind rises.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Easy, easy—I'm just a Starlight Knight passing through. Wait, does that sound too old-fashioned? ...Eh, it's cool enough. So—anything this great one can help you with?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Living close is handy. Somebody shouts down any alley and this great one can hop a wall and be there—with a much cooler landing, obviously.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Word for word, fair trade. But let's get one thing straight: this great one only trades information that can actually help. Other people's private affairs aren't bargaining chips.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>A tour? Sure, keep up. This great one will show you around personally. You'd better pay attention—an offer like this doesn't come often.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_GREETING_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Right on time—this great one just finished striking a pose. Business first. The cool part comes at the end.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>The Cunning Hares delegation has arrived. Relax, this great one didn't come to wreck the place—though I admit the outfit gives that impression. We brought some good faith and a pair of ears. You first.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>What this great one likes about you is how you act: you don't back down when it's time to stand up, and you keep the people beside you safe. That's a cool way to be. Worth a friendship.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Ha, good taste! Then we're friends. Just so we're clear: this great one doesn't care about rank or show. I only care whether you'll still stand in the right place next time.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Friendship isn't something you shake hands on today and use as a human shield tomorrow. When you care more about the people around you than your own pride, come talk to this great one again.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>You've crossed a line you shouldn't have. This great one isn't going to stand here lecturing you—but when someone needs protecting, I won't give up one step. Get ready.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>You want a fight? Fine, this great one accepts. But dragging innocent people into it? That's not cool. You want to fight, come at me.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>This great one thought you were just hard to get along with. Turns out you can step on the weak and laugh while you do it. Even the villains in the old shows would be embarrassed by that script.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Denounce this great one? Go ahead. But don't expect me to toss aside the people I promised to protect just so you'll like me. That's not how this great one's story goes.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Bringing this many people to this great one's doorstep—are you here to talk, or to watch me warm up? State your business clearly, so nobody has to lose face.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Deal. Now that the price is settled, this great one will get every last thing done—not because I like you, but because it's the cool thing to do.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>This great one doesn't take that offer. It's not about the money. If I did this your way, I wouldn't be able to look at this face in the mirror.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Sweeten it a little. Leave us both a way to walk away with some dignity. Don't make this great one feel bad about taking the job.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Fine, we'll do it your way. Don't keep this great one up all night rereading the contract. What we agreed on, you'd better deliver.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Your price is a bet that this great one has no other choice. Too bad—what I never run short of is the guts to stand up and walk away.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Take it. Don't get the wrong idea: this great one isn't afraid of you. I just don't want anyone caught in the middle over something this small. Remember who did you the favor.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>You want it for nothing? Then you'd better have a reason that could convince this great one. Wearing that 'I'm entitled to it' face won't get you anything of the Starlight Knight's.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Keep this up and only more people who never asked to be here will get hurt. This great one is stopping first. Don't call it surrender. Call it finally figuring things out.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>A truce? Fine. Now put the weapons down, and we'll have a proper talk about making things right for the people caught in it.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>You call that peace? This great one has no interest in finishing a sloppy performance with you. Go write up something that at least looks like a real offer.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>...This round goes to you. Don't make that face. Heroes fall on their backsides too. As long as you can still stand up, the next round isn't over.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Coming through. This great one is only taking a look around. If somebody happens to need a hand, I don't mind helping.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Welcome, welcome. Look around all you like. Just don't go rummaging through the display cabinet—those are this great one's most prized possessions.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Not today. Someone inside is resting, and this great one has to watch the door for them. I'll invite you another day.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>An alliance? So when somebody pushes you around, this great one steps in; and when I turn around, you don't pretend not to see? Sounds pretty cool. You in?</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Signed! From now on, whoever touches you answers to this great one's—wait, no. Answers to the Starlight Knight. Don't worry, you can borrow the name.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_HUMAN_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>An alliance isn't posing for a photo together. When the punches start coming and you don't step back, then come talk to this great one.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>You don't drag your feet, and you take commitments seriously. These days, people who put 'I keep my word' into their actions instead of just their mouth? Not many. That's cool.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_STARBILLY_ANY" Language="en_US">
+			<Text>Sweet words from the mouth, then shoving somebody else out front to take the hit. This great one doesn't mind an enemy who comes at me straight. That particular trick is what I can't stand.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_KUDO_LEADER_STARBILLY_REASON_ANY" Language="en_US">
+			<Text>(Someone who shields the weak, keeps their word, and gets back up with a grin)</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_WARNING_LEADER_STARBILLY_REASON_ANY" Language="en_US">
+			<Text>(Someone who steps on others and laughs at their dreams)</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_STARBILLY_NAME" Language="en_US">
+			<Text>A Joyride Through Industry</Text>
+		</Row>
+		<Row Tag="LOC_AGENDA_STARBILLY_DESCRIPTION" Language="en_US">
+			<Text>Likes civilizations that build the most Industrial Zones; dislikes civilizations that show no interest in Industrial Zones.</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_STARBILLY_NAME" Language="en_US">
+			<Text>Knight's Flying Kick</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_STARBILLY_DESCRIPTION" Language="en_US">
+			<Text>Knight's Flying Kick[NEWLINE]Hero's Entrance: After you establish your capital, gain the special unit Starlight - Billy Kid: 4 [ICON_Movement] Movement, 20 [ICON_Strength] Melee Strength, 25 [ICON_Ranged] Ranged Strength, and 1 [ICON_Range] Range; when killed, it retains 1 HP and retreats to your capital; +1 [ICON_Strength] Combat Strength for each technology completed. This unit uses the Light Cavalry promotion class.[NEWLINE]Wasteland Automaton: Desert tiles gain +3 [ICON_Production] Production, +2 [ICON_Food] Food, and +1 [ICON_Faith] Faith.[NEWLINE]Chivalry: Military units suffer no [ICON_Strength] Combat Strength penalty when damaged.[NEWLINE]Judgment Primer: Units gain +10 [ICON_Strength] Combat Strength when fighting units that follow a different religion or no religion at all.[NEWLINE]Radiant Armament: Units can be promoted using [ICON_Gold] Gold. The first Gold promotion costs twice the unit's required Promotion XP; each subsequent promotion purchased this way doubles the Gold cost.[NEWLINE]Starlight Knight: After you found a religion, all units gain +1 [ICON_Movement] Movement. The special unit Starlight - Billy Kid knocks enemy units back into the tile behind them each time it attacks; if the knocked-back enemy unit cannot retreat, it takes an additional 50% damage from Starlight - Billy Kid.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_SIEGE_STRENGTH_BASE_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Supercharged Shells)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_SIEGE_STRENGTH_MACH_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Supercharged Shells, Machinery)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_EROSIVE_STRENGTH_PREVIEW" Language="en_US">
+			<Text>{1_Amount} [ICON_Strength] Combat Strength (Erosive Energy Field)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_BILLY_RANGED_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Running and Gunning)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_SCIENCE" Language="en_US">
+			<Text>+1 Science from adjacent Water tiles</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_FAITH" Language="en_US">
+			<Text>+1 Faith from adjacent Water tiles</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_PRODUCTION" Language="en_US">
+			<Text>+1 Production from adjacent Water tiles</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_WATER_ADJ_CULTURE" Language="en_US">
+			<Text>+1 Culture from adjacent Water tiles</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_CAT_AND_MOUSE_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Cat and Mouse: stronger than the enemy)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_NEKO_CAT_AND_MOUSE_BACK_PREVIEW" Language="en_US">
+			<Text>{1_Amount} [ICON_Strength] Combat Strength (Cat and Mouse: enemy is stronger)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_STARBILLY_JUDGMENT_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Judgment Primer: opponent follows a different religion or no religion)</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_NO_UNIT" Language="en_US">
+			<Text>Radiant Armament: Select an owned unit with a promotion tree to buy its next promotion with [ICON_Gold] Gold.</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_READY" Language="en_US">
+			<Text>Radiant Armament: Spend {1} [ICON_Gold] Gold to gain the next promotion (full promotion XP: {2}; Gold multiplier: x{3}). Existing partial XP does not reduce the Gold cost. Click, then choose the promotion.</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_NOT_ENOUGH_GOLD" Language="en_US">
+			<Text>Radiant Armament: Need {1} [ICON_Gold] Gold for the next promotion (full promotion XP: {2}; Gold multiplier: x{3}). Treasury is short; existing partial XP does not reduce the cost.</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_ALREADY_READY" Language="en_US">
+			<Text>Radiant Armament: This unit already has a promotion waiting. Use the normal promotion action instead.</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_MAXED" Language="en_US">
+			<Text>Radiant Armament: This unit cannot gain further promotions.</Text>
+		</Row>
+		<Row Tag="LOC_GH_RADIANT_ARMAMENT_UNAVAILABLE" Language="en_US">
+			<Text>Radiant Armament: This unit cannot buy promotions with Gold.</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_READY" Language="en_US">
+			<Text>Predator Bloodline: Spend 1 build charge to add {1} [ICON_Production] Production to "{2}" (5% of its total cost of {3} [ICON_Production]). Remaining build charges: {4}.</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_NOT_HARBOR" Language="en_US">
+			<Text>Predator Bloodline: This Builder must stand on the tile of a Harbor district owned by one of your cities.</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_NO_CHARGES" Language="en_US">
+			<Text>Predator Bloodline: This Builder has no build charges left.</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_NO_PRODUCTION" Language="en_US">
+			<Text>Predator Bloodline: The city that owns this Harbor has no active production.</Text>
+		</Row>
+		<Row Tag="LOC_GH_NEKO_PREDATOR_CHARGE_UNAVAILABLE" Language="en_US">
+			<Text>Predator Bloodline: This ability is currently unavailable.</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_STARBILLY_NAME" Language="en_US">
+			<Text>Starlight - Billy Kid</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_INFO_LEADER_STARBILLY" Language="en_US">
+			<Text>Starlight - Billy Kid, Sixth Street's lights are coming on again. You always say looking cool matters more than winning, yet whenever someone truly needs you, you tie that red scarf tight and step out in front. Start up that beloved little motorbike, bring the Cunning Hares along, and ride. Some may laugh at the dream you carry, but the Starlight Knight never picks his stage—as long as you keep charging forward, the people you shield will always have somewhere to come home to.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_STARBILLY_HERO_NAME" Language="en_US">
+			<Text>Starlight - Billy Kid</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_STARBILLY_HERO_DESCRIPTION" Language="en_US">
+			<Text>4 [ICON_Movement] Movement, 20 [ICON_Strength] Melee Strength, 25 [ICON_Ranged] Ranged Strength, and 1 [ICON_Range] Range; when killed, it retains 1 HP and retreats to your capital; +1 [ICON_Strength] Combat Strength for each technology completed. This unit uses the Light Cavalry promotion class.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_STARBILLY_TECH_NAME" Language="en_US">
+			<Text>Hero's Entrance</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_STARBILLY_TECH_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_Strength] Combat Strength for each technology completed.</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_STARBILLY_TECH_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Hero's Entrance)</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_BILLY_PUNISHER_PREVIEW" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Starlight - Punisher Rounds)</Text>
+		</Row>
+		<Row Tag="LOC_GH_WONDER_BUY_TOOLTIP" Language="en_US">
+			<Text>Cunning of the Hares: Spend {1} Gold to complete "{2}" immediately (2 x {3} remaining Production).</Text>
+		</Row>
+		<Row Tag="LOC_GH_WONDER_BUY_TOOLTIP_NONE" Language="en_US">
+			<Text>Cunning of the Hares: Select a Gentle House city currently building a Wonder to purchase its remaining Production for 2x Gold.</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_READY" Language="en_US">
+			<Text>Fast Charge: Spend {1} [ICON_Power] Power to add {3} [ICON_Production] Production to "{2}" (1 [ICON_Power] Power = 300 [ICON_Production] Production). Cooldown: 5 turns. Available Power: {4}.</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_COOLDOWN" Language="en_US">
+			<Text>Fast Charge: Cooling down, {1} turn(s) remaining.</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_LOW_POWER" Language="en_US">
+			<Text>Fast Charge: No [ICON_Power] Power available in this city (up to {1} Power needed to complete the current production).</Text>
+		</Row>
+		<Row Tag="LOC_GH_ANBY_FAST_CHARGE_NONE" Language="en_US">
+			<Text>Fast Charge: Select a production item in the city first.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_OFFICE_NAME" Language="en_US">
+			<Text>Cunning Hares Agency</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_OFFICE_DESCRIPTION" Language="en_US">
+			<Text>A building unique to the Cunning Hares. +1 Influence point per turn toward earning city-state [ICON_Envoy] Envoys. Gain 1 [ICON_Envoy] Envoy upon completion.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_BILLY_IZ_RELIC_NAME" Language="en_US">
+			<Text>Lost-Tech Relic Cradle</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_GH_BILLY_IZ_RELIC_DESCRIPTION" Language="en_US">
+			<Text>A hidden Lost-Tech Construct slot structure. Provides 1 Relic slot to a completed Industrial Zone; ordinary Industrial Zone buildings gain no Relic slot.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_TUNNELER_NAME" Language="en_US">
+			<Text>Hollow Digger</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_GH_TUNNELER_DESCRIPTION" Language="en_US">
+			<Text>A unique Cunning Hares unit that replaces the Scout. 4 [ICON_Movement] Movement; ignores Zone of Control; +10 [ICON_Strength] Combat Strength when attacking Barbarians.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_IGNORE_ZOC_NAME" Language="en_US">
+			<Text>Slide Through</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_IGNORE_ZOC_DESCRIPTION" Language="en_US">
+			<Text>Ignores Zone of Control.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_NAME" Language="en_US">
+			<Text>Barbarian Hunter</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_GH_TUNNELER_BARBARIAN_BONUS_DESCRIPTION" Language="en_US">
+			<Text>+10 [ICON_Strength] Combat Strength when attacking Barbarians.</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_CLASS_GH_ANBY_TRAINED_NAME" Language="en_US">
+			<Text>Well-Trained</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_1_NAME" Language="en_US">
+			<Text>Well-Trained I</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_1_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_Strength] Combat Strength (Well-Trained: +1 each turn, max +5).</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_1" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Well-Trained: turn 1 of 5, total +1)</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_2_NAME" Language="en_US">
+			<Text>Well-Trained II</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_2_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_Strength] Combat Strength (Well-Trained: +1 each turn, max +5).</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_2" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Well-Trained: turn 2 of 5, total +2)</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_3_NAME" Language="en_US">
+			<Text>Well-Trained III</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_3_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_Strength] Combat Strength (Well-Trained: +1 each turn, max +5).</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_3" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Well-Trained: turn 3 of 5, total +3)</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_4_NAME" Language="en_US">
+			<Text>Well-Trained IV</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_4_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_Strength] Combat Strength (Well-Trained: +1 each turn, max +5).</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_4" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Well-Trained: turn 4 of 5, total +4)</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_5_NAME" Language="en_US">
+			<Text>Well-Trained V</Text>
+		</Row>
+		<Row Tag="LOC_PROMOTION_GH_ANBY_TRAINED_5_DESCRIPTION" Language="en_US">
+			<Text>+1 [ICON_Strength] Combat Strength (Well-Trained: +1 each turn, max +5).</Text>
+		</Row>
+		<Row Tag="LOC_MOD_GH_ANBY_TRAINED_PREVIEW_5" Language="en_US">
+			<Text>+{1_Amount} [ICON_Strength] Combat Strength (Well-Trained: turn 5 of 5, total +5)</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

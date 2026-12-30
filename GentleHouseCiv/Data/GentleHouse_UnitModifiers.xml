@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="ABILITY_GH_SUPERCHARGED_SHELLS" Kind="KIND_ABILITY"/>
+		<Row Type="ABILITY_GH_SUPERCHARGED_SHELLS_MACH" Kind="KIND_ABILITY"/>
+	</Types>
+	<TypeTags>
+		<Row Type="ABILITY_GH_SUPERCHARGED_SHELLS" Tag="CLASS_SIEGE"/>
+		<Row Type="ABILITY_GH_SUPERCHARGED_SHELLS_MACH" Tag="CLASS_SIEGE"/>
+	</TypeTags>
+	<UnitAbilities>
+		<Row UnitAbilityType="ABILITY_GH_SUPERCHARGED_SHELLS" Inactive="1" ShowFloatTextWhenEarned="0" Permanent="1"/>
+		<Row UnitAbilityType="ABILITY_GH_SUPERCHARGED_SHELLS_MACH" Inactive="1" ShowFloatTextWhenEarned="0" Permanent="1"/>
+	</UnitAbilities>
+	<Requirements>
+		<Row RequirementId="GH_REQ_HAS_MACHINERY" RequirementType="REQUIREMENT_PLAYER_HAS_TECHNOLOGY"/>
+	</Requirements>
+	<RequirementArguments>
+		<Row RequirementId="GH_REQ_HAS_MACHINERY" Name="TechnologyType" Value="TECH_MACHINERY"/>
+	</RequirementArguments>
+	<RequirementSets>
+		<Row RequirementSetId="GH_REQSET_HAS_MACHINERY" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="GH_REQSET_HAS_MACHINERY" RequirementId="GH_REQ_HAS_MACHINERY"/>
+	</RequirementSetRequirements>
+	<Modifiers>
+		<Row ModifierId="GH_NICOLE_GRANT_SHELLS_BASE" ModifierType="MODIFIER_PLAYER_UNITS_GRANT_ABILITY" Permanent="1"/>
+		<Row ModifierId="GH_NICOLE_GRANT_SHELLS_MACH" ModifierType="MODIFIER_PLAYER_UNITS_GRANT_ABILITY" OwnerRequirementSetId="GH_REQSET_HAS_MACHINERY"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_STRENGTH_BASE" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_STRENGTH_MACH" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_MOVEMENT_MACH" ModifierType="MODIFIER_PLAYER_UNIT_ADJUST_MOVEMENT"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NICOLE_GRANT_SHELLS_BASE" Name="AbilityType" Value="ABILITY_GH_SUPERCHARGED_SHELLS"/>
+		<Row ModifierId="GH_NICOLE_GRANT_SHELLS_MACH" Name="AbilityType" Value="ABILITY_GH_SUPERCHARGED_SHELLS_MACH"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_STRENGTH_BASE" Name="Amount" Value="5"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_STRENGTH_MACH" Name="Amount" Value="5"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_MOVEMENT_MACH" Name="Amount" Value="1"/>
+	</ModifierArguments>
+	<ModifierStrings>
+		<Row ModifierId="GH_NICOLE_SIEGE_STRENGTH_BASE" Context="Preview" Text="LOC_MOD_GH_SIEGE_STRENGTH_BASE_PREVIEW"/>
+		<Row ModifierId="GH_NICOLE_SIEGE_STRENGTH_MACH" Context="Preview" Text="LOC_MOD_GH_SIEGE_STRENGTH_MACH_PREVIEW"/>
+	</ModifierStrings>
+	<UnitAbilityModifiers>
+		<Row UnitAbilityType="ABILITY_GH_SUPERCHARGED_SHELLS" ModifierId="GH_NICOLE_SIEGE_STRENGTH_BASE"/>
+		<Row UnitAbilityType="ABILITY_GH_SUPERCHARGED_SHELLS_MACH" ModifierId="GH_NICOLE_SIEGE_STRENGTH_MACH"/>
+		<Row UnitAbilityType="ABILITY_GH_SUPERCHARGED_SHELLS_MACH" ModifierId="GH_NICOLE_SIEGE_MOVEMENT_MACH"/>
+	</UnitAbilityModifiers>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_GRANT_SHELLS_BASE"/>
+		<Row TraitType="TRAIT_LEADER_NICOLE" ModifierId="GH_NICOLE_GRANT_SHELLS_MACH"/>
+	</TraitModifiers>
+</GameInfo>

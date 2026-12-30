@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Modifiers>
+		<Row ModifierId="GH_NEKO_CLAW_SHARPENING_DISCOUNT" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_UNITS_PURCHASE_COST"/>
+		<Row ModifierId="GH_NEKO_CLAW_SHARPENING_XP" ModifierType="MODIFIER_PLAYER_UNITS_ADJUST_UNIT_EXPERIENCE_MODIFIER"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_NEKO_CLAW_SHARPENING_DISCOUNT" Name="Amount" Value="25"/>
+		<Row ModifierId="GH_NEKO_CLAW_SHARPENING_DISCOUNT" Name="UnitDomain" Value="DOMAIN_ALL"/>
+		<Row ModifierId="GH_NEKO_CLAW_SHARPENING_XP" Name="Amount" Value="25"/>
+	</ModifierArguments>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_CLAW_SHARPENING_DISCOUNT"/>
+		<Row TraitType="TRAIT_LEADER_NEKO" ModifierId="GH_NEKO_CLAW_SHARPENING_XP"/>
+	</TraitModifiers>
+</GameInfo>

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="ABILITY_GH_BILLY_RANGED" Kind="KIND_ABILITY"/>
+		<Row Type="GH_MODIFIER_PLAYER_IMPROVEMENTS_ATTACH_MODIFIER" Kind="KIND_MODIFIER"/>
+		<Row Type="BUILDING_GH_BILLY_IZ_RELIC" Kind="KIND_BUILDING"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T1_SCIENCE" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T1_PRODUCTION" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T2_SCIENCE" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T2_PRODUCTION" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T3_SCIENCE" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T3_PRODUCTION" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T4_SCIENCE" Kind="KIND_MODIFIER"/>
+		<Row Type="GH_BILLY_RELIC_SCALE_T4_PRODUCTION" Kind="KIND_MODIFIER"/>
+	</Types>
+	<Buildings>
+		<Row BuildingType="BUILDING_GH_BILLY_IZ_RELIC"
+			Name="LOC_BUILDING_GH_BILLY_IZ_RELIC_NAME"
+			Description="LOC_BUILDING_GH_BILLY_IZ_RELIC_DESCRIPTION"
+			PrereqDistrict="DISTRICT_INDUSTRIAL_ZONE"
+			Cost="0"
+			Maintenance="0"
+			MustPurchase="true"
+			InternalOnly="true"
+			AdvisorType="ADVISOR_GENERIC"/>
+	</Buildings>
+	<Building_GreatWorks>
+		<Row BuildingType="BUILDING_GH_BILLY_IZ_RELIC" GreatWorkSlotType="GREATWORKSLOT_RELIC" NumSlots="1"/>
+	</Building_GreatWorks>
+	<DynamicModifiers>
+		<Row ModifierType="GH_MODIFIER_PLAYER_IMPROVEMENTS_ATTACH_MODIFIER" CollectionType="COLLECTION_PLAYER_IMPROVEMENTS" EffectType="EFFECT_ATTACH_MODIFIER"/>
+	</DynamicModifiers>
+	<TypeTags>
+		<Row Type="ABILITY_GH_BILLY_RANGED" Tag="CLASS_RANGED"/>
+	</TypeTags>
+	<UnitAbilities>
+		<Row UnitAbilityType="ABILITY_GH_BILLY_RANGED" Inactive="1" ShowFloatTextWhenEarned="0" Permanent="1"/>
+	</UnitAbilities>
+	<RequirementSets>
+		<Row RequirementSetId="GH_REQSET_BILLY_PUNISHER_OPPONENT" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+	</RequirementSets>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="GH_REQSET_BILLY_PUNISHER_OPPONENT" RequirementId="REQUIRES_OPPONENT_IS_BARBARIAN"/>
+		<Row RequirementSetId="GH_REQSET_BILLY_PUNISHER_OPPONENT" RequirementId="OPPONENT_IS_FREE_CITY_REQUIREMENT"/>
+	</RequirementSetRequirements>
+	<Modifiers>
+		<Row ModifierId="GH_BILLY_REVEAL_OIL" ModifierType="MODIFIER_PLAYER_GRANT_FREE_RESOURCE_VISIBILITY" Permanent="true"/>
+		<Row ModifierId="GH_BILLY_VALID_OIL_WELL" ModifierType="MODIFIER_PLAYER_ADJUST_VALID_IMPROVEMENT"/>
+		<Row ModifierId="GH_BILLY_GRANT_RANGED" ModifierType="MODIFIER_PLAYER_UNITS_GRANT_ABILITY" Permanent="1"/>
+		<Row ModifierId="GH_BILLY_RANGED_STRENGTH" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+		<Row ModifierId="GH_BILLY_RANGED_IGNORE_ZOC" ModifierType="MODIFIER_PLAYER_UNIT_ADJUST_IGNORE_ZOC"/>
+		<Row ModifierId="GH_BILLY_LESSONS_SCIENCE" ModifierType="MODIFIER_PLAYER_UNITS_ADJUST_POST_COMBAT_YIELD" SubjectRequirementSetId="REQUIREMENTS_OPPONENT_IS_BARBARIAN"/>
+		<Row ModifierId="GH_BILLY_LESSONS_CULTURE" ModifierType="MODIFIER_PLAYER_UNITS_ADJUST_POST_COMBAT_YIELD" SubjectRequirementSetId="REQUIREMENTS_OPPONENT_IS_BARBARIAN"/>
+		<Row ModifierId="GH_BILLY_PUNISHER_ROUNDS" ModifierType="MODIFIER_PLAYER_UNITS_ADJUST_COMBAT_STRENGTH" SubjectRequirementSetId="GH_REQSET_BILLY_PUNISHER_OPPONENT"/>
+		<Row ModifierId="GH_BILLY_RELIC_SLOT" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_EXTRA_GREAT_WORK_SLOTS"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_NO_FRESH_WATER_HOUSING" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_NO_FRESH_WATER_HOUSING"/>
+		<Row ModifierId="GH_BILLY_IMPROVEMENT_HOUSING_ATTACH" ModifierType="GH_MODIFIER_PLAYER_IMPROVEMENTS_ATTACH_MODIFIER"/>
+		<Row ModifierId="GH_BILLY_IMPROVEMENT_HOUSING" ModifierType="MODIFIER_SINGLE_CITY_ADJUST_IMPROVEMENT_HOUSING"/>
+		<Row ModifierId="GH_BILLY_DISTRICT_HOUSING_ATTACH" ModifierType="MODIFIER_ALL_CITIES_ATTACH_MODIFIER"/>
+		<Row ModifierId="GH_BILLY_DISTRICT_HOUSING" ModifierType="MODIFIER_CITY_DISTRICTS_ADJUST_DISTRICT_HOUSING"/>
+		<Row ModifierId="GH_BILLY_OIL_WELL_RELIC" ModifierType="MODIFIER_PLAYER_GRANT_RELIC" RunOnce="true" Permanent="true"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_FAITH" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_TOURISM" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_TOURISM"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_FAITH" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_TOURISM" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_TOURISM"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_FAITH" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_TOURISM" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_TOURISM"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_FAITH" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_TOURISM" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_TOURISM"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_SCIENCE" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_PRODUCTION" ModifierType="MODIFIER_PLAYER_CITIES_ADJUST_GREATWORK_YIELD"/>
+	</Modifiers>
+	<ModifierArguments>
+		<Row ModifierId="GH_BILLY_REVEAL_OIL" Name="ResourceType" Value="RESOURCE_OIL"/>
+		<Row ModifierId="GH_BILLY_VALID_OIL_WELL" Name="ImprovementType" Value="IMPROVEMENT_OIL_WELL"/>
+		<Row ModifierId="GH_BILLY_GRANT_RANGED" Name="AbilityType" Value="ABILITY_GH_BILLY_RANGED"/>
+		<Row ModifierId="GH_BILLY_RANGED_STRENGTH" Name="Amount" Value="10"/>
+		<Row ModifierId="GH_BILLY_RANGED_IGNORE_ZOC" Name="Ignore" Value="1"/>
+		<Row ModifierId="GH_BILLY_LESSONS_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_LESSONS_SCIENCE" Name="PercentDefeatedStrength" Value="20"/>
+		<Row ModifierId="GH_BILLY_LESSONS_CULTURE" Name="YieldType" Value="YIELD_CULTURE"/>
+		<Row ModifierId="GH_BILLY_LESSONS_CULTURE" Name="PercentDefeatedStrength" Value="20"/>
+		<Row ModifierId="GH_BILLY_PUNISHER_ROUNDS" Name="Amount" Value="5"/>
+		<Row ModifierId="GH_BILLY_RELIC_SLOT" Name="BuildingType" Value="BUILDING_GH_OFFICE"/>
+		<Row ModifierId="GH_BILLY_RELIC_SLOT" Name="GreatWorkSlotType" Value="GREATWORKSLOT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SLOT" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCIENCE" Name="YieldChange" Value="4"/>
+		<Row ModifierId="GH_BILLY_RELIC_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_PRODUCTION" Name="YieldChange" Value="2"/>
+		<Row ModifierId="GH_BILLY_NO_FRESH_WATER_HOUSING" Name="NoHousing" Value="true"/>
+		<Row ModifierId="GH_BILLY_IMPROVEMENT_HOUSING_ATTACH" Name="ModifierId" Value="GH_BILLY_IMPROVEMENT_HOUSING"/>
+		<Row ModifierId="GH_BILLY_IMPROVEMENT_HOUSING" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_BILLY_DISTRICT_HOUSING_ATTACH" Name="ModifierId" Value="GH_BILLY_DISTRICT_HOUSING"/>
+		<Row ModifierId="GH_BILLY_DISTRICT_HOUSING" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_BILLY_OIL_WELL_RELIC" Name="Amount" Value="1"/>
+		<Row ModifierId="GH_BILLY_OIL_WELL_RELIC" Name="RelicSource" Value="RELIC_SOURCE_TRIBAL_VILLAGE"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_FAITH" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_FAITH" Name="YieldType" Value="YIELD_FAITH"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_FAITH" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_TOURISM" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_TOURISM" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_SCIENCE" Name="YieldChange" Value="4"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER1_PRODUCTION" Name="YieldChange" Value="2"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_SCIENCE" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T1_PRODUCTION" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_FAITH" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_FAITH" Name="YieldType" Value="YIELD_FAITH"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_FAITH" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_TOURISM" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_TOURISM" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_SCIENCE" Name="YieldChange" Value="4"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER2_PRODUCTION" Name="YieldChange" Value="2"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_SCIENCE" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T2_PRODUCTION" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_FAITH" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_FAITH" Name="YieldType" Value="YIELD_FAITH"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_FAITH" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_TOURISM" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_TOURISM" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_SCIENCE" Name="YieldChange" Value="4"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER3_PRODUCTION" Name="YieldChange" Value="2"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_SCIENCE" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T3_PRODUCTION" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_FAITH" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_FAITH" Name="YieldType" Value="YIELD_FAITH"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_FAITH" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_TOURISM" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_TOURISM" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_SCIENCE" Name="YieldChange" Value="4"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_TIER4_PRODUCTION" Name="YieldChange" Value="2"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_SCIENCE" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_SCIENCE" Name="YieldType" Value="YIELD_SCIENCE"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_SCIENCE" Name="ScalingFactor" Value="200"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_PRODUCTION" Name="GreatWorkObjectType" Value="GREATWORKOBJECT_RELIC"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="GH_BILLY_RELIC_SCALE_T4_PRODUCTION" Name="ScalingFactor" Value="200"/>
+	</ModifierArguments>
+	<ModifierStrings>
+		<Row ModifierId="GH_BILLY_RANGED_STRENGTH" Context="Preview" Text="LOC_MOD_GH_BILLY_RANGED_PREVIEW"/>
+		<Row ModifierId="GH_BILLY_PUNISHER_ROUNDS" Context="Preview" Text="LOC_MOD_GH_BILLY_PUNISHER_PREVIEW"/>
+	</ModifierStrings>
+	<UnitAbilityModifiers>
+		<Row UnitAbilityType="ABILITY_GH_BILLY_RANGED" ModifierId="GH_BILLY_RANGED_STRENGTH"/>
+		<Row UnitAbilityType="ABILITY_GH_BILLY_RANGED" ModifierId="GH_BILLY_RANGED_IGNORE_ZOC"/>
+		<Row UnitAbilityType="ABILITY_GH_BILLY_RANGED" ModifierId="GH_BILLY_PUNISHER_ROUNDS"/>
+	</UnitAbilityModifiers>
+	<TraitModifiers>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_REVEAL_OIL"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_VALID_OIL_WELL"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_GRANT_RANGED"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_LESSONS_SCIENCE"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_LESSONS_CULTURE"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_RELIC_SLOT"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_RELIC_SCIENCE"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_RELIC_PRODUCTION"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_NO_FRESH_WATER_HOUSING"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_IMPROVEMENT_HOUSING_ATTACH"/>
+		<Row TraitType="TRAIT_LEADER_BILLY" ModifierId="GH_BILLY_DISTRICT_HOUSING_ATTACH"/>
+	</TraitModifiers>
+</GameInfo>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<Types>
+		<Row Type="TRAIT_AGENDA_STARBILLY_INDUSTRIAL_TOUR" Kind="KIND_TRAIT"/>
+	</Types>
+	<Traits>
+		<Row TraitType="TRAIT_AGENDA_STARBILLY_INDUSTRIAL_TOUR"/>
+	</Traits>
+	<Agendas>
+		<Row AgendaType="AGENDA_STARBILLY_INDUSTRIAL_TOUR" Name="LOC_AGENDA_STARBILLY_NAME" Description="LOC_AGENDA_STARBILLY_DESCRIPTION"/>
+	</Agendas>
+	<HistoricalAgendas>
+		<Row LeaderType="LEADER_STARBILLY" AgendaType="AGENDA_STARBILLY_INDUSTRIAL_TOUR"/>
+	</HistoricalAgendas>
+	<AgendaTraits>
+		<Row AgendaType="AGENDA_STARBILLY_INDUSTRIAL_TOUR" TraitType="TRAIT_AGENDA_STARBILLY_INDUSTRIAL_TOUR"/>
+	</AgendaTraits>
+</GameInfo>

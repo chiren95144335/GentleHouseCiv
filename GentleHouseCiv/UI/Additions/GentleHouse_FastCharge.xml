@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../CivTech/Libs/ForgeUI/ForgeUI_Assets/Controls.xsd">
+	<CheckBox ID="GH_FastChargeCheck" Size="44,53" ButtonTexture="UnitPanel_ActionButton" ButtonSize="44,53" CheckTexture="XP2_Stats32" CheckTextureOffset="64,32" CheckSize="32,32" CheckOffset="5,8" UnCheckTexture="XP2_Stats32" UnCheckTextureOffset="64,32" UnCheckSize="32,32" UnCheckOffset="5,8" UseSelectedTextures="1" ToolTip="" IsChecked="0"/>
+</Context>

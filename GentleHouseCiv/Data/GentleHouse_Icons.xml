@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+	<IconTextureAtlases>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="22" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE22"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="30" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE30"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE32"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="36" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE36"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="44" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE44"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE45"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="48" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE48"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE50"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE64"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE80"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE128"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="200" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE200"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_CIV" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_GENTLE_HOUSE256"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="22" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE22"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="30" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE30"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE32"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="36" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE36"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="44" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE44"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE45"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="48" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE48"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE50"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE64"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE80"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE128"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="200" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE200"/>
+		<Row Name="ICON_ATLAS_GH_OFFICE" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_GH_OFFICE256"/>
+		<Row Name="ICON_ATLAS_GH_TUNNELER" IconSize="22" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_TUNNELER22"/>
+		<Row Name="ICON_ATLAS_GH_TUNNELER" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_TUNNELER32"/>
+		<Row Name="ICON_ATLAS_GH_TUNNELER" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_TUNNELER38"/>
+		<Row Name="ICON_ATLAS_GH_TUNNELER" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_TUNNELER50"/>
+		<Row Name="ICON_ATLAS_GH_TUNNELER" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_TUNNELER80"/>
+		<Row Name="ICON_ATLAS_GH_TUNNELER" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_TUNNELER256"/>
+		<Row Name="ICON_ATLAS_GH_STARBILLY_HERO" IconSize="22" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_STARBILLY_HERO22"/>
+		<Row Name="ICON_ATLAS_GH_STARBILLY_HERO" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_STARBILLY_HERO32"/>
+		<Row Name="ICON_ATLAS_GH_STARBILLY_HERO" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_STARBILLY_HERO38"/>
+		<Row Name="ICON_ATLAS_GH_STARBILLY_HERO" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_STARBILLY_HERO50"/>
+		<Row Name="ICON_ATLAS_GH_STARBILLY_HERO" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_STARBILLY_HERO80"/>
+		<Row Name="ICON_ATLAS_GH_STARBILLY_HERO" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_GH_STARBILLY_HERO256"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE32"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE45"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE50"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE55"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE64"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE80"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NICOLE256"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY32"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY45"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY50"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY55"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY64"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY80"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_BILLY256"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY32"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY45"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY50"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY55"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY64"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY80"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ANBY256"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO32"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO45"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO50"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO55"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO64"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO80"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_NEKO256"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY32"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY45"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY50"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY55"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY64"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY80"/>
+		<Row Name="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_STARBILLY256"/>
+
+	</IconTextureAtlases>
+	<IconDefinitions>
+		<Row Name="ICON_CIVILIZATION_GENTLE_HOUSE" Atlas="ICON_ATLAS_GENTLE_HOUSE_CIV" Index="0"/>
+		<Row Name="ICON_LEADER_NICOLE" Atlas="ICON_ATLAS_GENTLE_HOUSE_LEADER" Index="0"/>
+		<Row Name="ICON_LEADER_BILLY" Atlas="ICON_ATLAS_GENTLE_HOUSE_LEADER_BILLY" Index="0"/>
+		<Row Name="ICON_LEADER_ANBY" Atlas="ICON_ATLAS_GENTLE_HOUSE_LEADER_ANBY" Index="0"/>
+		<Row Name="ICON_LEADER_NEKO" Atlas="ICON_ATLAS_GENTLE_HOUSE_LEADER_NEKO" Index="0"/>
+		<Row Name="ICON_LEADER_STARBILLY" Atlas="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" Index="0"/>
+		<Row Name="ICON_BUILDING_GH_OFFICE" Atlas="ICON_ATLAS_GH_OFFICE" Index="0"/>
+		<Row Name="ICON_UNIT_GH_TUNNELER" Atlas="ICON_ATLAS_GH_TUNNELER" Index="0"/>
+		<Row Name="ICON_UNIT_GH_STARBILLY_HERO" Atlas="ICON_ATLAS_GH_STARBILLY_HERO" Index="0"/>
+		<Row Name="ICON_UNIT_GH_STARBILLY_HERO_FOW" Atlas="ICON_ATLAS_GH_STARBILLY_HERO" Index="0"/>
+		<Row Name="ICON_UNIT_GH_STARBILLY_HERO_PORTRAIT" Atlas="ICON_ATLAS_GENTLE_HOUSE_LEADER_STARBILLY" Index="0"/>
+		<Row Name="ICON_UNIT_GH_STARBILLY_HERO_WHITE" Atlas="ICON_ATLAS_GH_STARBILLY_HERO" Index="0"/>
+		<Row Name="ICON_UNIT_GH_STARBILLY_HERO_BLACK" Atlas="ICON_ATLAS_GH_STARBILLY_HERO" Index="0"/>
+	</IconDefinitions>
+</GameInfo>
